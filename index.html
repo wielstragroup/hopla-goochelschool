@@ -105,6 +105,23 @@ button{cursor:pointer;border:0;touch-action:manipulation}
 .bord{position:absolute;z-index:4;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;padding:24px;text-align:center}
 .bord h2{font-size:clamp(44px,13vw,96px);line-height:1.05;color:var(--goud);text-shadow:0 4px 0 #6d3d00}.bord p{margin:0;max-width:22em;font-size:20px;font-weight:900;background:var(--drood);border-radius:16px;padding:10px 18px}
 #show.open .bord{display:none}
+.spelen{padding-top:24px}.spelen h2{font-size:26px;color:#fff;margin-bottom:12px}.spelen>div{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:640px}
+.spelen button{background:#fff;color:var(--ink);border-radius:22px;padding:14px 10px;font-weight:900;font-size:18px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:8px}.spelen span{height:70px;display:flex;align-items:center;justify-content:center}.spelen svg{height:66px;width:auto}
+#spel{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}#spel .toneel{flex:1;display:flex;flex-direction:column;justify-content:space-between;transition:none}
+#spelStand{margin-left:auto;white-space:nowrap}#spel .praat{width:100%;margin:0 auto;position:relative;z-index:1}
+#veld{position:relative;z-index:1;flex:1;display:flex;align-items:center;justify-content:center;padding:18px 12px 6px}
+#show .nav,#spel .nav,#welkom .nav{padding-inline:18px}
+#spel .nav.een{grid-template-columns:1fr}#spelGeheim{background:none;text-decoration:underline;font-weight:800;min-height:54px}
+.rijen{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2.5vw,22px);width:100%;max-width:520px}
+.rijen button{background:#0003;border-radius:18px;padding:8px;display:block}.rijen button:active{background:var(--goud)}
+.rijen svg{display:block;width:100%;height:auto;max-width:120px;margin:auto}.rijen svg+svg{margin-top:calc(var(--over)*-1)}
+.rijen{--b:min(120px,calc((100vw - 24px - 44px)/3 - 16px));--over:calc(var(--b)*1.2 - clamp(25px,4.3vh,44px))}
+.rijen svg{animation:deel .3s both}@keyframes deel{from{transform:translateY(-40px);opacity:0}}
+.raak svg{width:clamp(150px,42vw,220px);height:auto;animation:raak .6s both;filter:drop-shadow(0 0 26px #ffd75f)}@keyframes raak{from{transform:rotateY(180deg) scale(.4)}}
+.weetje{background:#fff;color:var(--ink);border-radius:20px;margin:0;padding:16px 18px 16px 40px;max-width:560px;font-weight:700}.weetje li+li{margin-top:10px}.weetje li.nu{color:var(--rood)}
+.tafel{position:relative;width:100%;max-width:560px;aspect-ratio:3/1.75}
+.tafel button{position:absolute;left:0;bottom:4%;width:33.333%;background:none;padding:0 3%;transition:transform var(--d,.4s) ease-in-out}.tafel button svg{display:block;width:100%;height:auto;transition:transform .45s}.tafel .op svg{transform:translateY(-62%)}
+#balk1{position:absolute;bottom:7%;left:0;width:33.333%;display:grid;place-items:center}#balk1 svg{width:38%;height:auto}
 .snaren{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:820px;margin:auto;padding:16px 14px 0}.snaren button{background:var(--drood);color:#fff;border-radius:16px;min-height:52px;font-weight:900;padding:4px;font-size:clamp(14px,3.8vw,18px)}
 #stop{background:none;text-decoration:underline;font-weight:800;min-height:54px}
 .luister{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e3f3e8;color:var(--diep);border-radius:14px;padding:6px 14px 6px 10px;min-height:44px;font-size:16px;font-weight:900}
@@ -174,6 +191,7 @@ details{background:#0a2d18;border-radius:16px;padding:14px 18px;font-size:16px}s
   </div>
  </section>
  <div class="vloer"><div class="in niveau"><b id="rang"></b><div class="balk"><i id="balk"></i></div><b id="tel"></b></div></div>
+ <div class="in spelen"><h2>Speel met Hopla</h2><div><button data-s="raadkaart"><span id="iKaart"></span>Hopla raadt jouw kaart</button><button data-s="balletje"><span id="iBal"></span>Waar is het balletje?</button></div></div>
  <div class="in">
   <div class="zoek"><input id="zoek" type="search" placeholder="Zoek een truc, zoals munt of touw" aria-label="Zoek een truc" autocomplete="off"></div>
   <div class="chips" id="chips"></div>
@@ -201,6 +219,13 @@ details{background:#0a2d18;border-radius:16px;padding:14px 18px;font-size:16px}s
   <div class="achter" id="achter"><p>Achter het gordijn</p><h2 id="aNaam"></h2><div class="spul" id="aSpul"></div><button class="luister" id="spiek">Spiekbriefje</button><ol id="aStap" hidden></ol></div>
  </section>
  <div class="vloer"><div class="snaren"><button data-g="trom">Tromgeroffel</button><button data-g="tadaa">Tadaa!</button><button data-g="applaus">Applaus</button></div><div class="nav"><button id="stop">Stop de show</button><button class="knop" id="sVerder"></button></div></div>
+</main>
+
+<main id="spel" hidden>
+ <div class="in top"><button class="rond" id="spelTerug" aria-label="Terug naar alle trucs"></button><h1 id="spelNaam"></h1><b id="spelStand"></b></div>
+ <section class="toneel stralen"><div id="veld"></div>
+  <div class="praat"><button class="konijn" id="kSpel" aria-label="Lees nog een keer voor"></button><div class="bel" id="spelTekst" aria-live="polite"></div></div></section>
+ <div class="vloer"><div class="nav"><button id="spelGeheim">Vertel het geheim</button><button class="knop" id="spelKnop"></button></div></div>
 </main>
 
 <main id="truc" hidden>
@@ -1250,6 +1275,8 @@ function toon(praat=true){const n=nu.st.length,b=$('beeld');let kop='',s,v;
  $('vorige').disabled=stap===0;$('volgende').textContent=stap===0?'Leer mij deze truc':stap<=n?(stap===n?'Klaar!':'Volgende'):S.klaar.includes(nu.id)?'Kies een nieuwe truc':'Ik kan het!';
  if(praat){zeg(zin(nu,stap));if(stap<=n)haal(zin(nu,stap+1))}}
 function route(){if(!$('welkom').hidden)return;if(act){act=null;clearTimeout(wacht);ruis.pause()}
+ keer++;spel=null;
+ if(/^#(raadkaart|balletje)$/.test(location.hash)){stil();nu=null;openSpel(location.hash.slice(1));return}
  if(location.hash==='#show'){stil();nu=null;alleen('maak');maakShow();window.scrollTo(0,0);return}
  const id=location.hash.replace(/^#truc-/,''),q=trucs.find(t=>t.id===id);stil();
  if(q){if(!nu)scroll=window.scrollY;nu=q;stap=0;S.laatst=q.id;bewaar();alleen('truc');$('naam').textContent=q.naam;
@@ -1273,11 +1300,11 @@ const SHOWPLAAT={kaart:'x:fan',touw:'rope ring',munt:'coin coin',bol:'cups',denk
 const OPEN='Dames en heren, jongens en meisjes! Welkom bij de grote goochelshow! Mag ik een groot applaus voor de goochelaar?',SLOT='Dat was de show! Geef de goochelaar een daverend applaus!',EERSTE=['Daar gaan we! De eerste truc is:','En dan nu:','Houd je goed vast! Hier komt:','Let goed op! Hier is:'],LAATSTE='En als klap op de vuurpijl:';
 const kondig=(t,i,n)=>(i===n-1&&n>1?LAATSTE:EERSTE[i%EERSTE.length]);
 const naamZin=t=>showNaam(t)+'!';
-const ruis=new Audio();const speelG=g=>{ruis.src=`geluid/${g}.m4a`;ruis.play().catch(()=>{})};
+const ruis=new Audio();const speelG=(g,altijd)=>{if(!S.geluid&&!altijd)return;ruis.src=`geluid/${g}.m4a`;ruis.play().catch(()=>{})};
 document.addEventListener('click',()=>{if(ruis.src)return;ruis.src=STIL;ruis.play().catch(()=>{})},{capture:true,once:true});
 const IC={op:'M7 18 15 9 23 18',neer:'M7 12 15 21 23 12',weg:'M8 8 22 22M22 8 8 22'},ic=k=>svg(30,30,`<path d="${IC[k]}" fill="none" stroke="#0d3a20" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>`);
 $('maakTerug').innerHTML=$('terug').innerHTML;$('kShow').innerHTML=konijn();$('ster').value=S.ster;
-const alleen=i=>['welkom','thuis','truc','maak','show'].forEach(x=>$(x).hidden=x!==i);
+const alleen=i=>['welkom','thuis','truc','maak','show','spel'].forEach(x=>$(x).hidden=x!==i);
 function maakShow(){const p=S.show.map(i=>trucs.find(t=>t.id===i));
  $('prog').innerHTML=p.map((t,i)=>`<li><b>${i+1}. ${t.naam}</b><button data-a="op" data-i="${i}" aria-label="${t.naam} eerder" ${i?'':'disabled'}>${ic('op')}</button><button data-a="neer" data-i="${i}" aria-label="${t.naam} later" ${i<p.length-1?'':'disabled'}>${ic('neer')}</button><button data-a="weg" data-i="${i}" aria-label="${t.naam} weghalen">${ic('weg')}</button></li>`).join('')||'<li class="leeg">Nog leeg. Tik hieronder op de trucs die jij wilt laten zien.</li>';
  $('start').disabled=!p.length;
@@ -1319,7 +1346,45 @@ $('sVerder').onclick=()=>{stil();clearTimeout(wacht);const n=act.p.length;
 function eindShow(){clearTimeout(wacht);stil();ruis.pause();act=null;alleen('maak');maakShow();window.scrollTo(0,0)}
 $('stop').onclick=eindShow;$('kShow').onclick=()=>{if(act&&!act.dicht)kondigAan()};
 $('spiek').onclick=()=>{$('aStap').hidden=!$('aStap').hidden};
-document.querySelector('.snaren').onclick=e=>{const b=e.target.closest('[data-g]');if(b){speelG(b.dataset.g);if(b.dataset.g==='applaus')feest()}};
+document.querySelector('.snaren').onclick=e=>{const b=e.target.closest('[data-g]');if(b){speelG(b.dataset.g,true);if(b.dataset.g==='applaus')feest()}};
+
+/* ---------- spelletjes ---------- */
+let spel=null,keer=0;const wachtMs=ms=>new Promise(r=>setTimeout(r,ms));
+S.bal=+S.bal||0;$('spelTerug').innerHTML=$('terug').innerHTML;$('kSpel').innerHTML=konijn();$('iKaart').innerHTML=speel('Kh')+speel('7s');$('iBal').innerHTML=svg(100,66,`<circle cx="78" cy="50" r="12" fill="#f6dc1e" ${O}/>`+beker(R));
+document.querySelector('.spelen').onclick=e=>{const b=e.target.closest('[data-s]');if(b)location.hash=b.dataset.s};
+$('spelTerug').onclick=()=>naarHuis();$('kSpel').onclick=()=>zeg(laatste);
+const zegSpel=t=>{$('spelTekst').textContent=t;return zeg(t)};
+const knoppen=(a,b)=>{$('spelKnop').textContent=a||'';$('spelKnop').style.visibility=a?'':'hidden';$('spelGeheim').hidden=!b;$('spelKnop').parentNode.classList.toggle('een',!b)};
+function openSpel(w){spel=w;keer++;alleen('spel');$('spelNaam').textContent=w==='balletje'?'Waar is het balletje?':'Hopla raadt jouw kaart';$('spelStand').textContent='';window.scrollTo(0,0);w==='balletje'?balStart():kaartStart()}
+/* Hopla raadt jouw kaart: 21 kaarten, het aangewezen rijtje gaat steeds in het midden, na drie keer is het nummer elf */
+const KS=['Denk aan één van deze kaarten en onthoud hem goed. Zeg niks! In welk rijtje ligt jouw kaart? Tik op dat rijtje.','Ik leg de kaarten opnieuw neer. Zoek jouw kaart weer op. In welk rijtje ligt hij nu?','Nog één keer! In welk rijtje ligt jouw kaart nu?'],
+KDENK='Stil even, ik lees jouw gedachten. Ja, ik zie iets!',KRAAK='Abracadabra! Dit is jouw kaart!',
+KGEHEIM=['Dit kun jij ook, met echte kaarten! Pak eenentwintig kaarten.','Leg ze open neer in drie rijtjes van zeven. Steeds één kaart links, één in het midden en één rechts.','Vraag in welk rijtje de kaart ligt. Leg de rijtjes op elkaar, met dat rijtje altijd in het midden.','Doe dit drie keer. Tel dan de kaarten af. Nummer elf is de gekozen kaart!'];
+let kaarten=[],ronde=0;
+const kaartje=c=>{const v=c.slice(0,-1),k=c.slice(-1),f=/[hd]/.test(k)?R:'#1b1b1b';return svg(100,120,`<rect x="2" y="2" width="96" height="116" rx="11" fill="#fff" ${O}/>`+tx(28,30,v,28,f)+`<g fill="${f}"><g transform="translate(66 20) scale(1.15)">${teken[k]}</g><g transform="translate(50 76) scale(2.500)">${teken[k]}</g></g>`)};
+function kaartStart(){const p=[];for(const k of 'hdsc')for(const v of ['A',2,3,4,5,6,7,8,9,10,'J','Q','K'])p.push(v+k);for(let i=p.length-1;i;i--){const j=Math.random()*(i+1)|0;[p[i],p[j]]=[p[j],p[i]]}kaarten=p.slice(0,21);ronde=0;legNeer()}
+function legNeer(){knoppen();$('veld').innerHTML='<div class="rijen">'+[0,1,2].map(k=>`<button data-r="${k}" aria-label="Rijtje ${k+1}: ${kaarten.filter((_,i)=>i%3===k).join(', ')}">${kaarten.filter((_,i)=>i%3===k).map(kaartje).join('')}</button>`).join('')+'</div>';document.querySelectorAll('.rijen svg').forEach((x,i)=>x.style.animationDelay=(i%7*3+(i/7|0))*25+'ms');$('spelStand').textContent=`${ronde+1} van 3`;zegSpel(KS[ronde]);haal(KS[ronde+1]||KDENK);haal(KRAAK)}
+async function kiesRij(k){const rij=j=>kaarten.filter((_,i)=>i%3===j),a=[0,1,2].filter(j=>j!==k);kaarten=[...rij(a[0]),...rij(k),...rij(a[1])];if(++ronde<3)return legNeer();
+ const m=keer;$('spelStand').textContent='';$('veld').innerHTML=`<div>${beeldje('brain star!')}</div>`;$('veld').firstChild.className='beeld';await Promise.all([zegSpel(KDENK),wachtMs(3200)]);if(m!==keer)return;
+ $('veld').innerHTML=`<div class="raak" data-kaart="${kaarten[10]}">${kaartje(kaarten[10])}</div>`;speelG('tadaa');feest();knoppen('Nog een keer!',true);$('spelTekst').textContent=KRAAK;await wachtMs(1500);if(m===keer)zegSpel(KRAAK)}
+$('spelGeheim').onclick=async()=>{const m=++keer;document.querySelectorAll('.snip').forEach(x=>x.remove());knoppen('Nog een keer!');$('veld').innerHTML='<ol class="weetje">'+KGEHEIM.map(z=>`<li>${z}</li>`).join('')+'</ol>';$('spelTekst').textContent='Sst! Dit geheim is alleen voor jou.';KGEHEIM.forEach(haal);const l=[...$('veld').querySelectorAll('li')];for(let i=0;i<l.length;i++){l.forEach((x,j)=>x.classList.toggle('nu',i===j));await zeg(KGEHEIM[i]);if(m!==keer)return}l.forEach(x=>x.classList.remove('nu'))};
+/* Waar is het balletje? plek[i] = op welke plaats beker i staat */
+const BS={kijk:'Kijk goed onder welke beker het balletje ligt. Knipper niet met je ogen!',waar:'Waar is het balletje? Tik op een beker.',goed:'Goed gezien! Nu gaat het sneller.',record:'Wauw! Zo ver ben jij nog nooit gekomen!',mis:'Mis! Daar lag het balletje. Probeer het nog een keer.'};
+let plek,bal,niveau=1,mag=false;
+const zetBekers=()=>document.querySelectorAll('.tafel button').forEach((b,i)=>b.style.transform=`translateX(${plek[i]*100}%)`);
+const legBal=()=>{$('balk1').style.transform=`translateX(${plek[bal]*100}%)`;$('balk1').hidden=false};
+function balStart(){keer++;niveau=niveau||1;plek=[0,1,2];bal=Math.random()*3|0;mag=false;$('spelStand').textContent=`Ronde ${niveau}`;
+ $('veld').innerHTML=`<div class="tafel"><div id="balk1">${svg(40,40,`<circle cx="20" cy="20" r="17" fill="#f6dc1e" ${O}/>`)}</div>${[0,1,2].map(i=>`<button data-b="${i}" aria-label="Beker ${i+1}">${svg(64,64,beker(R))}</button>`).join('')}</div>`;
+ zetBekers();legBal();document.querySelector(`[data-b="${bal}"]`).classList.add('op');knoppen('Hussel de bekers!');zegSpel(BS.kijk);haal(BS.waar);haal(BS.goed);haal(BS.mis)}
+async function hussel(){const m=++keer;knoppen();const T=document.querySelector('.tafel');T.querySelectorAll('.op').forEach(b=>b.classList.remove('op'));await wachtMs(550);if(m!==keer)return;$('balk1').hidden=true;
+ const d=Math.max(190,640-niveau*55),n=Math.min(12,3+niveau);T.style.setProperty('--d',d+'ms');let vorig=-1;
+ for(let i=0;i<n;i++){let x;do x=Math.random()*3|0;while(x===vorig);vorig=x;const [a,b]=[0,1,2].filter(j=>j!==x);[plek[a],plek[b]]=[plek[b],plek[a]];const k=T.querySelectorAll('button');k[a].style.zIndex=2;k[b].style.zIndex=1;k[x].style.zIndex=1;zetBekers();await wachtMs(d+70);if(m!==keer)return}
+ mag=true;zegSpel(BS.waar)}
+async function kiesBeker(i){if(!mag)return;mag=false;const m=keer,B1=j=>document.querySelector(`[data-b="${j}"]`);legBal();B1(i).classList.add('op');
+ if(i===bal){const rec=niveau>S.bal;if(rec){S.bal=niveau;bewaar()}niveau++;speelG('tadaa');feest();knoppen('Volgende ronde!');const t=rec&&niveau>3?BS.record:BS.goed;$('spelTekst').textContent=t;await wachtMs(1300);if(m===keer)zegSpel(t)}
+ else{await wachtMs(600);if(m!==keer)return;B1(bal).classList.add('op');niveau=Math.max(1,niveau-1);knoppen('Nog een keer!');zegSpel(BS.mis)}}
+$('veld').onclick=e=>{const r=e.target.closest('[data-r]'),b=e.target.closest('[data-b]');if(r)kiesRij(+r.dataset.r);else if(b)kiesBeker(+b.dataset.b)};
+$('spelKnop').onclick=()=>{if(spel==='raadkaart'){keer++;kaartStart()}else if($('spelKnop').textContent.startsWith('Hussel'))hussel();else balStart()};
 
 function feest(){for(let i=0;i<50;i++){const s=document.createElement('i');s.className='snip';s.style.cssText=`left:${Math.random()*100}%;background:${[R,G,B,'#fff'][i%4]};animation-duration:${1.8+Math.random()*2}s;animation-delay:${Math.random()*.6}s`;document.body.append(s);setTimeout(()=>s.remove(),4800)}}
 function geluid(){$('geluid').setAttribute('aria-label',S.geluid?'Voorlezen staat aan':'Voorlezen staat uit');$('geluid').innerHTML=svg(30,30,`<path d="M4 11h5l7-6v20l-7-6H4Z" fill="#0d3a20"/>${S.geluid?'<path d="M20 10q4 5 0 10M23 6q7 9 0 18" fill="none" stroke="#0d3a20" stroke-width="3" stroke-linecap="round"/>':'<path d="M20 11l8 8M28 11l-8 8" stroke="#c9212f" stroke-width="3.500" stroke-linecap="round"/>'}`)}
@@ -1329,11 +1394,11 @@ addEventListener('hashchange',route);
 $('luister').innerHTML=svg(30,30,`<path d="M4 11h5l7-6v20l-7-6H4Z" fill="#0d3a20"/><path d="M20 10q4 5 0 10M23 6q7 9 0 18" fill="none" stroke="#0d3a20" stroke-width="3" stroke-linecap="round"/>`)+'Lees voor';
 geluid();if(synth)try{synth.getVoices()}catch(e){}
 if(S.welkom)route();else welkom();
-const alleZinnen=()=>[...new Set([...WEL.map(w=>w[1]),BEGIN,...groeten,OPEN,SLOT,LAATSTE,...EERSTE,...trucs.filter(t=>!GEENSHOW.includes(t.id)).map(naamZin),...rangen.slice(1).map(r=>'Tadaa! '+bravo(r)),'Tadaa! '+bravo(),...trucs.flatMap(t=>Array.from({length:t.st.length+2},(_,i)=>zin(t,i)))])];
+const alleZinnen=()=>[...new Set([...WEL.map(w=>w[1]),BEGIN,...groeten,...KS,KDENK,KRAAK,...KGEHEIM,...Object.values(BS),OPEN,SLOT,LAATSTE,...EERSTE,...trucs.filter(t=>!GEENSHOW.includes(t.id)).map(naamZin),...rangen.slice(1).map(r=>'Tadaa! '+bravo(r)),'Tadaa! '+bravo(),...trucs.flatMap(t=>Array.from({length:t.st.length+2},(_,i)=>zin(t,i)))])];
 /* Geïnstalleerd als app? Haal dan rustig alle stemmen binnen, zodat het ook zonder internet werkt. */
 if(navigator.standalone||matchMedia('(display-mode:standalone)').matches)setTimeout(async()=>{if(!('caches' in window))return;try{const c=await caches.open('hopla-stem'),heb=new Set((await c.keys()).map(r=>r.url.split('/').pop()));
  for(const z of alleZinnen()){const f=code(z)+'.m4a';if(!heb.has(f))await c.add('stem/'+f).catch(()=>{});if(!navigator.onLine)break}}catch(e){}},8000);
-window.__test={trucs,mist,beeldje,plaat,alleZinnen,code};
+window.__test={trucs,mist,beeldje,plaat,alleZinnen,code,balPlek:()=>bal};
 }
 </script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body></html>
