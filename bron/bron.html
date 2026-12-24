@@ -518,7 +518,7 @@ const showNaam=t=>SHOWNAAM[t.id]||t.naam,MAX=8;
 const SHOWPLAAT={kaart:'x:fan',touw:'rope ring',munt:'coin coin',bol:'cups',denk:'brain star',gek:'star wand star'};
 const OPEN='Dames en heren, jongens en meisjes! Welkom bij de grote goochelshow! Mag ik een groot applaus voor de goochelaar?',SLOT='Dat was de show! Geef de goochelaar een daverend applaus!',EERSTE=['Daar gaan we! De eerste truc is:','En dan nu:','Houd je goed vast! Hier komt:','Let goed op! Hier is:'],LAATSTE='En als klap op de vuurpijl:';
 const kondig=(t,i,n)=>(i===n-1&&n>1?LAATSTE:EERSTE[i%EERSTE.length]);
-const naamZin=t=>showNaam(t)+'!';
+const naamZin=t=>showNaam(t).replace(/[!?]?$/,m=>m||'!');
 const ruis=new Audio();const speelG=(g,altijd)=>{if(!S.geluid&&!altijd)return;ruis.src=`geluid/${g}.m4a`;ruis.play().catch(()=>{})};
 document.addEventListener('click',()=>{if(ruis.src)return;ruis.src=STIL;ruis.play().catch(()=>{})},{capture:true,once:true});
 const IC={op:'M7 18 15 9 23 18',neer:'M7 12 15 21 23 12',weg:'M8 8 22 22M22 8 8 22'},ic=k=>svg(30,30,`<path d="${IC[k]}" fill="none" stroke="#0d3a20" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>`);
