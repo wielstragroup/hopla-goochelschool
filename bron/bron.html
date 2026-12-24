@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<title>Hopla's goochelschool</title>
+<meta name="claude:search" content="Een Nederlandse goochelapp voor kinderen van ongeveer 8 jaar bij een goocheldoos. Konijn Hopla legt 95 trucs stap voor stap uit met plaatjes en een voorleesstem. Kinderen zoeken een truc, oefenen en verdienen sterren. Groen toneel met rode gordijnen. Ook: goochelboek, magic set uitleg, trucjes leren.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--groen:#1f7040;--diep:#0d3a20;--rood:#c9212f;--drood:#8d1320;--goud:#ffc72e;--ink:#1b2a20;--wit:#fff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--diep);color:#fff;font:600 17px/1.5 Nunito,"Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,h3,.kop{font-family:"Lilita One","Arial Rounded MT Bold",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;touch-action:manipulation}
+:focus-visible{outline:4px solid var(--goud);outline-offset:3px}
+[hidden]{display:none!important}
+.in{max-width:1160px;margin:auto;padding-inline:max(18px,4vw)}
+.stralen{background:repeating-conic-gradient(from 0deg at 50% 78%,#237a47 0 7deg,#1d6a3c 7deg 14deg)}
+.knop{background:var(--goud);color:#3a2300;border-radius:18px;padding:12px 22px;min-height:54px;font:400 21px/1.1 "Lilita One",sans-serif;box-shadow:0 5px 0 #b97f00}
+.knop:active{transform:translateY(4px);box-shadow:0 1px 0 #b97f00}
+.knop.wit{background:#fff;color:var(--diep);box-shadow:0 5px 0 #a9c2b2}
+.knop:disabled{opacity:.4;cursor:default}
+/* toneel */
+.toneel{position:relative;overflow:hidden}
+.toneel::before,.toneel::after{content:"";position:absolute;top:0;bottom:0;width:clamp(34px,13vw,190px);background:repeating-linear-gradient(90deg,#d62a38 0 11px,#a91725 11px 19px,#c4202f 19px 30px)}
+.toneel::before{left:0;clip-path:polygon(0 0,100% 0,82% 45%,38% 72%,46% 100%,0 100%)}
+.toneel::after{right:0;clip-path:polygon(0 0,100% 0,100% 100%,54% 100%,62% 72%,18% 45%)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:10px 28px;align-items:end;padding-block:34px 0;max-width:900px;position:relative;z-index:1}
+.hero h1{font-size:clamp(36px,6.4vw,58px);color:var(--goud);text-shadow:0 4px 0 #6d3d00}
+.hero .l{padding:0 0 34px}
+.hero .konijn{width:min(100%,330px);justify-self:center;display:block;background:none;padding:0;color:inherit}
+.bel{background:#fff;color:var(--ink);border-radius:24px;padding:16px 20px;font-size:18px;font-weight:800;margin:18px 0;position:relative}
+.bel::after{content:"";position:absolute;border:14px solid transparent;border-left-color:#fff;right:-26px;bottom:26px}
+.rij{display:flex;flex-wrap:wrap;gap:14px}
+.vloer{background:#8a4b20;border-top:8px solid #b56a32;position:relative;z-index:1}
+.niveau{display:flex;gap:16px;align-items:center;padding-block:14px}
+.niveau b{font:400 21px "Lilita One",sans-serif}
+.balk{flex:1;height:20px;border-radius:12px;background:#4b2409;overflow:hidden}.balk i{display:block;height:100%;background:var(--goud);border-radius:12px;min-width:12px}
+/* lijst */
+.zoek{display:flex;gap:12px;padding-top:26px}
+#zoek{flex:1;border:0;border-radius:18px;background:#fff;color:var(--ink);padding:12px 20px;min-height:54px;font-size:18px;font-weight:800}
+.chips{display:flex;gap:10px;flex-wrap:wrap;padding-block:16px 20px}
+.chips button{background:#1d5a34;border-radius:16px;padding:9px 16px;min-height:46px;font-weight:800}
+.chips [aria-pressed=true]{background:var(--goud);color:#3a2300}
+.lijst{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:16px;padding-bottom:44px}
+.kaart{background:#fff;color:var(--ink);border-radius:20px;padding:0 0 14px;text-align:center;overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 5px 0 #06200f}
+.kaart:active{transform:translateY(4px);box-shadow:none}
+.kaart .p{height:98px;display:flex;align-items:center;justify-content:center;gap:4px;padding:12px;background:var(--k)}
+.kaart .p svg{height:66px;max-width:60%;width:auto}
+.kaart h3{font-size:19px;padding:12px 10px 6px;flex:1}
+.kaart small{font-size:14px;font-weight:800;color:#48604f}
+.kaart .ok{position:absolute;right:8px;top:8px;width:36px;height:36px}
+.leeg{grid-column:1/-1;font-size:20px;padding:20px 0}
+.regels{background:var(--drood);padding-block:36px}
+.regels h2{font-size:34px;color:var(--goud);margin-bottom:18px}
+.regels ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;font-size:18px}
+.regels b{display:block;font:400 23px "Lilita One",sans-serif}
+/* truc */
+.top{display:flex;align-items:center;gap:14px;padding-block:14px}
+.top h1{flex:1;font-size:clamp(24px,5vw,38px);color:var(--goud)}
+.rond{width:54px;height:54px;flex:none;border-radius:50%;background:#fff;display:grid;place-items:center;padding:0}
+.rond svg{width:30px;height:30px}
+.stap{padding:22px 0 0;position:relative;z-index:1}
+.telling{text-align:center;font:400 22px "Lilita One",sans-serif;color:#fff}
+.stipjes{display:flex;justify-content:center;gap:8px;margin-top:8px}.stipjes i{width:13px;height:13px;border-radius:50%;background:#0f4a28}.stipjes .a{background:var(--goud)}
+.beeld{min-height:170px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;align-content:center;gap:10px 12px;padding:20px clamp(16px,11vw,150px)}
+.beeld>svg{height:clamp(70px,14vw,104px);width:auto;max-width:100%;flex:none;animation:plop .35s backwards;animation-delay:calc(var(--i)*70ms)}
+.beeld>svg.teken{height:42px}.beeld>svg.dia{height:clamp(128px,24vw,170px)}
+.beeld.veel{flex-wrap:nowrap;gap:3px;padding-inline:14px}.beeld.veel>svg{height:auto;flex:0 1 66px}
+.beeld .geheim{opacity:.62;outline:4px dashed #fff;outline-offset:4px;border-radius:10px}
+.beeld .let{filter:drop-shadow(0 0 0 #ffc72e) drop-shadow(0 0 9px #ffc72e)}
+.pil{font:400 clamp(24px,5vw,34px)/1 "Lilita One",sans-serif;background:#fff;color:var(--diep);border-radius:16px;padding:12px 15px;animation:plop .35s backwards;animation-delay:calc(var(--i)*70ms)}
+.pil.let{background:var(--goud);color:#3a2300}.streep{width:5px;height:80px;background:#ffffff80;border-radius:4px}
+.legenda{text-align:center;font-size:15px;font-weight:800;margin:0;padding:0 50px 8px}
+.praat{display:grid;grid-template-columns:clamp(104px,24vw,190px) 1fr;gap:14px;align-items:end;max-width:820px;margin:auto;padding-inline:14px}
+.praat .konijn{display:block;width:100%;background:none;padding:0}
+.praat .bel{margin:0 0 26px;font-size:clamp(18px,2.6vw,22px);line-height:1.42;padding:18px 22px}
+.praat .bel::after{right:auto;left:-26px;border-left-color:transparent;border-right-color:#fff}
+.bel strong{display:block;font:400 21px "Lilita One",sans-serif;color:var(--rood);margin-bottom:4px}
+.nav{display:grid;grid-template-columns:1fr 1.5fr;gap:14px;max-width:820px;padding-block:18px 20px;margin:auto}
+.nodig{background:#0d3a20;padding-block:28px 40px}
+.nodig h2{font-size:26px;margin-bottom:14px}
+.spul{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.spul div{background:#1d5a34;border-radius:16px;padding:10px 16px 10px 12px;display:flex;align-items:center;gap:10px;font-weight:800}
+.spul svg{height:46px;width:auto;max-width:70px}
+details{background:#0a2d18;border-radius:16px;padding:14px 18px;font-size:16px}summary{cursor:pointer;font-weight:800;min-height:28px}details p{max-width:66ch;margin:8px 0 0}
+.oef{margin-bottom:28px}.oef .d4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:760px}
+.oef button{background:none;padding:0;border-radius:50%;opacity:.55}.oef button svg{width:100%;display:block}.oef [aria-pressed=true]{opacity:1;box-shadow:0 0 0 6px var(--goud)}
+.oef output{display:flex;align-items:center;gap:12px;min-height:76px;font:400 23px "Lilita One",sans-serif}.oef output svg{height:60px;width:auto}
+@media(max-width:560px){.oef .d4{grid-template-columns:1fr 1fr}.lijst{grid-template-columns:1fr 1fr;gap:12px}.beeld{min-height:150px}
+.hero{grid-template-columns:1fr;padding:26px 30px 0;text-align:center}.hero .l{padding:0}.hero .rij{justify-content:center}.hero .konijn{width:190px}.bel{margin:12px 0}.hero .bel::after{right:50%;bottom:-26px;border-color:#fff transparent transparent}.kaart h3{font-size:18px}
+.nav{padding-inline:14px}.nav .knop{padding-inline:12px;font-size:20px}}
+/* konijn */
+.oog{animation:knipper 4.5s infinite;transform-origin:50% 104px}
+.staf{animation:zwaai 2.6s ease-in-out infinite alternate;transform-origin:158px 170px}
+.konijn svg{overflow:visible;display:block}.konijn .open{display:none}.praten .open{display:block;animation:mond .26s infinite alternate;transform-origin:100px 134px}.praten .dicht{display:none}
+@keyframes knipper{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+@keyframes zwaai{to{transform:rotate(12deg)}}
+@keyframes mond{from{transform:scaleY(.35)}to{transform:scaleY(1.1)}}
+@keyframes plop{from{transform:scale(.4);opacity:0}}
+.snip{position:fixed;top:-20px;width:14px;height:20px;z-index:9;border-radius:3px;animation:val linear forwards;pointer-events:none}
+@keyframes val{to{transform:translateY(110vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.snip{display:none}.praten .open{display:block}}
+</style></head><body>
+
+<main id="thuis">
+ <section class="toneel stralen">
+  <div class="hero in">
+   <div class="l"><h1>Hopla's goochelschool</h1>
+    <p class="bel" id="groet">Hoi! Ik ben Hopla. Pak je goocheldoos erbij, dan leer ik jou alle trucs!</p>
+    <div class="rij"><button class="knop" id="verras">Kies een truc voor mij</button><button class="knop wit" id="verder" hidden>Ga verder</button></div></div>
+   <button class="konijn" id="kThuis" aria-label="Tik op Hopla"></button>
+  </div>
+ </section>
+ <div class="vloer"><div class="in niveau"><b id="rang"></b><div class="balk"><i id="balk"></i></div><b id="tel"></b></div></div>
+ <div class="in">
+  <div class="zoek"><input id="zoek" type="search" placeholder="Zoek een truc, zoals munt of touw" aria-label="Zoek een truc" autocomplete="off"></div>
+  <div class="chips" id="chips"></div>
+  <div class="lijst" id="lijst"></div>
+ </div>
+ <section class="regels"><div class="in"><h2>De drie geheime regels</h2><ol>
+  <li><b>Verklap nooit het geheim</b>Ook niet als ze heel lief kijken. Zeg gewoon: het is toverkracht!</li>
+  <li><b>Oefen voor de spiegel</b>Doe een truc tien keer goed. Laat hem daarna pas aan anderen zien.</li>
+  <li><b>Doe een truc maar één keer</b>De tweede keer kijkt iedereen naar je handen. Doe liever een andere truc!</li></ol></div></section>
+</main>
+
+<main id="truc" hidden>
+ <div class="in top"><button class="rond" id="terug" aria-label="Terug naar alle trucs"><svg viewBox="0 0 30 30"><path d="M19 5 9 15l10 10" fill="none" stroke="#0d3a20" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <h1 id="naam"></h1><button class="rond" id="geluid"></button></div>
+ <section class="toneel stralen"><div class="stap">
+  <div class="telling" id="telling"></div><div class="stipjes" id="stipjes"></div>
+  <div class="beeld" id="beeld"></div><p class="legenda" id="legenda">Stippellijn? Dat is geheim!</p>
+  <div class="praat"><button class="konijn" id="kTruc" aria-label="Lees nog een keer voor"></button><div class="bel" id="tekst" aria-live="polite"></div></div>
+ </div></section>
+ <div class="vloer"><div class="nav"><button class="knop wit" id="vorige">Vorige</button><button class="knop" id="volgende">Volgende</button></div></div>
+ <section class="nodig"><div class="in"><div id="oefen"></div><h2>Dit heb je nodig</h2><div class="spul" id="spul"></div>
+  <details><summary>Voor grote mensen</summary><p id="groot"></p></details></div></section>
+</main>
+
+<script type="text/plain" id="data">
+@@DATA@@</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+/* ---------- tekeningen ---------- */
+const O='stroke="#1b1b1b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"';
+const svg=(w,h,s,c='')=>`<svg viewBox="0 0 ${w} ${h}" class="${c}" aria-hidden="true">${s}</svg>`;
+const koord=(d,k='#fff',b=7)=>`<path d="${d}" fill="none" stroke="#24382b" stroke-width="${b+4}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${k}" stroke-width="${b}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const tx=(x,y,t,s=16,f='#1b2a20',a='middle')=>`<text x="${x}" y="${y}" font-family="Lilita One,sans-serif" font-size="${s}" fill="${f}" text-anchor="${a}">${t}</text>`;
+const HUID='#f6c9a0',R='#e0303d',B='#2456c9',G='#ffc72e';
+const beker=(k,op)=>op?`<path d="M8 10 14 58q18 7 36 0L56 10Z" fill="${k}" ${O}/><ellipse cx="32" cy="10" rx="24" ry="7" fill="${k}" ${O}/><ellipse cx="32" cy="11" rx="18" ry="4" fill="#0003"/>`
+ :`<path d="M14 8 8 54q24 10 48 0L50 8Q32 2 14 8Z" fill="${k}" ${O}/><path d="M9 48q23 9 46 0" fill="none" stroke="#0004" stroke-width="3"/><path d="M20 14 17 44" stroke="#fff8" stroke-width="4" stroke-linecap="round"/>`;
+const KL=[B,G,R];
+const pip={1:[4],2:[0,8],3:[0,4,8],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
+const steen=n=>svg(60,64,`<rect x="5" y="7" width="50" height="50" rx="11" fill="${R}" ${O}/>`+pip[n].map(p=>`<circle cx="${17+p%3*13}" cy="${19+(p/3|0)*13}" r="4.6" fill="#fff"/>`).join(''));
+const teken={h:'<path d="M0 6C-14-4-7-13 0-6 7-13 14-4 0 6Z"/>',d:'<path d="M0-10 7 0 0 10-7 0Z"/>',s:'<path d="M0-10C14 1 7 9 1.500 4L3 10H-3L-1.500 4C-7 9-14 1 0-10Z"/>',c:'<path d="M-2 3A5 5 0 1 1-4-4 5 5 0 1 1 4-4 5 5 0 1 1 2 3L3 10H-3Z"/>'};
+const speel=t=>{const m=t.match(/^(10|[2-9AJQK*-])([hdsc])?$/),v=m?m[1]:t,s=m&&m[2]||'h',k=/[hd]/.test(s)?R:'#1b1b1b';let i='';
+ if(v==='*')i=`<g transform="translate(23 34)"><path d="M-14 8Q-18-14-8-8L0-18 8-8Q18-14 14 8Z" fill="${B}" ${O}/><circle cy="-19" r="4" fill="${G}"/><rect x="-14" y="6" width="28" height="7" rx="3" fill="${G}" ${O}/></g>`+tx(23,61,'JOKER',10,R);
+ else if(v!=='-')i=tx(23,31,v,v==='10'?25:28,k)+`<g transform="translate(23 48) scale(1.05)" fill="${k}">${teken[s]}</g>`;
+ return svg(46,66,`<rect x="2" y="2" width="42" height="62" rx="7" fill="#fff" ${O}/>`+i)};
+const rug=(x=0,y=0)=>`<g transform="translate(${x} ${y})"><rect x="2" y="2" width="42" height="62" rx="7" fill="#fff" ${O}/><rect x="7" y="7" width="32" height="52" rx="4" fill="${R}"/><path d="M23 18 32 33 23 48 14 33Z" fill="${G}"/></g>`;
+const ringS=(x,y,r=20)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#24382b" stroke-width="9"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#dfe8ee" stroke-width="5"/>`;
+const handS=`<path d="M18 60V44Q6 34 7 27q4-5 9 2l4 5V12q0-5 4-5t4 5V8q0-5 4.500-5T37 8v5q0-4 4-4t4 5v6q0-4 4-4t4 5v19q0 10-7 16v4Z" fill="${HUID}" ${O}/><path d="M28 12v16M37 13v15M45 18v11" fill="none" ${O}/>`;
+const vuistS=`<path d="M16 60V48Q6 42 7 28q1-9 9-10h30q9 1 10 11 0 14-10 20v11Z" fill="${HUID}" ${O}/><path d="M18 18v14M28 18v14M38 18v14M14 34h22q8 0 6 6-2 4-10 3H20" fill="none" ${O}/>`;
+const mens=(k,hr,extra='')=>`<path d="M8 62q0-20 24-20t24 20Z" fill="${k}" ${O}/><circle cx="32" cy="24" r="17" fill="${HUID}" ${O}/><path d="M15 22Q14 4 32 5q18-1 17 17-8-8-17-8t-17 8Z" fill="${hr}" ${O}/><circle cx="26" cy="25" r="2.300"/><circle cx="38" cy="25" r="2.300"/><path d="M26 32q6 5 12 0" fill="none" ${O}/>${extra}`;
+const muntS=(x=32,y=32,r=22)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#e9a61a" ${O}/><circle cx="${x}" cy="${y}" r="${r-5}" fill="#ffd769" stroke="#b97f00" stroke-width="2"/><path transform="translate(${x} ${y}) scale(${r/22})" d="M0-11 3-3 11-3 5 2 7 10 0 5-7 10-5 2-11-3-3-3Z" fill="#b97f00"/>`;
+const stok=(x1,y1,x2,y2)=>{const f=t=>[x1+(x2-x1)*t,y1+(y2-y1)*t].map(n=>n.toFixed(1)).join(' ');return `<path d="M${f(0)}L${f(1)}" stroke="#fff" stroke-width="11" stroke-linecap="round"/><path d="M${f(0)}L${f(1)}" stroke="#1b1b1b" stroke-width="13" stroke-linecap="round" opacity=".25"/><path d="M${f(0)}L${f(1)}" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M${f(.18)}L${f(.82)}" stroke="#141414" stroke-width="10"/>`};
+const prik=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="#5a3a14" stroke-width="7" stroke-linecap="round"/><path d="M${x1} ${y1}L${x2} ${y2}" stroke="#f2cf8d" stroke-width="4" stroke-linecap="round"/>`;
+const bord=s=>`<ellipse cx="70" cy="50" rx="66" ry="42" fill="#fff" ${O}/><ellipse cx="70" cy="48" rx="54" ry="33" fill="#7fd0ee"/>`+s;
+const doek=`<path d="M6 14Q20 6 32 12T58 10Q62 30 57 54 44 60 32 55T7 57Q2 36 6 14Z" fill="${B}" ${O}/><path d="M18 20q5 14 0 28M34 20q6 14 1 28M48 20q4 12 0 26" fill="none" stroke="#1a3f97" stroke-width="3" stroke-linecap="round"/>`;
+const gewoon={
+hand:['je hand',60,handS],fist:['je vuist',62,vuistS],
+coin:['munt',64,muntS()],pom:['bolletje',56,`<circle cx="28" cy="34" r="19" fill="#f6dc1e" ${O} stroke-dasharray="4 3"/><circle cx="28" cy="34" r="18" fill="#f6dc1e"/><path d="M20 27l3 3M31 24l2 4M36 35l-4 1M25 40l3-3M18 37l3 1" stroke="#c9a900" stroke-width="2.500" stroke-linecap="round"/>`],
+ball:['lichte bal',60,`<circle cx="30" cy="34" r="23" fill="#cfe83a" ${O}/><path d="M12 22q12 12 2 26M48 22q-12 12-2 26" fill="none" stroke="#fff" stroke-width="4"/>`],
+ring:['ring',60,ringS(30,34,21)],rope:['touw',84,koord('M8 48Q20 8 36 30T58 36 40 24 76 18')],
+ropeS:['kort touw',34,koord('M17 14V34',R)],ropeM:['middelste touw',34,koord('M17 10V46',G)],ropeL:['lang touw',34,koord('M17 7V57','#7fc4ff')],
+wand:['toverstok',72,stok(10,54,62,10)],cloth:['doek',64,doek],towel:['grote handdoek',64,`<rect x="6" y="5" width="52" height="55" rx="5" fill="#ff8f5a" ${O}/><path d="M6 44h52M6 51h52" stroke="#fff" stroke-width="4"/>`],
+pencil:['potlood',80,`<path d="M8 46 56 18l7 11L15 57Z" fill="${G}" ${O}/><path d="M56 18 74 14 63 29Z" fill="${HUID}" ${O}/><path d="M70 15l4-1-3 4Z" fill="#111"/><path d="M8 46l7 11-6 2-6-9Z" fill="${R}" ${O}/>`],
+marker:['stift',72,`<path d="M8 44 46 20l8 13L16 57Z" fill="${B}" ${O}/><path d="M46 20 62 16 54 33Z" fill="#1b1b1b" ${O}/>`],
+paper:['papier',54,`<path d="M6 4H36L48 16V60H6Z" fill="#fff" ${O}/><path d="M36 4V16H48" fill="#dbe6df" ${O}/>`],
+news:['krantenpagina',60,`<rect x="4" y="4" width="52" height="56" rx="3" fill="#f4f1e6" ${O}/>${tx(30,18,'KRANT',13)}<path d="M10 25h18M10 32h18M10 39h18M10 46h40M10 53h40" stroke="#666" stroke-width="3"/><rect x="33" y="24" width="17" height="16" fill="#9db4a5"/>`],
+glass:['glas water',50,`<path d="M6 6 11 60H39L44 6Z" fill="#eaf7fc" ${O}/><path d="M8 22 11 58H39L42 22Z" fill="#7fd0ee"/>`],
+spoon:['metalen lepel',40,`<ellipse cx="20" cy="49" rx="11" ry="13" fill="#dfe8ee" ${O}/><path d="M17 37 16 5q4-4 8 0L23 37Z" fill="#dfe8ee" ${O}/>`],
+band:['elastiekje',60,`<ellipse cx="30" cy="34" rx="23" ry="15" fill="none" stroke="#5a1118" stroke-width="7"/><ellipse cx="30" cy="34" rx="23" ry="15" fill="none" stroke="#ff7d6b" stroke-width="4"/>`],
+pin:['veiligheidsspeld',72,`<path d="M12 40H60Q68 40 66 30 62 22 54 26L14 36" fill="none" stroke="#24382b" stroke-width="7" stroke-linecap="round"/><path d="M12 40H60Q68 40 66 30 62 22 54 26L14 36" fill="none" stroke="#dfe8ee" stroke-width="3.500"/><circle cx="12" cy="39" r="8" fill="${G}" ${O}/>`],
+match:['gebruikte lucifer',70,prik(8,44,58,24)+'<circle cx="60" cy="23" r="6" fill="#333"/>'],tooth:['tandenstoker',70,prik(8,46,62,18)],
+gum:['kauwgom',60,`<rect x="6" y="22" width="48" height="24" rx="6" fill="#ff9fc0" ${O}/><path d="M14 30h30M14 38h30" stroke="#d8658c" stroke-width="3"/>`],
+plate:['diep bord met water',84,`<ellipse cx="42" cy="36" rx="39" ry="22" fill="#fff" ${O}/><ellipse cx="42" cy="35" rx="30" ry="15" fill="#7fd0ee"/>`],
+soap:['afwasmiddel',44,`<path d="M10 24h24q4 0 4 6v26q0 5-6 5H12q-6 0-6-5V30q0-6 4-6Z" fill="#8fdc4a" ${O}/><path d="M17 24v-9h10v9M22 15V5" fill="${R}" ${O}/><circle cx="22" cy="42" r="8" fill="#fff"/>`],
+bottle:['plastic fles water',40,`<path d="M14 5H26V14Q36 20 35 30V56q0 5-5 5H10q-5 0-5-5V30Q4 20 14 14Z" fill="#a9e2f7" ${O}/><path d="M14 4H26V11H14Z" fill="${B}" ${O}/><rect x="5" y="32" width="30" height="14" fill="#fff"/>`],
+ice:['ijsklontje',60,`<path d="M8 22 28 8 52 18V44L32 58 8 48Z" fill="#c9f1ff" ${O}/><path d="M8 22 32 32 52 18M32 32V58" fill="none" ${O}/>`],
+foil:['aluminiumfolie',64,`<path d="M6 10 58 6 60 56 8 60Z" fill="#c9d3da" ${O}/><path d="M14 16 30 34 20 50M40 12 34 28 52 44" fill="none" stroke="#fff" stroke-width="4"/>`],
+thread:['dun draadje',70,'<path d="M6 46Q22 6 36 32T64 20" fill="none" stroke="#fff" stroke-width="2.500" stroke-dasharray="1 0"/>'],
+glue:['lijmstift',36,`<rect x="8" y="22" width="20" height="38" rx="4" fill="${G}" ${O}/><path d="M11 22V9q7-5 14 0V22Z" fill="#fff" ${O}/>`],
+bag:['zakje of bakje',60,`<path d="M16 18Q0 40 10 56q20 8 40 0 10-16-6-38Z" fill="#a8672f" ${O}/><path d="M14 8 18 19H42L46 8Q30 14 14 8Z" fill="#c98548" ${O}/>`],
+calc:['rekenmachine',50,`<rect x="5" y="3" width="40" height="58" rx="6" fill="#3b4a42" ${O}/><rect x="11" y="9" width="28" height="12" rx="2" fill="#c8f0b0"/>${[0,1,2,3,4,5,6,7,8].map(i=>`<rect x="${11+i%3*10}" y="${27+(i/3|0)*10}" width="8" height="7" rx="2" fill="${i%3==2?G:'#fff'}"/>`).join('')}`],
+table:['tafel',88,`<path d="M12 26V60M76 26V60" stroke="#5e3010" stroke-width="8" stroke-linecap="round"/><rect x="3" y="18" width="82" height="13" rx="4" fill="#b56a32" ${O}/>`],
+person:['iemand uit het publiek',64,mens('#3f8fd6','#6a3b1c')],helper:['een geheim hulpje',64,mens(R,'#f0b429',`<path d="M50 6l2 5 5 1-4 4 1 5-4-3-5 3 1-5-4-4 5-1Z" fill="${G}" ${O}/>`)],adult:['hulp van een groot mens',64,mens('#5b6b62','#3a3a3a','<path d="M23 31q9-5 18 0-4 3-9 1-5 2-9-1Z" fill="#3a3a3a"/>')],
+eye:['oog',72,`<path d="M4 34Q36 2 68 34 36 64 4 34Z" fill="#fff" ${O}/><circle cx="36" cy="34" r="13" fill="#3f8f5c" ${O}/><circle cx="36" cy="34" r="6"/><circle cx="40" cy="29" r="3" fill="#fff"/>`],
+ear:['oor',48,`<path d="M12 44Q2 6 26 5t18 26Q40 40 34 44t-8 14Q14 62 12 44Z" fill="${HUID}" ${O}/><path d="M18 26Q20 13 28 14t7 14q-9 2-9 12" fill="none" ${O}/>`],
+nose:['je neus',50,`<path d="M26 5Q24 26 10 42 4 56 20 55q6 5 12 0 16 0 9-13Q34 30 32 5" fill="${HUID}" ${O}/><path d="M16 49h5M31 49h5" ${O}/>`],
+mouth:['je mond',68,`<path d="M4 32Q34 2 64 32 34 66 4 32Z" fill="${R}" ${O}/><path d="M14 32Q34 20 54 32 34 50 14 32Z" fill="#5a0f16"/><path d="M20 29q14-6 28 0v5H20Z" fill="#fff"/>`],
+thumb:['duim',44,`<path d="M10 60V22Q10 4 23 5t12 17V60Z" fill="${HUID}" ${O}/><path d="M16 20q0-9 7-9t6 9v5H16Z" fill="#fff0e2" ${O}/>`],
+foot:['voet',68,`<path d="M10 6H30V34Q50 38 60 46q6 12-6 12H12Q6 30 10 6Z" fill="${HUID}" ${O}/><path d="M46 57v-6M53 57v-5" ${O}/>`],
+brain:['je hoofd',64,`<path d="M14 40Q2 38 7 27 4 15 16 14 22 3 33 9 45 3 50 14q11 2 8 14 3 12-10 13-6 10-17 5-11 4-17-6Z" fill="#ff9fc0" ${O}/><path d="M32 10v34M18 22q8-2 8 6M46 22q-8-2-8 6M17 35q6 1 8-3M47 35q-6 1-8-3" fill="none" stroke="#c4577f" stroke-width="3" stroke-linecap="round"/>`],
+clock:['klok',64,`<circle cx="32" cy="33" r="27" fill="#fff" ${O}/><path d="M32 16V33L44 40" fill="none" ${O} stroke-width="5"/>`],
+pocket:['zak',60,`<path d="M6 10H54V44Q54 58 30 60 6 58 6 44Z" fill="#35579e" ${O}/><path d="M6 20H54" stroke="#ffd769" stroke-width="3" stroke-dasharray="5 4"/>`],
+lap:['schoot',84,`<path d="M4 20H48Q64 20 66 36V60H48V42H4Z" fill="#35579e" ${O}/><path d="M20 20Q26 34 48 28" fill="none" ${O}/>`],
+star:['ding',62,`<path d="M31 5 39 23 58 25 44 38 48 57 31 47 14 57 18 38 4 25 23 23Z" fill="${G}" ${O}/>`],
+black:['iets zwarts',60,`<path d="M12 44 15 8H45L48 44Z" fill="#161616" ${O}/><path d="M13 36 47 36 48 44H12Z" fill="${R}"/><ellipse cx="30" cy="48" rx="27" ry="8" fill="#161616" ${O}/>`],
+drop:['druppel',44,`<path d="M22 6Q40 32 36 42a14 14 0 0 1-28 0Q4 32 22 6Z" fill="#7fd0ee" ${O}/>`],
+b:['speelkaart',46,rug()],deck:['pak speelkaarten',56,rug(8,-1)+rug(4,0)+rug(0,1)],magic:['de vijf speciale kaarten',60,rug(12,-1)+rug(6,0)+`<g transform="translate(0 1)"><rect x="2" y="2" width="42" height="62" rx="7" fill="#fff" ${O}/>${tx(23,34,'K',28,R)}<g transform="translate(23 49)" fill="${R}">${teken.h}</g></g>`],
+disc:['schijf',64,`<circle cx="32" cy="33" r="29" fill="#14301e" ${O}/><circle cx="32" cy="33" r="25" fill="#2d8a50" stroke="#fff" stroke-width="1.500"/><path d="M32 18l4 10 11 1-8 7 3 11-10-6-10 6 3-11-8-7 11-1Z" fill="${G}"/>`],discs:['de vier schijven',80,`<circle cx="50" cy="33" r="28" fill="#14301e" stroke="#fff" stroke-width="2"/><circle cx="31" cy="33" r="28" fill="#2d8a50" ${O}/><path d="M31 18l4 10 11 1-8 7 3 11-10-6-10 6 3-11-8-7 11-1Z" fill="${G}"/>`],
+box:['doosje',56,`<path d="M10 26 28 12 46 26V54L28 62 10 54Z" fill="${R}" ${O}/><path d="M28 34V62M10 26 28 34 46 26" fill="none" stroke="${G}" stroke-width="4"/><circle cx="28" cy="8" r="5" fill="none" stroke="${G}" stroke-width="3"/><circle cx="19" cy="44" r="4"/><circle cx="37" cy="44" r="4"/>`],
+rings:['ringen',64,ringS(32,22,14)+ringS(22,40,14)+ringS(42,40,14)],hat:['hoed',60,''],
+dove:['duif',70,`<path d="M8 50Q20 48 24 36 10 34 10 20 26 18 38 28 42 16 54 18l9 5-9 4Q56 46 40 50 26 54 20 60Z" fill="#fff" ${O}/><circle cx="52" cy="22" r="2"/><path d="M58 20l9 3-9 3Z" fill="${R}"/>`],
+cards:['kaarten',82,`<g transform="rotate(-14 34 60)">${rug(14,2)}</g><g transform="rotate(12 34 60) translate(20 -2)"><rect x="2" y="2" width="42" height="62" rx="7" fill="#fff" ${O}/><g transform="translate(23 33) scale(1.700)">${teken.c}</g></g>`],
+cups:['bekers',74,`<g transform="translate(26 -2) scale(.62)">${beker(B)}</g><g transform="translate(4 22) scale(.62)">${beker(G)}</g><g transform="translate(33 24) scale(.62)">${beker(R)}</g>`],
+dice:['dobbelstenen',60,'']};
+gewoon.hat[2]=gewoon.black[2];
+gewoon.dice[2]=`<g>${steen(5).replace(/<\/?svg[^>]*>/g,'')}</g>`;
+/* grotere schema's */
+const uit=[[20,R],[40,G],[60,'#7fc4ff'],[80,R],[100,G],[120,'#7fc4ff']];
+const zes=(n,mv)=>{let s='';uit.forEach(([x,k],i)=>{if(i<n&&!(mv&&i==2))s+=koord(`M${x} 62V24`,k)});if(mv)s+=koord('M60 62V48Q66 34 88 36L132 34',uit[2][1])+`<path d="M122 22 138 34 124 46" fill="none" stroke="${G}" stroke-width="5" stroke-linecap="round"/>`;
+ s+=`<rect x="6" y="58" width="130" height="30" rx="14" fill="${HUID}" ${O}/><path d="M38 60v24M70 60v24M102 60v24" ${O}/>`;for(let i=0;i<n;i++)s+=tx(uit[i][0],16,i+1,15,'#fff');if(n<6)s+=koord('M40 90V104',G)+koord('M60 90V112','#7fc4ff');else s+=koord('M20 90Q50 102 80 90',R)+koord('M40 90Q70 110 100 90',G)+koord('M60 90Q90 120 120 90','#7fc4ff');return [146,118,s]};
+const armen=`<circle cx="70" cy="20" r="15" fill="${HUID}" ${O}/><path d="M55 18Q56 2 70 3t15 15q-7-6-15-6t-15 6Z" fill="#6a3b1c" ${O}/><path d="M36 100V56Q36 38 70 38t34 18v44Z" fill="${B}" ${O}/><path d="M40 54Q50 78 92 80" fill="none" stroke="#1b1b1b" stroke-width="21" stroke-linecap="round"/><path d="M40 54Q50 78 92 80" fill="none" stroke="#5b86e8" stroke-width="16" stroke-linecap="round"/><path d="M100 54Q90 74 48 82" fill="none" stroke="#1b1b1b" stroke-width="21" stroke-linecap="round"/><path d="M100 54Q90 74 48 82" fill="none" stroke="#7fa3f5" stroke-width="16" stroke-linecap="round"/><circle cx="98" cy="81" r="9" fill="${HUID}" ${O}/><circle cx="42" cy="83" r="9" fill="${HUID}" ${O}/>`;
+const pijlS=(d)=>`<g transform="${d<0?'matrix(-1 0 0 1 120 0)':''}"><path d="M22 40H66V24L100 50 66 76V60H22Z" fill="${R}" ${O}/></g>`;
+const weef=n=>{let s=`<path d="M26 104V70Q8 58 8 46q6-8 14 2l8 9V20q0-7 7-7t7 7v26-34q0-7 7-7t7 7v34-30q0-7 7-7t7 7v32-20q0-6 6-6t6 6v44Q84 96 74 104Z" fill="${HUID}" ${O}/>`;[37,51,65,78].slice(0,n).forEach((x,i)=>s+=koord(`M${x-9} ${44+i%2*2}q9 9 18 0`,'#fff',5));return s+koord('M20 56Q50 70 88 60L112 82','#fff',5)};
+const SCH=[['box',1],['rope',2],['rings',3],['wand',4],['hat',5],['cards',6],['dove',7],['cups',8],['dice',9],['hand',10]];
+const mini=(n,x,y,s)=>{const g=gewoon[n];return `<svg x="${x-s/2}" y="${y-s/2}" width="${s}" height="${s}" viewBox="0 0 ${g[1]} 66">${g[2]}</svg>`};
+const X={
+six3:zes(4),six:zes(6),sixmove:zes(6,1),
+hook:[110,90,koord('M40 8V34Q40 56 55 56T70 34V8',R)+koord('M36 84V60Q36 38 55 38T74 60V84','#7fc4ff')+koord('M55 56Q68 54 70 34',R)],
+equal:[130,100,koord('M28 8V60Q28 66 34 70M46 8V56',R)+koord('M40 62V94M58 60V94','#7fc4ff')+koord('M88 8V94',G)+`<rect x="16" y="38" width="90" height="30" rx="14" fill="${HUID}" ${O}/><path d="M38 40v24M60 40v24M82 40v24" ${O}/>`],
+discs:[250,112,SCH.map(([n,g],i)=>{const x=25+i%5*50,y=(i/5|0)*56;return `<rect x="${x-23}" y="${y+1}" width="46" height="53" rx="9" fill="#fff"/>`+mini(n,x,y+19,31)+tx(x,y+51,g,16,R)}).join('')],
+arrowr:[120,100,`<rect x="6" y="6" width="108" height="88" rx="5" fill="#fff" ${O}/>`+pijlS(1)],
+arrowglass:[130,112,`<rect x="6" y="6" width="118" height="84" rx="5" fill="#fff" ${O}/><path d="M22 2 30 108H98L108 2Z" fill="#d9f3fc" ${O}/><path d="M24 18 31 105H97L106 18Z" fill="#8fd8f2"/><g transform="translate(4 8)">${pijlS(-1)}</g>`],
+track:[150,60,koord('M10 34H140')+'<path d="M10 34Q75 6 140 34" fill="none" stroke="#fff" stroke-width="2.500" stroke-dasharray="6 5"/>'],
+trackball:[150,80,koord('M10 62H140')+`<path d="M10 62Q75 34 140 62" fill="none" stroke="#fff" stroke-width="2.500" stroke-dasharray="6 5"/><circle cx="75" cy="32" r="20" fill="#f6dc1e" ${O}/>`],
+bend:[90,70,`<path d="M8 50Q45 6 82 50L76 58Q45 20 14 58Z" fill="${R}" ${O}/><path d="M14 58Q45 20 76 58" fill="none" stroke="#fff" stroke-width="4"/>`],
+bendcoin:[110,80,`<path d="M14 26Q55 58 96 26Q100 40 96 50 55 82 14 50 10 38 14 26Z" fill="#ffd769" ${O}/><path d="M18 42Q55 70 92 42" fill="none" stroke="#b97f00" stroke-width="3"/>`],
+wobble:[130,80,`<g opacity=".35">${stok(12,20,118,60)}</g><g opacity=".35">${stok(12,60,118,20)}</g><path d="M12 48Q40 18 65 40T118 32" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><path d="M22 40Q42 22 65 40T108 38" fill="none" stroke="#141414" stroke-width="10"/>`],
+fold:[90,100,koord('M32 96V40Q32 14 45 14T58 40V96')+koord('M22 34Q45 48 68 34','#ff9d8a',8)],
+lark:[110,110,ringS(55,74,28)+koord('M46 6V44Q46 60 38 56T32 40Q55 34 78 40 80 60 72 57T64 44V6')],
+slip:[140,80,koord('M8 52H56Q92 52 86 30 78 12 60 24 48 36 62 60L66 72')+koord('M132 52H92Q70 54 64 42 58 20 72 10 84 6 80 24L74 50')],
+loop:[130,80,koord('M8 58H70Q98 54 94 30 86 8 62 16 42 28 58 52L64 58H122')],
+knot:[130,70,koord('M8 40H48Q70 40 74 26 66 12 56 24 52 40 66 48')+koord('M122 40H84Q66 42 60 28 62 14 74 24 84 40 66 48')],
+arms:[140,104,armen],
+double:[100,90,rug(8,24)+rug(4,23)+rug(0,22)+`<g transform="rotate(-9 90 60)">${rug(12,3)}${rug(8,0)}</g>`],
+fan:[150,100,[-48,-32,-16,0,16,32,48].map(a=>`<g transform="rotate(${a} 75 98) translate(52 14)">${rug()}</g>`).join('')],
+square:[140,96,bord(prik(48,30,92,30)+prik(48,66,92,66)+prik(44,34,44,62)+prik(96,34,96,62))],
+squareopen:[140,96,bord(prik(50,20,90,20)+prik(50,77,90,77)+prik(20,36,20,62)+prik(120,36,120,62))],
+penta:[140,96,bord(prik(68,20,44,38)+prik(72,20,96,38)+prik(43,43,52,70)+prik(97,43,88,70)+prik(56,73,84,73))],
+pentaopen:[140,96,bord(prik(54,18,32,30)+prik(86,18,108,30)+prik(18,44,26,66)+prik(122,44,114,66)+prik(56,79,84,79))],
+climb:[110,110,stok(40,104,40,10)+'<path d="M40 8 104 88" fill="none" stroke="#fff" stroke-width="2.500" stroke-dasharray="6 5"/><ellipse cx="46" cy="40" rx="20" ry="8" fill="none" stroke="#24382b" stroke-width="8"/><ellipse cx="46" cy="40" rx="20" ry="8" fill="none" stroke="#dfe8ee" stroke-width="5"/>'+`<path d="M12 60V24M4 32 12 22 20 32" fill="none" stroke="${G}" stroke-width="5" stroke-linecap="round"/>`],
+slope:[160,100,koord('M14 18 146 78','#ff7d6b',4)+ringS(92,62,13)+`<circle cx="14" cy="18" r="13" fill="${HUID}" ${O}/><circle cx="146" cy="78" r="13" fill="${HUID}" ${O}/><path d="M76 30 48 18M58 14 47 17 52 28" fill="none" stroke="${G}" stroke-width="5" stroke-linecap="round"/>`],
+weave1:[118,108,weef(1)],weave:[118,108,weef(4)]};
+const TK={'>':'M8 32H48M34 16 50 32 34 48','<':'M52 32H12M26 16 10 32 26 48',up:'M30 54V12M14 28 30 11 46 28',down:'M30 10V52M14 36 30 53 46 36','+':'M30 14V50M12 32H48','=':'M12 24H48M12 42H48','-':'M12 32H48'};
+const mist=new Set;
+function teken1(t,i,n){let c='';
+ if(!/^n:[?!]$/.test(t)&&t.length>1){if(t.endsWith('!')){c='let';t=t.slice(0,-1)}else if(t.endsWith('?')){c='geheim';t=t.slice(0,-1)}}
+ let h;
+ if(TK[t])h=svg(60,64,`<path d="${TK[t]}" fill="none" stroke="${G}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`,'teken');
+ else if(t==='n:/')return '<span class="streep"></span>';
+ else if(t.startsWith('n:'))return `<span class="pil ${c}" style="--i:${i}">${t.slice(2).replace(/(\w)-(\w)/,'$1 $2').replace(/^-/,'−').replace(/^x(\d)/,'× $1').replace(/^:/,': ')}</span>`;
+ else if(t.startsWith('k:'))h=speel(t.slice(2));
+ else if(t.startsWith('d:'))h=steen(+t.slice(2));
+ else if(t.startsWith('x:')&&X[t.slice(2)]){const [w,hh,s]=X[t.slice(2)];h=svg(w,hh,s,'dia')}
+ else if(/^cup[UDT1]/.test(t)){const k=KL[n%3];h=t==='cupT'?svg(80,70,`<g transform="rotate(24 32 54) translate(8 -2)">${beker(k)}</g>`):svg(64,66,beker(k,t==='cupU'))}
+ else if(gewoon[t])h=svg(gewoon[t][1],66,gewoon[t][2]);
+ else{mist.add(t);return ''}
+ return h.replace('class="',`style="--i:${i}" class="${c} `)}
+const beeldje=v=>{let c=0;return v.trim().split(/\s+/).map((t,i)=>teken1(t,i,/^cup/.test(t)?c++:0)).join('')};
+const naamVan=t=>t.startsWith('d:')?'dobbelsteen':t==='cupD'||t==='cupU'?'beker':(gewoon[t]||[t])[0];
+const meer={beker:'bekers',bolletje:'bolletjes',ring:'ringen',munt:'munten',tandenstoker:'tandenstokers',ding:'verschillende dingen',krantenpagina:'dezelfde krantenpagina\'s',dobbelsteen:'dobbelstenen'};
+
+const konijn=()=>svg(200,236,`
+<ellipse cx="100" cy="226" rx="84" ry="9" fill="#0004"/>
+<g ${O} stroke-width="4"><path d="M72 74Q42 10 62 4 84 4 92 68Z" fill="#fff"/><path d="M112 68Q122 2 146 10 160 24 130 78Z" fill="#fff"/></g>
+<path d="M74 62Q56 20 64 16 76 20 84 62ZM120 62Q128 18 142 22 146 34 127 66Z" fill="#ffb3c4"/>
+<path d="M58 200Q56 142 100 142t42 58Z" fill="#fff" ${O} stroke-width="4"/>
+<path d="M50 106Q50 62 100 62t50 44q0 40-50 40t-50-40Z" fill="#fff" ${O} stroke-width="4"/>
+<circle cx="64" cy="120" r="9" fill="#ffc9d5"/><circle cx="136" cy="120" r="9" fill="#ffc9d5"/>
+<g class="oog"><ellipse cx="80" cy="102" rx="8" ry="11"/><ellipse cx="120" cy="102" rx="8" ry="11"/><circle cx="83" cy="97" r="3.500" fill="#fff"/><circle cx="123" cy="97" r="3.500" fill="#fff"/></g>
+<path d="M92 114h16l-8 8Z" fill="#ff6f8d" ${O}/>
+<path class="dicht" d="M84 124q8 10 16 0 8 10 16 0" fill="none" ${O} stroke-width="3.500"/><path class="dicht" d="M94 130h12v9H94Z" fill="#fff" ${O}/>
+<g class="open"><ellipse cx="100" cy="134" rx="12" ry="9" fill="#8d1320" ${O}/><path d="M94 126h12v6H94Z" fill="#fff"/></g>
+<path d="M100 154 74 142v26ZM100 154l26-12v26Z" fill="${R}" ${O}/><circle cx="100" cy="154" r="7" fill="${G}" ${O}/>
+<g class="staf">${stok(158,166,186,92)}<path d="M188 66l4 11 12 1-9 8 3 11-10-6-10 6 3-11-9-8 12-1Z" fill="${G}" transform="translate(-4 -8)"/></g>
+<path d="M136 172q14-14 26-8 8 8-2 16-12 6-22 6Z" fill="#fff" ${O} stroke-width="4"/><path d="M64 172q-22-4-24 8 2 12 26 8Z" fill="#fff" ${O} stroke-width="4"/>
+<path d="M44 190H156L148 226Q100 238 52 226Z" fill="#161616" ${O}/><path d="M45 196H155L153 208Q100 216 47 208Z" fill="${R}"/><ellipse cx="100" cy="189" rx="72" ry="9" fill="#2b2b2b" ${O}/>`);
+
+/* ---------- trucs inlezen ---------- */
+const trucs=[];let t;
+for(const l of $('data').textContent.split('\n')){const r=l.slice(2);
+ if(l[0]==='#'){const [id,naam,en,p,cat,lv,nodig]=r.split('|');trucs.push(t={id,naam,en,p,cat,lv:+lv,nodig:nodig.split(','),st:[]})}
+ else if(l[0]==='>')t.eff=r;else if(l[0]==='-'){const [a,b]=r.split(' || ');t.st.push([a,b||''])}
+ else if(l[0]==='!')t.tip=r;else if(l[0]==='*')t.fix=r}
+const cats={alles:['Alle trucs'],makkelijk:['Makkelijk'],kaart:['Kaarten','#c9212f'],touw:['Touw en ringen','#2d8a50'],munt:['Munten','#7a4a1a'],bol:['Bekers, bolletjes en dobbelstenen','#2456c9'],denk:['Gedachten lezen','#0f7f86'],gek:['Gekke grappen','#d9630f'],ster:['Kan ik al']};
+const plaat={};for(const q of trucs){let v=q.nodig.filter(n=>!/^(helper|adult|table)$/.test(n)).slice(0,2);if(!v.length)v=q.nodig.slice(0,1);plaat[q.id]=v.map(n=>n.replace(/^\d /,'')).join(' ')}
+Object.assign(plaat,{azen:'k:As k:Ah',lift:'up k:As',schudaas:'k:As deck',zevende:'k:7h',magickaart:'k:*',waaier:'x:fan',waaier2:'x:fan',steen14:'d:3 k:8d',dertien:'k:Ks k:Kh',twintig:'n:20',leeftijd:'n:8',min5:'n:7',getalkaart:'k:A k:4',armknoop:'x:knot',knoop1hand:'x:knot',noknoop:'x:slip',buigmunt:'x:bendcoin',pijl:'x:arrowr',vijfhoek:'x:penta',tandenstokers:'x:square',zwart:'black helper',derdemunt:'coin coin',roodzwart:'k:5h k:4s',spiegel:'k:5d k:8c',onderste:'k:9h',nepschud:'k:Js deck',speltruc:'k:3 ear',droomkaart:'k:7c',kromkaart:'x:bend',vliegstip:'d:5 d:1',trucsteen:'d:6 d:5',koningen:'k:Kh k:Ks',tweeringen:'ring ring',drieringen:'rings',touwen:'ropeS ropeM ropeL',warmemunt:'coin fist',omkeer:'b k:Qh',amazing:'k:10s b',doorelkaar:'k:4h b',muntvinger:'coin hand',kaartenregen:'k:Qd k:5s',duim:'thumb',handtouw:'x:weave',zeven:'d:3 d:4'});
+const moeilijk=['','Makkelijk','Even oefenen','Voor kanjers'];
+
+/* ---------- bewaren ---------- */
+const KEY='hopla-v1';let S={klaar:[],geluid:true,laatst:null};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const bewaar=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const rangen=[[0,'Leerling'],[3,'Goochelhulpje'],[10,'Goochelaar'],[25,'Tovenaar'],[50,'Supertovenaar'],[75,'Meestergoochelaar'],[trucs.length,'Koning van de magie']];
+
+/* ---------- praten ---------- */
+let stemTimer,beurt=0;const synth=window.speechSynthesis;
+const mond=a=>document.querySelectorAll('.konijn').forEach(k=>k.classList.toggle('praten',a));
+const stil=()=>{beurt++;clearTimeout(stemTimer);try{synth&&synth.cancel()}catch(e){}mond(false)};
+function zeg(s){stil();const mijn=beurt,klaar=()=>{if(mijn===beurt)mond(false)};mond(true);stemTimer=setTimeout(klaar,S.geluid&&synth?s.length*110+1500:1600);
+ if(!S.geluid||!synth)return;
+ try{const u=new SpeechSynthesisUtterance(s);u.lang='nl-NL';const v=synth.getVoices().filter(x=>/^nl/i.test(x.lang));const w=v.find(x=>/NL/.test(x.lang))||v[0];if(w)u.voice=w;u.rate=.92;u.pitch=1.2;u.onend=u.onerror=klaar;synth.speak(u)}catch(e){}}
+
+/* ---------- thuis ---------- */
+let filter='alles';
+$('kThuis').innerHTML=$('kTruc').innerHTML=konijn();
+$('chips').innerHTML=Object.entries(cats).map(([k,c])=>`<button data-f="${k}">${c[0]}</button>`).join('');
+const okS=svg(36,36,`<circle cx="18" cy="18" r="16" fill="${G}" stroke="#fff" stroke-width="3"/><path d="M10 18l6 6 10-12" fill="none" stroke="#3a2300" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>`,'ok');
+const plat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function lijst(){const q=plat($('zoek').value.trim());
+ document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
+ const r=trucs.filter(t=>(filter==='alles'||filter===t.cat||(filter==='makkelijk'&&t.lv===1)||(filter==='ster'&&S.klaar.includes(t.id)))&&(!q||plat([t.naam,t.en,t.eff,cats[t.cat][0],...t.nodig.map(n=>naamVan(n.replace(/^\d /,'')))].join(' ')).includes(q)));
+ $('lijst').innerHTML=r.map(t=>`<button class="kaart" data-t="${t.id}" style="--k:${cats[t.cat][1]}"><span class="p">${beeldje(plaat[t.id])}</span><h3>${t.naam}</h3><small>${moeilijk[t.lv]}</small>${S.klaar.includes(t.id)?okS+'<span hidden>Kan ik al</span>':''}</button>`).join('')||`<p class="leeg">${filter==='ster'&&!q?'Hier komen de trucs die jij al kunt. Ga er snel eentje leren!':'Die truc ken ik niet. Probeer een ander woord, zoals kaart of ring.'}</p>`}
+function stand(){const n=S.klaar.length,r=[...rangen].reverse().find(r=>n>=r[0]);$('rang').textContent=r[1];$('balk').style.width=n/trucs.length*100+'%';$('tel').textContent=`${n} van ${trucs.length}`;
+ const l=trucs.find(t=>t.id===S.laatst);$('verder').hidden=!l;if(l)$('verder').textContent='Verder met '+l.naam}
+const groeten=['Hoi! Ik ben Hopla. Pak je goocheldoos erbij, dan leer ik jou alle trucs!','Sst! Niemand vertellen wat je hier leert, hoor.','Kriebelt dat? Hihi! Kies maar een truc.','Weet je hoe ik in deze hoed kom? Dat is geheim!','Oefenen, oefenen, oefenen. En daarna: tadaa!'];let g=0;
+$('kThuis').onclick=()=>{g=(g+1)%groeten.length;$('groet').textContent=groeten[g];zeg(groeten[g])};
+$('zoek').oninput=lijst;
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b){filter=b.dataset.f;lijst()}};
+$('lijst').onclick=e=>{const b=e.target.closest('[data-t]');if(b)location.hash='truc-'+b.dataset.t};
+$('verras').onclick=()=>{let r=trucs.filter(t=>!S.klaar.includes(t.id));const e=r.filter(t=>t.lv===1);if(S.klaar.length<10&&e.length)r=e;if(!r.length)r=trucs;location.hash='truc-'+r[Math.random()*r.length|0].id};
+$('verder').onclick=()=>location.hash='truc-'+S.laatst;
+
+/* ---------- truc ---------- */
+let nu=null,stap=0,scroll=0;
+const SETS=[[1,'Schijf met 1 ster',['box','cards','dove','cups','hand']],[2,'Schijf met 2 sterren',['rope','hat','cards','dove','dice','hand']],[3,'Schijf met 3 sterren',['rings','hat','cards','cups','dice','hand']],[4,'Schijf met 4 sterren',['wand','dove','cups','dice','hand']]];
+const schijf=a=>svg(100,100,`<circle cx="50" cy="50" r="49" fill="#14301e"/><circle cx="50" cy="50" r="45" fill="#2d8a50" stroke="#fff" stroke-width="1.500"/>`+a.map((n,i)=>{const h=i/a.length*6.283-1.57;return mini(n,50+29*Math.cos(h),50+29*Math.sin(h),24)}).join(''));
+function oefen(){$('oefen').innerHTML=nu.id!=='schijven'?'':`<div class="oef"><h2>Oefen met de schijven</h2><p>Kies in je hoofd een plaatje. Tik dan op elke schijf waar het op staat.</p><div class="d4">${SETS.map(s=>`<button data-s="${s[0]}" aria-pressed="false" aria-label="${s[1]}">${schijf(s[2])}</button>`).join('')}</div><output id="uitslag"></output></div>`}
+$('oefen').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');
+ const aan=[...$('oefen').querySelectorAll('[aria-pressed=true]')].map(x=>+x.dataset.s),som=aan.reduce((a,b)=>a+b,0);
+ const n=SCH.find(([n])=>SETS.every(s=>s[2].includes(n)===aan.includes(s[0])));
+ $('uitslag').innerHTML=!aan.length?'':n?`${aan.join(' + ')} = ${som}. ${svg(gewoon[n[0]][1],66,gewoon[n[0]][2])}`:'Kijk nog eens goed. Staat je plaatje op nóg een schijf?'};
+function toon(praat=true){const n=nu.st.length,b=$('beeld');let kop='',s,v;
+ if(stap===0){s=nu.eff;v=plaat[nu.id];kop='Dit ziet het publiek';$('telling').textContent=moeilijk[nu.lv]}
+ else if(stap<=n){[s,v]=nu.st[stap-1];$('telling').textContent=`Stap ${stap} van ${n}`}
+ else{s=nu.tip;v='star! wand star!';kop='Tip van Hopla';$('telling').textContent=S.klaar.includes(nu.id)?'Deze kun jij al!':'Dat was de hele truc!'}
+ b.innerHTML=beeldje(v);b.classList.toggle('veel',v.trim().split(/\s+/).length>8);
+ $('legenda').style.visibility=b.querySelector('.geheim')?'visible':'hidden';
+ $('tekst').innerHTML=(kop?`<strong>${kop}</strong>`:'')+s;
+ $('stipjes').innerHTML=Array.from({length:n+2},(_,i)=>`<i class="${i<=stap?'a':''}"></i>`).join('');
+ $('vorige').disabled=stap===0;$('volgende').textContent=stap===0?'Leer mij deze truc':stap<=n?(stap===n?'Klaar!':'Volgende'):S.klaar.includes(nu.id)?'Kies een nieuwe truc':'Ik kan het!';
+ if(praat)zeg((kop?kop+'. ':'')+s)}
+function route(){const id=location.hash.replace(/^#truc-/,''),q=trucs.find(t=>t.id===id);stil();
+ if(q){if(!nu)scroll=window.scrollY;nu=q;stap=0;S.laatst=q.id;bewaar();$('thuis').hidden=true;$('truc').hidden=false;$('naam').textContent=q.naam;
+  $('spul').innerHTML=q.nodig.map(n=>{const m=n.match(/^(\d) (.+)$/),k=m?m[2]:n,l=naamVan(k);return `<div>${beeldje(k)}${m?m[1]+' '+(meer[l]||l):l}</div>`}).join('');
+  $('groot').textContent=`In het boekje: ${q.en}, bladzijde ${q.p}. ${q.fix||'De uitleg volgt het boekje.'}`;oefen();toon();window.scrollTo(0,0)}
+ else{nu=null;$('truc').hidden=true;$('thuis').hidden=false;stand();lijst();window.scrollTo(0,scroll)}}
+const naarHuis=()=>{location.hash='trucs'};
+$('terug').onclick=naarHuis;
+$('vorige').onclick=()=>{if(stap){stap--;toon()}};
+$('volgende').onclick=()=>{const n=nu.st.length;if(stap<=n){stap++;toon()}
+ else if(S.klaar.includes(nu.id))naarHuis();
+ else{S.klaar.push(nu.id);S.laatst=null;bewaar();const r=rangen.find(r=>r[0]===S.klaar.length);toon(false);
+  const s=r?`Bravo! Jij bent nu ${r[1]}!`:'Bravo! Je hebt een ster verdiend. Wat een applaus!';$('tekst').innerHTML=`<strong>Tadaa!</strong>${s}`;zeg('Tadaa! '+s);feest()}};
+$('kTruc').onclick=()=>zeg($('tekst').innerText);
+function feest(){for(let i=0;i<50;i++){const s=document.createElement('i');s.className='snip';s.style.cssText=`left:${Math.random()*100}%;background:${[R,G,B,'#fff'][i%4]};animation-duration:${1.8+Math.random()*2}s;animation-delay:${Math.random()*.6}s`;document.body.append(s);setTimeout(()=>s.remove(),4800)}}
+function geluid(){$('geluid').setAttribute('aria-label',S.geluid?'Voorlezen staat aan':'Voorlezen staat uit');$('geluid').innerHTML=svg(30,30,`<path d="M4 11h5l7-6v20l-7-6H4Z" fill="#0d3a20"/>${S.geluid?'<path d="M20 10q4 5 0 10M23 6q7 9 0 18" fill="none" stroke="#0d3a20" stroke-width="3" stroke-linecap="round"/>':'<path d="M20 11l8 8M28 11l-8 8" stroke="#c9212f" stroke-width="3.500" stroke-linecap="round"/>'}`)}
+$('geluid').onclick=()=>{S.geluid=!S.geluid;bewaar();geluid();S.geluid?zeg($('tekst').innerText):stil()};
+addEventListener('keydown',e=>{if(!nu||e.target.closest('input'))return;if(e.key==='ArrowRight'&&stap<=nu.st.length){stap++;toon()}if(e.key==='ArrowLeft'&&stap){stap--;toon()}});
+addEventListener('hashchange',route);
+geluid();if(synth)try{synth.getVoices()}catch(e){}
+route();
+window.__test={trucs,mist,beeldje,plaat};
+}
+</script></body></html>

@@ -1,0 +1,782 @@
+# touwen|Drie gelijke touwen|Classic Three Ropes|3|touw|3|rope
+> Een kort, een middel en een lang touw worden zomaar alle drie even lang!
+- Laat de drie touwen zien: kort, middel en lang. Hang ze naast elkaar in je linkerhand. De bovenkanten steken boven je hand uit. || ropeS ropeM ropeL
+- Pak de onderkant van het korte touw. Breng hem omhoog, vóór de andere touwen langs. Leg hem rechts van het lange touw. || x:six3
+- Breng nu de onderkant van het middelste touw omhoog, en daarna die van het lange touw. Leg ze steeds helemaal rechts. Je ziet nu zes uiteinden! || x:six
+- Tel vanaf links. Pak eindje nummer 3, van het lange touw. Leg het vooraan langs naar rechts, over eindje 4 heen. || x:sixmove
+- Pak met je rechterhand de drie rechter eindjes. Houd de drie linker eindjes vast in je linkerhand. Trek je handen langzaam uit elkaar. || fist < x:hook? > fist
+- Kort en lang zitten nu in elkaar gehaakt. Verstop dat haakje in je linkerhand. Het lijken drie gelijke touwen! || x:equal
+! Lukt het niet? Oefen eerst op tafel: vouw het lange touw dubbel en haak het korte touw door de vouw. Dát is het hele geheim.
+* Verduidelijkt: het boekje vertelt niet dat het korte touw vóór het lange langs moet en dat beide touwen in elkaar haken.
+# schijven|Gedachten lezen met schijven|Mind Reading Discs|3|denk|1|discs
+> Iemand denkt aan een plaatje. Jij weet precies welk plaatje het is!
+- Bij elk plaatje hoort een geheim getal. Dit lijstje moet je uit je hoofd leren. || x:discs
+- Vraag iemand om één plaatje te kiezen. Hij mag het niet zeggen! || person n:...
+- Laat de vier schijven zien. Vraag: op welke schijven staat jouw plaatje? Leg die schijven apart. || disc disc n:? disc
+- Gluur stiekem naar de achterkant van de gekozen schijven. Tel alle sterren bij elkaar op. || eye > star? star? star?
+- Het aantal sterren is het geheime getal. Zijn het er 8? Dan zijn het de bekers! || n:8 = cupD
+! Oefen hieronder met de namaakschijven. Doe bij het echte optreden eerst alsof je heel hard nadenkt. Leg je vingers tegen je hoofd en zeg: ik zie iets... ja, ik zie het!
+* Verbeterd: het boekje noemt nummer 1 'BOOK', maar op de schijf staat een rood doosje. De getallen zijn nagerekend met de foto van de schijven.
+# koningen|De vier koningen|Magic Four Kings|3|kaart|2|magic,deck
+> Lege kaarten veranderen zomaar in koningen!
+- Pak de vijf speciale kaarten uit de doos. Schuif ze zo over elkaar dat je alle koningen verstopt. Je ziet alleen witte stukken. || k:- k:- k:- k:-
+- Laat de kaarten heel kort aan het publiek zien. Zeg: kijk, allemaal lege kaarten! || eye > k:- k:-
+- Schuif ze dicht en draai ze om. Leg ze met de rug naar boven op tafel. || b b b b
+- Pak de hartenkoning en leg hem vóór op het stapeltje. || k:Kh! > b
+- Pak het stapeltje op en waaier het de andere kant op uit. Nu zie je overal koningen! || k:Ks k:Kh k:Kc k:Kd
+! Oefen het uitwaaieren voor de spiegel. Dan zie je zelf of er stiekem een koning uitsteekt.
+# zweefkaart|De zwevende kaart|Levitation|4|kaart|2|b,ring,match
+> Een speelkaart zweeft onder je hand!
+- Doe een ring om je middelvinger. || hand + ring
+- Schuif stiekem een gebruikte lucifer onder de ring, aan de kant van je handpalm. Aan beide kanten steekt een stukje uit. || ring + match?
+- Leg je hand plat op de kaart. Klem de randjes van de kaart tussen de lucifer en je vingers. || hand b
+- Til je hand heel langzaam op. De kaart gaat mee omhoog. Hij zweeft! || b! up hand
+! Gebruik een lucifer die al gebrand heeft, of een tandenstoker zonder punten. Laat nooit de onderkant van je hand zien.
+# been|Het verdwenen been|Toe-tally Magic|4|gek|1|towel
+> Je tilt een handdoek op en... je hebt nog maar één been!
+- Trek je schoenen uit. Houd een grote handdoek voor je, met de rand over je handen. Je voeten zijn te zien. || towel foot foot
+- Laat de handdoek zakken tot op de grond. Til hem weer op: kijk, twee voeten! || towel > foot foot
+- Laat de handdoek weer zakken. Buig nu stiekem één been naar achteren. || towel foot? foot
+- Til de handdoek nog een keer op. Er is één been weg! || foot! n:1
+! Ga dicht bij een stoel of muur staan, dan val je niet om. Het publiek moet recht voor je zitten.
+# zwart|De zwarte kracht|Dark Power|4|denk|1|helper
+> Jij bent op de gang, en toch weet je welk ding er gekozen is!
+- Spreek stiekem iets af met je hulpje: eerst wijs je iets zwarts aan, en meteen daarna het gekozen ding. || helper n:sst!
+- Ga de kamer uit. Het publiek kiest één ding. Je hulpje blijft erbij en weet het dus ook. || person > n:?
+- Kom terug. Je hulpje wijst allerlei dingen aan en vraagt steeds: is het deze? || cup1 pom n:nee
+- Let goed op! Wijst je hulpje iets zwarts aan? Dan zeg je nog nee. Maar het volgende ding is het goede! || black! > star
+- Zeg bij dat ding heel zeker: ja, dít is het! || star! n:ja!
+! Wil je de truc nog een keer doen? Laat je hulpje dan een ander zwart ding aanwijzen.
+# pijl|De omgekeerde pijl|Flipping Fantastic|4|gek|1|paper,glass,marker
+> Een getekende pijl draait vanzelf om!
+- Teken een grote pijl op een stuk papier. Zet het papier rechtop neer. || x:arrowr
+- Vraag: wie kan de pijl de andere kant op laten wijzen, zonder het papier aan te raken? || person n:?
+- Pak een glad, doorzichtig glas met water. || glass
+- Houd het glas vóór het papier en schuif het langzaam naar je toe. Kijk door het water: de pijl draait om! || x:arrowglass
+! Houd ongeveer een hand ruimte tussen glas en papier. Staat het glas te dichtbij, dan draait de pijl niet om.
+# koorddanser|De koorddansende bal|Walk a Thin Line|4|touw|3|ropeL,ball,thread
+> Een bal rolt over een touw, net als een koorddanser!
+- Pak het langste touw en een dun, doorzichtig draadje dat even lang is. || ropeL thread?
+- Knoop het draadje aan het begin en aan het eind van het touw vast. Touw en draad liggen nu naast elkaar. || x:track
+- Leg het touw op tafel. Leg een lichte bal in het midden, op het touw én op het draadje. || ball x:track
+- Pak de uiteinden vast. Houd met je vingers een klein beetje ruimte tussen touw en draad. Til langzaam op. || hand x:trackball hand
+- Doe één hand iets omhoog. De bal rolt over het touw. Doe dan de andere hand omhoog! || up x:trackball
+! Het touw en het draadje zijn samen een soort treinrails. Sta een stukje van het publiek af, dan ziet niemand het draadje.
+* Verbeterd: het boekje zegt dat je het draadje aan de bal knoopt. Dan kan de bal niet rollen. Het draadje hoort aan de uiteinden van het touw.
+# kauwgom|Het getal in je hoofd|Number Revealer|5|denk|1|helper,gum
+> Jij voelt aan het hoofd van je hulpje welk getal er gekozen is!
+- Zeg tegen het publiek: ik kan de gedachten van mijn hulpje lezen! || helper brain
+- Iemand fluistert een getal van 1 tot 10 in het oor van je hulpje. || person > ear
+- Ga achter je hulpje staan. Leg je handen op zijn voorhoofd en je pinken op zijn wangen. Doe je ogen dicht. || hand helper hand
+- Je hulpje kauwt nu stiekem. Is het getal 4? Dan kauwt hij precies 4 keer. || gum? n:4x
+- Jij voelt de wangen bewegen en telt mee. Zeg het getal! || n:4!
+! Je hulpje moet rustig en klein kauwen, zonder dat iemand het ziet. Kauwgom is niet eens nodig: zachtjes op je kiezen bijten werkt ook.
+# balniets|Een bal uit het niets|A Ball from Nowhere|5|bol|2|pom
+> Je vangt een onzichtbaar balletje uit de lucht, en het wordt echt!
+- Verstop een balletje in je rechterhand. Sta een beetje schuin, zodat niemand die hand goed ziet. || fist pom?
+- Teken met je linkerhand een onzichtbaar rondje in de lucht. Kijk er zelf ook naar! || hand pom?
+- Doe alsof je het onzichtbare balletje met je rechterhand vangt. || up fist
+- Zeg: Abracadabra! Doe je hand open. Het balletje is echt! || hand pom!
+! Kijk altijd naar de plek waar het publiek moet kijken. Kijk dus nooit naar je geheime hand!
+# kromkaart|De levende kaart|Card Warp|5|kaart|1|b
+> Een kaart gaat vanzelf bewegen op je hand!
+- Maak de rug van je hand vooraf stiekem een klein beetje vochtig. || hand drop?
+- Wrijf je handen warm. Zeg: ik maak toverkracht! || hand n:warm
+- Houd de kaart even tussen je warme handen. || hand b hand
+- Leg de kaart op de rug van je hand en wacht. De kaart trekt langzaam krom! || x:bend
+! Neem een oude kaart, want hij kan een beetje krom blijven. Dun karton werkt beter dan plastic.
+# azen|De vier azen|Four Ace Card Trick|5|kaart|2|deck
+> Iemand maakt zelf vier stapels, en toch ligt er op elke stapel een aas!
+- Leg de vier azen stiekem boven op het pak. || k:As? k:Ah? k:Ac? k:Ad? deck
+- Laat iemand het pak in vier stapels verdelen, op een rij. Zorg dat de stapel met de azen helemaal rechts ligt. || deck deck deck deck!
+- Begin met de linker stapel. Leg de bovenste drie kaarten één voor één onderop. || n:3 > deck
+- Leg daarna van die stapel één kaart op elk van de drie andere stapels. || deck > b b b
+- Doe precies hetzelfde met stapel 2, dan met stapel 3 en als laatste met de stapel met de azen. || deck deck deck!
+- Draai van elke stapel de bovenste kaart om. Vier azen! || k:As k:Ah k:Ac k:Ad
+! Onthoud: drie onderop, drie uitdelen. De azenstapel komt altijd als laatste.
+# buigmunt20|De buigende munt|Optical Coin Bender|5|munt|1|coin
+> Een harde munt buigt alsof hij van rubber is!
+- Houd een munt met twee handen vast. Je duimen zitten achter de munt. Je wijs- en middelvingers zitten ervoor. || hand coin hand
+- Bedek de munt zo veel mogelijk met je vingers. || coin
+- Duw je duimen een klein beetje naar voren. Draai je handen tegelijk iets naar elkaar toe. || > coin <
+- Ga weer terug en doe dit vier of vijf keer, heel rustig. De munt lijkt te buigen! || x:bendcoin
+! Trek een gezicht alsof het heel zwaar is. Dat maakt de truc twee keer zo goed!
+# lepel|De buigende lepel|Magic Spoon Bending|6|gek|1|spoon
+> Je buigt een lepel krom, en daarna is hij weer recht!
+- Zet de bolle kant van een lepel op tafel. Houd de steel met twee handen vast. || spoon table
+- Zorg dat je handen de steel bijna helemaal verstoppen. || fist spoon fist
+- Doe alsof je heel hard duwt. Laat de steel langzaam door je handen naar beneden zakken. Je handen blijven rechtop. || fist down spoon
+- Het lijkt alsof de lepel krom gaat! Trek hem dan weg en laat zien: helemaal recht. || spoon!
+! Maak een piepend geluid met je mond terwijl je duwt. Ieieiep!
+# zevende|De zevende kaart|The 7th Card|6|kaart|2|deck
+> De kaarten vertellen jou hoeveel kaarten er verschoven zijn!
+- Zoek deze kaarten op en leg ze op volgorde: 6, 5, 4, 3, 2, aas, joker, 10, 9, 8, 7. || k:6 k:5 k:4 k:3 k:2 k:A k:* k:10 k:9 k:8 k:7
+- Draai alle elf kaarten om, met de rug naar boven. Laat ze op hun plek liggen. || b b b b b b b b b b b
+- Draai je om. Iemand pakt nu steeds de kaart die helemaal rechts ligt en legt die helemaal links. Dat mag 0 tot 10 keer. || b < < < b!
+- Tel vanaf links tot de zevende kaart. Draai die om. || b b b b b b b! b b b b
+- Dat getal is hoe vaak er geschoven is! De aas is 1. Zie je de joker? Dan is er niks verschoven. || k:4 = n:4x
+! Laat de kaarten na de truc niet liggen. Leg ze eerst weer goed op volgorde voordat je hem nog een keer doet.
+* Verbeterd: in het boekje staat een boer waar een joker hoort, en de uitleg over 'minder dan zeven' klopt niet. Nagerekend: het werkt van 0 tot en met 10.
+# bekers3|Drie bekers, drie keer draaien|Cup Trick|6|bol|1|3 cupD
+> Jij krijgt alle bekers in drie keer goed. Niemand anders lukt het!
+- Zet drie bekers neer. De linker en de rechter staan rechtop. De middelste staat op zijn kop. || cupU cupD cupU
+- Zeg: ik draai steeds twee bekers tegelijk. Na drie keer staan ze allemaal op hun kop! || n:3x
+- Eerste keer: draai beker 2 en 3 om. || cupU cupU! cupD!
+- Tweede keer: draai beker 1 en 3 om. || cupD! cupU cupU!
+- Derde keer: draai beker 2 en 3 om. Klaar! || cupD cupD! cupD!
+- Nu mag een ander. Zet stiekem alleen de middelste beker rechtop. Zo is het onmogelijk! || cupD cupU! cupD
+! Bijna niemand merkt dat de bekers anders staan. Zet ze dus snel neer en praat er vrolijk doorheen.
+* Aangevuld: het boekje vertelt niet dat je de bekers voor de ander anders neerzet. Dat is juist het geheim.
+# rubberstok|De rubberen toverstok|Bend Rubber Wand|6|gek|1|wand
+> Je harde toverstok wordt slap als drop!
+- Tik met je toverstok op tafel. Tik, tik! Zeg: hij is keihard. || wand table
+- Zeg een toverspreuk. Houd de stok losjes vast tussen je duim en wijsvinger, niet precies in het midden. || hand wand
+- Houd je pols slap. Beweeg je hand rustig op en neer. || up wand down
+- De stok wiebelt mee en lijkt van rubber! || x:wobble
+! Niet te snel en niet te hard. Probeer het voor de spiegel tot je de stok ziet buigen.
+# opgooi|De kaart die wegvliegt|Toss Up Vanish|6|kaart|3|b
+> Je gooit een kaart in de lucht en hij komt nooit meer naar beneden!
+- Klem een kaart tussen je wijsvinger en je middelvinger. || hand b
+- Zwaai je hand van je heup omhoog naar je schouder, alsof je de kaart weggooit. || up b
+- Krul bij het zwaaien stiekem je vingers. Klem de kaart achter je hand, tussen duim en palm. || fist b?
+- Kijk omhoog en volg de onzichtbare kaart met je ogen. Hij is weg! || eye up
+! De rug van je hand blijft naar het publiek wijzen. Met een kleinere kaart gaat het makkelijker.
+# french|De Franse truc|The French Drop|7|bol|3|pom
+> Je pakt een balletje, blaast erop, en weg is het!
+- Houd een balletje tussen de duim en vingers van je linkerhand. || hand pom
+- Ga met je rechterhand naar het balletje, alsof je het wilt pakken. Je vingers gaan ervoor langs. || hand pom hand
+- Laat het balletje nu stiekem in je linkerhand vallen. || pom? down fist
+- Maak van je rechterhand een vuist, alsof het balletje erin zit. Kijk naar die hand en til hem op. || fist! eye
+- Blaas op je rechterhand en doe hem open. Leeg! Laat je linkerhand ondertussen rustig zakken. || hand n:weg!
+! Dit is een échte goochelaarstruc! Pak het balletje eerst tien keer echt. Dan weet je hoe het eruit moet zien.
+# roodzwart|Rood of zwart|Black or Red|7|kaart|1|deck
+> Jij vindt twee gekozen kaarten meteen terug!
+- Maak vooraf twee stapels: alle rode kaarten bij elkaar en alle zwarte kaarten bij elkaar. || k:5h k:9d n:/ k:4s k:Jc
+- Leg de stapels met de rug naar boven. Vertel niet dat ze op kleur liggen! || deck deck
+- Iemand pakt uit elke stapel één kaart en onthoudt ze allebei. || b < deck deck > b
+- Laat elke kaart in de ándere stapel terugstoppen. Zeg gewoon: stop deze hier maar in. || k:5h! > deck n:/ k:4s! > deck
+- Schud elke stapel apart. Kijk erdoorheen: één zwarte kaart bij de rode, en één rode kaart bij de zwarte. Gevonden! || k:9d k:4s! k:2h
+! Let op dat niemand de voorkant van de stapels ziet, want dan is het geheim verklapt.
+* Verbeterd: het boekje zegt dat de kaart terug moet in zijn eigen stapel. Dan is er geen verkeerde kleur en vind je niets.
+# speld|De speld door de zakdoek|Pin the Handkerchief|7|gek|3|cloth,pin,adult
+> Een speld gaat dwars door een zakdoek, maar er zit geen gat in!
+- Vraag een groot mens om te helpen, want een speld is scherp. || adult pin
+- Vouw de zakdoek dubbel. De vouw ligt naar jou toe. || cloth
+- Steek de veiligheidsspeld door beide lagen, vlak bij de vouw. Steek hem iets verder weer omhoog en doe hem dicht. || pin cloth
+- Draai de speld zo dat de punt naar jou toe wijst. Leg je linkerhand net erboven op de stof. || hand cloth pin
+- Trek de speld in één vlotte beweging omhoog. Hij schiet los, zonder scheur! || pin! up
+! Oefen met een oud lapje. Bij een nette zakdoek kan het in het begin een gaatje geven.
+# ring7|De ring op het touw|The Escaping Ring (1)|7|touw|3|rope,2 ring,table
+> Een ring zit vastgeknoopt aan een touw, terwijl iemand de uiteinden nooit losliet!
+- Verstop stiekem een tweede ring in je hand. Hij moet er precies hetzelfde uitzien. || ring fist ring?
+- Iemand rijgt de eerste ring aan het touw en houdt de twee uiteinden vast. Het midden hangt achter de tafelrand. || person rope ring
+- Duw onder de tafel een lus van het touw door je geheime ring. Haal de lus over de ring heen en trek hem aan. || x:lark?
+- Schuif met je andere hand de eerste ring naar een uiteinde. Zeg: geef mij dit eindje even. Neem de ring zo stiekem mee in je hand. || ring? > fist
+- Laat het touw zien. De ring zit eraan vastgeknoopt! || x:lark
+- Wil je hem bevrijden? Ga weer onder de tafel, maak de lus los en haal hem over de ring terug. || ring! n:vrij!
+! Leer eerst de lus om de ring. Kun je dat met je ogen dicht? Dan ben je klaar voor het publiek.
+* Herschreven: de Engelse uitleg slaat stappen over. Dit is dezelfde truc met de tweede ring, in een volgorde die klopt.
+# elastiek|Het springende elastiekje|Elastic Trickery|7|gek|2|band
+> Een elastiekje springt zomaar van je ene vinger naar je andere!
+- Hang een elastiekje om de wijsvinger van je linkerhand. || hand band
+- Trek het achter je middelvinger langs, en haak het daarna weer over je wijsvinger. || band hand
+- Laat iemand het topje van je wijsvinger vasthouden. Zo kan het elastiekje er niet af! || person hand
+- Buig nu je middelvinger. Hup! Het elastiekje springt los en hangt aan je middelvinger. || band! hand
+! Gebruik een elastiekje dat niet strak zit. Je vingers mogen er geen pijn van doen.
+# derdemunt|De derde munt|Magic Third Coin|8|munt|1|2 coin
+> Je hebt twee munten, maar iedereen ziet er drie!
+- Leg twee grote munten op elkaar. || coin coin
+- Klem ze tussen de toppen van je twee wijsvingers. || hand coin hand
+- Wrijf de munten heel snel langs elkaar, op en neer. || up coin down
+- Kijk goed! Tussen de twee munten zie je een derde munt. || coin coin? coin
+! Dit is gezichtsbedrog. Je ogen zijn te langzaam voor de snelle munten!
+# knoop1hand|Een knoop met één hand|Where Did the Knot Come From|8|touw|1|rope
+> Je schudt een touw en er zit ineens een knoop in!
+- Leg vooraf stiekem een knoop in één uiteinde van het touw. || x:knot?
+- Verstop die knoop in je hand. De rest van het touw hangt naar beneden. || fist rope
+- Pak het andere uiteinde erbij in dezelfde hand. Zeg: ik leg een knoop met één hand! || fist rope
+- Schud met je hand en laat het eindje zonder knoop vallen. Mislukt! Pak het weer op. || rope down
+- Schud nog eens en laat nu het eindje mét de knoop vallen. Tadaa! || x:knot!
+! Laat het expres twee keer mislukken. Dan is het de derde keer extra knap!
+# bekerweg|De beker is weg|The Disappearing Cup Trick|8|bol|3|cupD,cloth,band,wand,table
+> Een beker onder een doek verdwijnt helemaal!
+- Ga achter een tafel zitten. Zet de beker op zijn kop en leg de doek eroverheen. || cloth cupD
+- Schuif het elastiekje losjes over de doek, om de rand van de beker. Zo houdt de doek zijn vorm. || cloth + band
+- Pak de beker door de doek heen vast. Haal hem naar je toe, tot net over de tafelrand. || hand cloth
+- Laat de beker stiekem in je schoot vallen. Je vingers blijven rond, alsof hij er nog in zit. || cupD? down lap
+- Houd de doek omhoog. Tik erop met je toverstok en trek de doek plat. Weg! || cloth n:weg!
+! Knijp je benen tegen elkaar, anders klettert de beker op de grond. Een zachte plastic beker is het beste.
+* Verduidelijkt: in het boekje is onduidelijk waar het elastiekje zit. Hier zit het om de doek, zodat die de vorm van de beker houdt.
+# knoopweg|De knoop lost op|The Disappearing Knot (1)|8|touw|2|rope,cloth
+> Je trekt een knoop strak, en dan is hij opeens weg!
+- Maak een lus in het touw, alsof je een gewone knoop gaat leggen. || x:loop
+- Steek nu niet het eindje door de lus, maar een dubbelgevouwen stukje. Net als bij je veters. || x:slip?
+- Trek zachtjes aan. Het lijkt een echte knoop! || x:slip
+- Laat iemand er een doek overheen leggen. || cloth
+- Zeg: Abracadabra! Trek hard aan de twee uiteinden. De knoop is weg! || < rope >
+! Verstop het dubbele lusje achter je vingers. Trek vooraf niet te hard, want dan is hij al weg.
+* Aangevuld: het boekje zegt alleen 'een nepknoop'. Hier staat hoe je die maakt.
+# leeftijd|Ik weet hoe oud je bent|Tell You Your Age|8|denk|2|calc
+> Jij raadt in welke maand iemand jarig is én hoe oud hij is!
+- Geef iemand een rekenmachine. Laat hem intikken in welke maand hij geboren is. Juni is 6. || calc n:6
+- Zeg: doe het keer 2. Tel er 5 bij op. Doe het dan keer 50. || n:x2 > n:+5 > n:x50
+- Zeg: tel je leeftijd erbij op. Haal er daarna 250 af. || n:+leeftijd > n:-250
+- Vraag wat er nu staat. De laatste twee cijfers zijn de leeftijd. Wat ervoor staat is de maand! || n:10 n:21
+- Staat er 1021? Dan is het maand 10, oktober, en is hij 21 jaar! || n:1021!
+! Staat er 608? Dan is het juni en is iemand 8 jaar. De truc werkt tot en met 99 jaar. Sorry, oma van 100!
+# duim|De losse duim|Removeable Thumb Trick|9|gek|1|hand
+> Je trekt je eigen duim eraf! En zet hem er weer aan.
+- Buig je linkerduim naar binnen, zodat je hem niet meer ziet. || hand thumb?
+- Buig ook je rechterduim. Zet hem precies tegen de plek waar je linkerduim ophoudt. || thumb hand
+- Leg je rechterwijsvinger over de plek waar ze elkaar raken. Nu lijkt het één duim. || hand thumb
+- Schuif je rechterhand langzaam opzij. Au! Je duim is los! || hand > thumb!
+- Schuif hem terug en beweeg allebei je duimen. Weer heel! || thumb hand
+! Trek een gek gezicht en roep au! Kleine kinderen schrikken soms, dus laat ook zien dat alles goed is.
+# twintig|Samen twintig|Add Up to Twenty|9|denk|1|pencil,paper
+> Een som die onmogelijk lijkt. Maar jij weet het antwoord!
+- Zeg: schrijf vijf oneven cijfers op die samen 20 zijn. Oneven is 1, 3, 5, 7 of 9. || n:1 n:3 n:5 n:7 n:9
+- Laat iedereen puzzelen. Het lijkt niet te kunnen! || person n:?
+- Schrijf nu op: 13 en 5 en 1 en 1. Dat is samen 20! || n:13 + n:5 + n:1 + n:1
+- Tel de cijfers: een 1, een 3, een 5, een 1 en nog een 1. Dat zijn er vijf, en allemaal oneven! || n:1 n:3 n:5 n:1 n:1
+! Zeg altijd vijf cijfers, en niet vijf getallen. Daar zit het grapje!
+# potloodrol|Het potlood beweegt vanzelf|Incredible Moving Pencil|9|gek|1|pencil,table
+> Een potlood rolt weg zonder dat je het aanraakt!
+- Leg een rond potlood op een gladde tafel. || pencil table
+- Beweeg je hand er langzaam boven heen en weer. Kijk heel streng naar het potlood. || hand pencil eye
+- Haal je hand vlug naar je toe en blaas tegelijk zachtjes tegen het potlood. || mouth? > pencil
+- Het potlood rolt weg. Pure toverkracht! || pencil >
+! Blaas zonder geluid en met je mond bijna dicht. Praat er meteen weer overheen.
+# balansbeker|De scheve beker|Balancing a Cup|9|bol|1|cupD,pom,cloth
+> Een beker blijft schuin op zijn randje staan!
+- Leg vooraf een bolletje op tafel. Leg de doek eroverheen, zodat niemand het ziet. || cloth pom?
+- Vraag iemand om een beker op zijn randje te laten staan. Hij valt steeds om! || person cupT
+- Nu jij. Voel waar het bolletje onder de doek ligt. || hand cloth
+- Zet de beker schuin tegen het bolletje. Laat heel zachtjes los. Hij blijft staan! || cupT! pom?
+! Laat de ander proberen op een plek waar géén bolletje ligt.
+# droomkaart|De droomkaart|The Dream Card|9|kaart|3|deck
+> Jij droomde over een kaart. En de toeschouwer vindt hem voor je!
+- Laat iemand het pak goed schudden. Zeg: vannacht droomde ik over een kaart. || person deck
+- Kijk door de kaarten. Onthoud stiekem de bovenste twee: van de eerste alleen het getal, van de tweede alleen het teken. || k:7h? k:3c?
+- Een 7 en klaveren? Dan is klaveren 7 jouw droomkaart! Haal hem uit het pak en leg hem omgekeerd op tafel. || k:7c! > b
+- Iemand legt nu één voor één kaarten van het pak op een stapeltje. Na minstens tien kaarten mag hij stoppen wanneer hij wil. || deck > b
+- Leg de rest van het pak weg. Laat het stapeltje uitdelen in twee stapels: links, rechts, links, rechts. || b < deck > b
+- Draai de bovenste kaart van allebei de stapels om. De ene geeft het getal, de andere het teken. || k:7h k:3c
+- Draai je droomkaart om. Hij klopt! || k:7c!
+! Zijn de bovenste twee kaarten allebei hetzelfde teken of hetzelfde getal? Laat dan gewoon nog een keer schudden.
+* Verduidelijkt: het boekje vergeet dat je de droomkaart eerst apart legt. Nagerekend dat de twee kaarten altijd bovenop eindigen.
+# schudaas|Schudden maar!|Magic Shaker|10|kaart|3|deck
+> De schoppenaas gaat in het midden. Je schudt, en hij ligt weer bovenop!
+- Leg de schoppenaas boven op het pak. Leg er stiekem nog één andere kaart op. || k:As? < b < deck
+- Houd met je pink een kiertje open onder de bovenste twee kaarten. || x:double?
+- Pak die twee kaarten samen op, precies als één kaart. Laat de schoppenaas zien. || k:As!
+- Leg ze samen terug. Pak nu alleen de bovenste kaart en stop die in het midden. Laat hem niet zien! || b > deck
+- Schud het hele pak in je vuist heen en weer, zonder de kaarten te mengen. Draai de bovenste kaart om: de schoppenaas! || deck > k:As!
+! Twee kaarten oppakken als één heet een dubbele. Bijna elke goochelaar gebruikt hem. Oefen hem dus goed!
+* Verbeterd: het boekje laat je beide kaarten in het midden steken. Dan gaat de aas mee en ligt hij niet bovenop.
+# springkaart|Springende kaarten|Springing Cards|10|kaart|3|deck
+> De kaarten vliegen als een waterval van hand naar hand!
+- Houd het pak in je rechterhand: duim aan de ene korte kant, vingers aan de andere. || hand deck
+- Knijp zachtjes, zodat de kaarten hol gaan staan. || x:bend
+- Houd je linkerhand er vlak voor, met je vingers een beetje open. Dat is je vangnet. || deck > hand
+- Laat de kaarten één voor één onder je vingers wegspringen. || b b b > hand
+- Lukt het? Houd je handen dan steeds een stukje verder uit elkaar. || hand b b b hand
+! Oefen boven je bed. Dan hoef je de kaarten niet van de grond te rapen!
+# steen10|De verdwenen dobbelsteen|The Disappearing Die (1)|10|bol|2|d:5,wand
+> Je pakt een dobbelsteen op, en hij lost op in je hand!
+- Maak een vuist met je linkerhand. Leg de dobbelsteen bovenop, op het gaatje tussen duim en wijsvinger. || d:5 fist
+- Doe alsof je hem met je rechterhand pakt. Laat hem stiekem in je linkervuist zakken. || hand d:5? down fist
+- Houd je rechterhand dicht, alsof de dobbelsteen daarin zit. Kijk ernaar! || fist! eye
+- Pak met je linkerhand je toverstok uit je zak. Laat de dobbelsteen daar achter. || d:5? > pocket
+- Tik op je rechterhand en zeg: Abracadabra! Allebei je handen zijn leeg. || wand hand n:weg!
+! Je toverstok moet al in je zak zitten voordat je begint.
+# vliegstip|Vliegende stippen|Flying Die Dots|10|bol|2|d:5
+> Van vijf stippen vliegen er vier weg!
+- Zoek de 5 op je dobbelsteen. De 1 zit daar altijd naast. || d:5 d:1
+- Houd de steen tussen duim en wijsvinger. Het publiek ziet de 5. De 1 zit onder je vinger verstopt. || hand d:5 d:1?
+- Schud je hand kort op en neer. Rol de steen tegelijk een kwartslag. || up d:5 down
+- Nu zie je de 1. Vier stippen zijn weggevlogen! || d:1!
+! De grote beweging van je hand verstopt de kleine beweging van je vingers.
+# muntvinger|De munt op je vinger|Coin on Finger|10|munt|2|b,coin
+> De kaart schiet weg, maar de munt blijft op je vinger liggen!
+- Laat iemand de kaart en de munt bekijken. Alles is gewoon echt. || b coin
+- Leg de kaart op het topje van je wijsvinger. Leg de munt er precies boven, in het midden. || coin b hand
+- Laat eerst iemand anders het proberen. Moeilijk hè! || person n:?
+- Kun jij het? Geef dan met je andere hand een snel tikje tegen de rand van de kaart. Recht opzij! || b > hand
+- De kaart vliegt weg en de munt ligt nog op je vinger! || coin! hand
+! Eerst goed laten balanceren, dan pas tikken. Hoe sneller het tikje, hoe beter het lukt.
+* Aangevuld: het boekje stopt bij het balanceren. Het wegtikken van de kaart is de bekende afsluiter van deze truc.
+# noknoop|Knoop of geen knoop?|Knots or No Knots|11|touw|2|rope
+> Iedereen ziet een knoop, maar als je trekt is het touw recht!
+- Laat het touw voor je hangen. Maak bovenin een lus. || x:loop
+- Vouw een stukje touw dubbel en trek dat door de lus. Laat het eindje zelf achterblijven! || x:slip?
+- Laat de slordige knoop zien. Vraag: is dit een knoop of geen knoop? || x:slip
+- Trek langzaam aan allebei de uiteinden. Het touw is weer recht! || < rope >
+! Leg de tweede keer een échte knoop. Dan raadt iedereen het weer fout!
+* Aangevuld: het boekje zegt dat je het eindje erdoor haalt, maar dan wordt het een echte knoop. Het moet een dubbelgevouwen stukje zijn.
+# neus|De krakende neus|Nose Break|11|gek|1|nose
+> Krak! Het klinkt alsof je je neus breekt.
+- Was eerst je handen. Zeg: mijn neus zit een beetje scheef. || nose n:hmm
+- Leg je handen tegen elkaar om je neus, alsof je bidt. Niemand ziet nu je duimen en je mond. || hand nose hand
+- Zet stiekem je duimnagel achter de rand van je voortanden. || thumb? mouth?
+- Duw je handen opzij en laat je nagel van je tand schieten. Krak! || n:KRAK!
+- Kijk even pijnlijk, en lach dan. Er is niks aan de hand! || nose!
+! Je duwt níét echt tegen je neus. Zit je voortand los? Sla deze truc dan even over!
+# doekknoop|De doek knoopt zichzelf|Magic Knot Tie|11|touw|1|cloth
+> Je legt een knoop in een doek zonder de punten los te laten!
+- Draai een doek op tot een lang koord en leg hem op tafel. || cloth > rope
+- Vraag: wie kan hier een knoop in leggen, zonder de uiteinden los te laten? || person n:?
+- Doe jij het? Sla dan eerst je armen over elkaar. || x:arms
+- Pak met je armen over elkaar in elke hand een punt van de doek. || x:arms rope
+- Haal je armen uit elkaar en houd goed vast. Er zit een knoop in! || x:knot!
+! De knoop zat eerst in je armen, en schuift zo in de doek. Slim hè?
+# steen14|De voorspelling|Dice Trick|11|kaart|2|deck,2 d:4
+> Jij weet al welke kaart de dobbelstenen gaan kiezen!
+- Kijk vooraf stiekem welke kaart de 14e van boven is. Schrijf die kaart op een briefje. || n:14 k:8d?
+- Geef iemand twee dobbelstenen en laat hem gooien. || d:3 d:5
+- Tel de bovenkanten op. Leg zoveel kaarten van het pak op een stapeltje. Hier zijn dat er 8. || d:3 + d:5 = n:8
+- Draai allebei de dobbelstenen op hun kop. Tel de onderkanten op en leg zoveel kaarten erbij. Hier zijn dat er 6. || d:4 + d:2 = n:6
+- Draai de laatste kaart om. Het is de kaart van je briefje! || k:8d!
+! Boven en onder zijn bij een dobbelsteen altijd samen 7. Bij twee stenen dus altijd 14! Heb je maar één steen? Gebruik dan de 7e kaart.
+* Verbeterd: het boekje laat je twee keer hetzelfde aantal tellen. Dat werkt alleen als er toevallig 7 gegooid is. Het moet boven plus onder zijn.
+# potloodweg|Het verdwenen potlood|Disappearing Pencil|11|gek|2|pencil,table
+> Je drukt een potlood kapot en het is helemaal weg!
+- Ga aan tafel zitten. Leg een potlood voor je, vlak bij de rand. || pencil table
+- Leg aan elke kant een hand. Krul je vingers, zodat het potlood verstopt is. || fist pencil fist
+- Trek je handen iets naar je toe. Laat het potlood stiekem in je schoot rollen. || pencil? down lap
+- Houd je handen omhoog alsof je het potlood nog vasthebt. || fist fist
+- Klap je handen tegen elkaar en roep: krak! Je handen zijn leeg. || hand n:KRAK hand
+! Knijp je knieën tegen elkaar om het potlood te vangen. Gebruik geen scherp geslepen potlood.
+# getalkaart|Twee kaarten, één getal|The Number Card Trick|12|denk|3|deck,calc
+> Iemand noemt één getal en jij weet welke twee kaarten hij heeft!
+- Haal alle tienen, boeren, vrouwen en koningen uit het pak. Een aas telt als 1. || k:A k:2 n:... k:9
+- Iemand schudt en kiest stiekem een kaart. Zeg: doe het getal keer 2. || k:1? n:x2
+- Zeg: tel er 5 bij op. Doe het dan keer 5. || n:+5 > n:x5
+- Iemand kiest een tweede kaart. Zeg: tel die er ook bij op. Wat komt eruit? || n:+ k:4?
+- Haal er in je hoofd stiekem 25 af. Bij 39 houd je 14 over. || n:39 > n:-25? > n:14
+- 14 betekent: een 1 en een 4. Dus een aas en een vier! || k:A! k:4!
+! Oefen eerst het sommetje: min 25. Of zeg hardop: haal er nu nog 25 af. Dat is makkelijker.
+* Verbeterd: in het boekje ontbreekt dat je er 25 af moet halen. Zonder die stap klopt het antwoord nooit.
+# onderste|De geheime onderste kaart|Bottom Card Trick|12|kaart|2|deck
+> Iemand zegt stop, en jij weet al welke kaart er dan komt!
+- Gluur stiekem naar de onderste kaart van het pak en onthoud hem. || eye k:9h?
+- Houd het pak van bovenaf in je rechterhand, met de rug naar boven. || hand deck
+- Trek met je linkerhand steeds een paar kaarten van de bóvenkant af. Laat ze in je linkerhand vallen. || deck > b b
+- Vraag iemand om stop te zeggen. Stop dan ook echt! || person n:stop!
+- Til je rechterhand op en laat de onderste kaart zien. Kijk zelf de andere kant op. || k:9h
+- Dat is altijd de kaart die jij al wist. Zeg langzaam: het is... harten negen! || k:9h!
+! De kaarten in je rechterhand houden altijd dezelfde onderste kaart. Dat is het hele geheim!
+* Verduidelijkt: de Engelse uitleg is onduidelijk over hoe jij de kaart weet. Dit is dezelfde truc in een vorm die altijd werkt.
+# armknoop|De onmogelijke knoop|Impossible Knot Trick|12|touw|1|rope
+> Je laat het touw geen moment los, en toch komt er een knoop in!
+- Leg een touw recht voor je op tafel. || rope
+- Sla je armen over elkaar. || x:arms
+- Buig voorover en pak in elke hand een uiteinde. Je armen blijven over elkaar. || x:arms rope
+- Haal je armen langzaam uit elkaar. Er verschijnt een knoop! || x:knot!
+! Laat eerst iemand anders proberen. Bijna niemand denkt eraan om eerst zijn armen over elkaar te doen.
+# spiegel|Spiegelkaarten|The Mirror|12|kaart|3|deck
+> Je schudt de kaarten, maar rood en zwart vinden elkaar steeds weer!
+- Leg vooraf het hele pak om en om: rood, zwart, rood, zwart. Geen jokers! || k:4h k:9s k:Kd k:2c
+- Maak twee stapels. Kijk stiekem naar de onderste kaarten: de ene moet rood zijn, de andere zwart. Anders pak je één kaart meer. || deck k:4h? n:/ deck k:9s?
+- Schud de twee stapels één keer in elkaar, met de kaarten tussen elkaar door. || deck > deck < deck
+- Pak de bovenste kaart en leg hem open neer. Rood gaat links, zwart gaat rechts. || k:5d n:/ k:8c
+- Leg de volgende kaart dicht op een eigen stapeltje ernaast. Ga zo door met het hele pak: één open, één dicht. || k:5d b! n:/ k:8c b!
+- Draai de dichte stapels om. Naast rood ligt alles zwart, en naast zwart ligt alles rood! || k:5d k:2s n:/ k:8c k:6h
+! Je mag maar één keer schudden. Schud je twee keer, dan is de tovenarij kapot.
+* Verbeterd: volgens het boekje schud je niet. Dan krijg je maar één stapel. Met één keer in elkaar schudden klopt het altijd, dat is nagerekend.
+# dertien|Dertien stapels|Number 13|12|kaart|2|deck
+> Na al dat delen liggen alle vieren bij elkaar, en alle koningen, en alles!
+- Leg het pak vooraf op volgorde: aas tot en met koning, vier keer achter elkaar. Geen jokers! || k:A k:2 k:3 n:... k:K
+- Doe alsof je schudt, maar pak alleen steeds de bovenste helft en leg die onderop. Dat mag zo vaak je wilt. || deck > deck
+- Deel dertien stapels uit, van links naar rechts. || b b b n:... b
+- Begin weer bij de eerste stapel en ga door tot alle kaarten op zijn. Elke stapel heeft vier kaarten. || n:4x b
+- Tik op elke stapel en draai hem om. In elke stapel zitten vier dezelfde! || k:8s k:8h k:8c k:8d
+! Een pak zo doorsteken heet couperen. De volgorde blijft dan gewoon goed.
+* Verbeterd: het boekje zegt dat de kaarten op soort gesorteerd liggen (harten bij harten). Het worden juist vier dezelfde waarden.
+# doorelkaar|Alles door elkaar|Mixed Up Cards|13|kaart|3|deck
+> Open en dichte kaarten door elkaar, en ineens liggen ze allemaal weer goed!
+- Houd het pak met de rug naar boven. Pak een paar kaarten van boven, draai ze om en leg ze terug. || b b > k:4h k:9s
+- Pak nu iets méér kaarten dan net. Draai dat hele stapeltje om en leg het terug. || n:meer! deck
+- Doe dit steeds weer, en pak elke keer meer kaarten. Ga door tot je het hele pak hebt gehad. || k:5d b k:Jc b
+- Het lijkt een grote puinhoop. Maar stiekem ligt er boven een open stuk en onder een dicht stuk. || k:5d? k:Jc? n:/ b b
+- Zoek de plek waar ze elkaar raken. Haal daar het pak uit elkaar en draai stiekem één helft om. || deck n:/ deck
+- Schud de twee helften samen en spreid alles uit. Alle kaarten liggen dezelfde kant op! || b b b b b
+! De regel is: pak altijd meer kaarten dan de vorige keer. Dan gaat het altijd goed.
+* Verduidelijkt: het boekje vergeet dat je steeds méér kaarten moet pakken en dat je één helft moet omdraaien.
+# min5|Raad het getal|Number Guessing|13|denk|1|brain
+> Iemand bedenkt een getal. Jij weet het!
+- Zeg: neem een getal van 1 tot 10 in je hoofd. Fluister het in het oor van je buurman. || person > ear
+- Zeg: doe het keer 2. Tel er 10 bij op. || n:x2 > n:+10
+- Zeg: deel het nu door 2. Wat komt eruit? || n::2 > n:12
+- Haal er in je hoofd 5 af. Dat is het geheime getal! || n:12 - n:5? = n:7!
+! Doe de truc niet te vaak bij dezelfde mensen, want slimme rekenaars komen erachter.
+# speltruc|De kaarten luisteren|Counting Cards|13|kaart|3|deck
+> Je spelt de naam van een kaart, en precies die kaart komt tevoorschijn!
+- Pak dertien kaarten en leg ze in deze volgorde. De 3 ligt bovenop en de 5 helemaal onderop. || k:3 k:9 k:7 k:A k:10 k:6 k:4 k:Q k:2 k:J k:K k:8 k:5
+- Houd het stapeltje met de rug naar boven. Zeg: mijn kaarten kunnen luisteren! || b ear
+- Spel het woord A-A-S. Leg bij elke letter de bovenste kaart onderop. || n:A n:A n:S
+- Draai nu de volgende kaart om. Het is de aas! Leg hem weg. || k:A!
+- Ga verder met T-W-E-E, D-R-I-E, V-I-E-R en zo door. Bij elke letter gaat er één kaart onderop. || n:T n:W n:E n:E > k:2!
+- Spel op het laatst B-O-E-R, V-R-O-U-W en K-O-N-I-N-G. Alles klopt! || k:J k:Q k:K
+! Schrijf V-I-J-F met vier letters. Op je kaarten is de boer een J, de vrouw een Q en de koning een K.
+* Verbeterd: met gewone volgorde (zoals in het boekje) werkt dit niet. Deze volgorde is speciaal uitgerekend voor Nederlandse woorden.
+# bekerspom|Bolletjes door de bekers|Cup and Pom Pom Trick|13|bol|3|3 cupD,4 pom
+> De bolletjes gaan dwars door de bekers heen!
+- Je hebt drie bekers en vier bolletjes nodig. Het vierde bolletje is geheim! Stop het in de middelste van drie gestapelde bekers. || cupU cupU! pom? cupU
+- Zet de bekers vlot één voor één op hun kop op een rij. Het geheime bolletje zit nu onder de middelste. || cupD cupD pom? cupD
+- Leg bolletje 1 boven op de middelste beker. Zet de twee andere bekers eroverheen. || pom cupD
+- Tik op de stapel en til hem in één keer op. Het bolletje ging erdoorheen! || wand > pom!
+- Draai de stapel om en haal de bekers weer uit elkaar. In de middelste zit nog een bolletje. Zet die beker over het bolletje op tafel. || cupD pom pom?
+- Doe hetzelfde met bolletje 2, en daarna met bolletje 3. Aan het eind liggen er drie! || pom pom pom!
+! Beweeg de bekers vlot en soepel. Dan valt het geheime bolletje er niet uit. Heb je geen vierde bolletje? Maak een propje van papier en neem dan vier gelijke propjes.
+* Verbeterd: het boekje verzwijgt het extra, geheime bolletje. Zonder dat bolletje kan de truc niet.
+# lift|De lift|The Elevator Trick|13|kaart|3|deck
+> De schoppenaas neemt de lift, helemaal naar de bovenste verdieping!
+- Leg de schoppenaas boven op het pak, en leg er stiekem nog een kaart bovenop. De aas is dus de tweede. || b k:As? deck
+- Houd met je pink een kiertje open onder die twee kaarten. || x:double?
+- Til ze samen op als één kaart. Zeg: kijk, de schoppenaas woont boven. Leg ze terug. || k:As!
+- Pak de bovenste kaart, maar laat hem niet zien. Stop hem in het midden en zeg: de aas gaat naar beneden. || b > down deck
+- Knip met je vingers. Ping! De lift gaat omhoog. || up n:ping!
+- Draai de bovenste kaart om. De aas is weer boven! || k:As!
+! Doe een liftstem: derde verdieping, tweede verdieping... Zo let niemand op je handen.
+* Verbeterd: in het boekje is de volgorde van de aas en de andere kaart omgedraaid.
+# muntdoek|De munt door de doek|Coin Through Piece of Cloth|14|munt|3|coin,cloth
+> Een munt gaat dwars door een doek. En er is geen gaatje!
+- Houd een munt rechtop tussen je duim en vingers. Leg de doek eroverheen. || coin cloth
+- Klem stiekem een klein vouwtje van de doek tussen je duim en de achterkant van de munt. || thumb? cloth
+- Til de voorkant van de doek op en laat de munt zien. Hij is er echt nog! || cloth up coin
+- Laat nu allebei de kanten van de doek naar voren vallen. De munt zit nu stiekem aan de buitenkant. || cloth coin?
+- Draai de doek strak om de munt heen. || cloth
+- Duw de munt langzaam omhoog. Hij komt dwars door de doek! Laat zien dat er geen gat zit. || coin! cloth
+! Houd de achterkant van de doek naar jezelf toe tot de munt eruit komt.
+# omkeer|De omgekeerde kaart|Reverse Card Trick|14|kaart|2|deck
+> De gekozen kaart draait zichzelf om in het pak!
+- Draai vooraf stiekem de onderste kaart om. || deck k:4c?
+- Iemand kiest een kaart en laat hem aan iedereen zien. || person k:Qh
+- Iedereen kijkt naar de kaart. Draai dan stiekem het hele pak om. Het lijkt nog gewoon dicht! || deck? 
+- Laat de kaart in het midden terugsteken. Houd het pak goed bij elkaar. || k:Qh > deck
+- Draai het pak achter je rug weer om. Draai daar ook de onderste kaart weer goed. || deck fist?
+- Spreid de kaarten uit. Eén kaart ligt andersom: de gekozen kaart! || b b k:Qh! b b
+! Spreid het pak niet uit voordat de kaart terug is. Dan ziet iedereen dat het omgedraaid is.
+# waaier|De waaier met één hand|One-Handed Fan Trick|14|kaart|3|deck
+> Met één hand maak je een prachtige kaartenwaaier!
+- Houd het pak in de hand waarmee je schrijft. Je duim ligt voorop, onderaan bij een hoek. || hand deck
+- Je middelvinger en ringvinger liggen aan de achterkant. || hand deck
+- Laat je vingers een klein beetje losser. Schuif je duim opzij als een ruitenwisser. || deck >
+- Duw je vingers tegelijk de andere kant op. De waaier gaat open! || x:fan
+! Begin met een half pak, dat is makkelijker voor kleinere handen. Nieuwe, gladde kaarten werken het beste.
+# sleutel|De ring op het gesloten touw|Key and the Rope|14|touw|3|rope,ring,person
+> Je polsen zitten vast aan een touw, en toch komt er een ring op!
+- Laat iemand aan elk eind van het touw een lus maken. Doe die losjes om je polsen. || hand rope hand
+- Pak een ring. Zeg: ik krijg deze ring op het touw, zonder mijn polsen los te maken! || ring n:!
+- Draai je om. Vouw het midden van het touw dubbel en steek dat door de ring. || x:lark?
+- Schuif deze lus onder het touw om je pols door, aan de binnenkant, richting je vingers. || rope > hand
+- Haal de lus over je vingers heen naar de rug van je hand, en trek hem onder het polstouw terug. || rope hand
+- Draai je weer om. De ring hangt aan het touw! || ring! rope
+! De touwen om je polsen moeten los zitten. Knoop nooit iets strak, en doe een touw nooit om je nek.
+* Aangevuld: het boekje stopt halverwege. Hier staat ook hoe de ring echt op het touw komt.
+# springknoop|De springende knoop|The Jumping Rope|14|touw|2|ropeL,ropeS
+> Een knoop springt zomaar van het touw af!
+- Neem een lang touw en een klein stukje touw in dezelfde kleur. || ropeL ropeS
+- Vouw het lange touw dubbel. Knoop het kleine stukje losjes om de vouw. || x:fold
+- Nu lijkt het alsof er twee touwen aan elkaar geknoopt zijn. Laat het zien! || x:fold!
+- Pak in elke hand een eind en trek hard. De knoop springt eraf! || < rope > ropeS!
+! Zeg: ik maak van twee touwen weer één touw. Dan snapt het publiek hoe knap het is.
+# nepschud|Nep schudden|False Card Shuffle|15|kaart|3|deck
+> Je schudt en schudt, maar jij weet precies waar de kaart blijft!
+- Zorg dat de geheime kaart onderop ligt. || deck k:Js?
+- Houd het pak op zijn kant in je linkerhand. De geheime kaart ligt tegen je vingers. || hand deck
+- Pak met je rechterhand het grote middenstuk eruit. Je linkervingers houden de geheime kaart tegen. || deck < k:Js?
+- Laat de kaarten in kleine stapeltjes weer op de geheime kaart vallen. || b b b > k:Js?
+- Doe dit een paar keer. De geheime kaart ligt nog steeds onderop! || k:Js!
+! Kijk niet naar je handen, maar praat met het publiek. Dan lijkt het gewoon schudden. Goed te gebruiken bij de geheime onderste kaart!
+# zeven|Het geheim van de dobbelsteen|The Key to Tricks|15|denk|1|d:3
+> Jij weet welk getal er onder de dobbelsteen zit, zonder te kijken!
+- Dit is het geheim: boven en onder zijn samen altijd 7! || d:3 + d:4 = n:7
+- Laat iemand gooien en kijk naar de bovenkant. || d:6
+- Reken stiekem: 7 min de bovenkant. Is het een 6? Dan zit er een 1 onder. || n:7 - n:6 = n:1
+- Zeg het getal en laat de steen optillen. Het klopt! || d:1!
+! Kun je het al vlug? 1 hoort bij 6, 2 hoort bij 5, en 3 hoort bij 4.
+# bekerplat|Beker door de tafel|Make a Cup Disappear|15|bol|3|cupD,pom,cloth,table
+> Het bolletje moest verdwijnen, maar oeps... de beker is weg!
+- Ga aan tafel zitten. Leg een bolletje neer, zet de beker eroverheen en leg de doek over de beker. || pom cupD cloth
+- Zeg: ik laat het bolletje verdwijnen! Druk de doek goed om de beker. || hand cloth
+- Til beker en doek samen op en haal ze naar je toe. Het bolletje ligt er nog. Oei, mislukt! || pom! eye
+- Iedereen kijkt naar het bolletje. Laat de beker nu stiekem in je schoot vallen. De doek houdt zijn vorm. || cupD? down lap
+- Zet de lege doek weer over het bolletje, alsof de beker er nog in zit. || cloth pom
+- Sla de doek met je hand plat. Pats! De beker is door de tafel gegaan! || hand down cloth
+! Met een vel krantenpapier of aluminiumfolie in plaats van de doek blijft de vorm nog beter staan.
+* Herschreven: de titel zegt dat de beker verdwijnt, maar de tekst laat het bolletje verdwijnen. Dit is de klassieke truc die bij de titel hoort.
+# muntweg|De munt is weg|Disappearing Coin|15|munt|1|coin,table
+> Een munt op tafel lost op in je hand!
+- Ga aan tafel zitten. Leg een munt vlak bij de rand. || coin table
+- Leg de vingers van je linkerhand over de munt, zodat je hem niet meer ziet. || hand coin?
+- Schuif de munt naar je toe en laat hem stiekem in je schoot vallen. || coin? down lap
+- Doe alsof je de munt oppakt en maak een vuist. Kijk ernaar! || fist! eye
+- Draai je hand om en doe hem langzaam open. Leeg! || hand n:weg!
+! Doe het in één beweging: schuiven en meteen oppakken. Trek een trui aan, dan rinkelt de munt niet.
+# waaier2|De omgekeerde waaier|Reverse One-Handed Fan|15|kaart|3|deck
+> Een waaier, maar nu de andere kant op!
+- Houd het pak in je rechterhand. Je duim zit aan de ene kant, je vingers aan de andere. || hand deck
+- Krul je middelvinger, ringvinger en pink een beetje onder het pak. || hand deck
+- Duw de kaarten met je middelvinger naar buiten. Dan met je ringvinger, en dan met je pink. || deck >
+- Geef met je wijsvinger het laatste duwtje. De waaier gaat helemaal open! || x:fan
+! Leer eerst de gewone waaier. Deze is de moeilijkste van de twee.
+# tweeringen|Twee ringen vallen los|Roped Rings|16|touw|2|rope,2 ring
+> Twee ringen hangen aan een touw, en springen er één voor één af!
+- Vouw het touw dubbel. Steek de vouw door de twee ringen. || x:fold ring ring
+- Verstop de vouw in je linkerhand en houd hem met je duim vast. Houd de uiteinden in je rechterhand. || fist? ring ring fist
+- Laat zien dat de ringen aan het touw hangen. Schud er maar mee! || ring rope ring
+- Blaas op de eerste ring. Laat de vouw heel even los en vang hem weer. Eén ring valt eraf! || ring! down
+- Blaas nog een keer en laat de vouw helemaal los. De tweede ring is ook vrij! || ring! ring!
+! Houd je linkerhand met de rug naar het publiek. Dan ziet niemand de vouw.
+* Herschreven: de Engelse uitleg is niet te volgen. Hier zit het touw dubbel door de ringen en verstop je de vouw.
+# papiermunt|De munt in het pakje|Vanishing Coin|16|munt|2|coin,paper
+> Je vouwt een munt in papier. Je scheurt het open en... leeg!
+- Leen een munt van iemand. Leg hem midden op een blaadje papier. || person coin paper
+- Vouw de onderkant van het papier omhoog, over de munt. Laat bovenaan een stukje papier uitsteken. || paper coin?
+- Vouw de linker- en rechterkant naar achteren. Vouw de bovenkant niet dicht! Daar zit een geheime opening. || paper n:open?
+- Laat iemand voelen dat de munt erin zit. Draai het pakje daarna op zijn kop. || person paper
+- De munt glijdt stiekem in je hand. Doe hem in je zak terwijl je je toverstok pakt. || coin? > pocket
+- Scheur het papier in stukjes. De munt is weg! || paper paper n:weg!
+! Vergeet niet om de munt terug te geven! Haal hem bijvoorbeeld achter iemands oor vandaan.
+* Verduidelijkt: het boekje vertelt niet dat één kant open moet blijven, zodat de munt eruit kan.
+# ring16|De ontsnapte ring|The Escaping Ring (2)|16|touw|2|rope,ring,cloth
+> Een ring zit vast aan een touw. Onder de doek ontsnapt hij!
+- Vouw het touw dubbel en steek de vouw door de ring. || x:fold ring
+- Haal de twee uiteinden door de lus en trek aan. De ring zit vast! || x:lark
+- Laat iemand de twee uiteinden vasthouden en leg een doek over de ring. || person cloth
+- Voel onder de doek. Maak de lus losser, trek hem wijd en haal hem over de hele ring heen. || x:lark?
+- De ring is vrij! Haal de doek weg. || ring! n:vrij!
+! Het touw hoeft nooit los bij de uiteinden. Oefen eerst zonder doek, dan zie je hoe de lus over de ring glijdt.
+* Verduidelijkt: het boekje zegt alleen dat je de knoop losser maakt. De lus moet over de ring heen.
+# luchtkaart|Een kaart uit de lucht|Card Out of Thin Air|16|kaart|3|b
+> Je grijpt in de lucht, en je hebt een kaart!
+- Klem een kaart plat in je handpalm. De rug van je hand wijst naar het publiek. || hand b?
+- Beweeg je hand naar voren, alsof je iets uit de lucht pakt. || up hand
+- Duw de kaart tegelijk met je duim omhoog, tot hij tussen duim en wijsvinger staat. || thumb? b
+- Daar is hij! Je kunt hem ook achter iemands oor vandaan halen. || ear > k:Ah!
+! Oefen zittend voor een spiegel. Kijk of er geen puntje van de kaart uitsteekt.
+# dezinnen|De gedachtelezer|Mind Reader|16|denk|1|helper,3 star
+> Drie dingen op een rij. Jij weet welke gekozen is!
+- Zet drie verschillende dingen op een rij: links, midden en rechts. || cup1 pom coin
+- Leer met je hulpje deze geheime zinnen. Links is: kom maar terug! Midden is: oké, we hebben iets gekozen. Rechts is: we zijn klaar! || n:links n:midden n:rechts
+- Ga de kamer uit. Het publiek kiest één ding. Je hulpje kijkt mee. || person > pom!
+- Je hulpje roept je terug met de goede zin. Luister goed! || helper ear
+- Doe alsof je gedachten leest en wijs het goede ding aan. || brain pom!
+! Loop er eerst langzaam omheen en kijk iedereen in de ogen. Lekker spannend!
+# steen17|De dobbelsteen in je vuist|The Disappearing Die (2)|17|bol|2|d:6,wand
+> De dobbelsteen ligt op je vuist. Eén tik en hij is weg!
+- Maak een vuist met je linkerhand, met je duim bovenop. Leg de dobbelsteen op je vuist. || d:6 fist
+- Pak hem zogenaamd met je rechterhand. Maak je linkervuist iets losser, zodat hij erin zakt. || d:6? down fist
+- Loop met je dichte rechterhand een stukje van je linkerhand weg. || fist! >
+- Pak met links je toverstok uit je zak en laat de dobbelsteen daar achter. || d:6? > pocket
+- Tik en zeg je toverspreuk. Je hand is leeg! || wand hand n:weg!
+! Dit is dezelfde truc als De verdwenen dobbelsteen. Kun je die al? Verzin dan hier je eigen toverspreuk bij!
+# tandenstokers|De weglopende tandenstokers|Runaway Toothpicks|17|gek|1|5 tooth,plate,soap
+> De tandenstokers zwemmen ineens van elkaar weg!
+- Doe een laagje water in een diep bord. || plate
+- Leg vier tandenstokers op het water, in een vierkant. || x:square
+- Doop de punt van de vijfde tandenstoker vooraf stiekem in afwasmiddel. || tooth soap?
+- Prik met die punt heel zachtjes in het water, midden in het vierkant. || x:square tooth
+- Zoef! Ze schieten allemaal weg. || x:squareopen
+! Wil je het nog een keer doen? Spoel het bord dan goed schoon en neem nieuw water. Met zeep erin werkt het niet meer.
+# pompomweg|Het bolletje onder de doek|Pom Pom Trick|17|bol|1|pom,cloth,helper
+> Iedereen voelt het bolletje onder de doek, en toch verdwijnt het!
+- Leg een bolletje op je hand en leg de doek eroverheen. || hand pom cloth
+- Laat een paar mensen onder de doek kijken. Zit het bolletje er nog? Ja! || person eye pom
+- Laat je geheime hulpje als laatste kijken. Die pakt stiekem het bolletje mee! || helper < pom?
+- Zeg: Abracadabra! Trek de doek weg. Je hand is leeg. || cloth hand n:weg!
+! Je hulpje moet daarna ook zeggen: ja hoor, hij zit er nog!
+* Aangepast: het boekje laat iedereen wegkijken terwijl jij het bolletje pakt. Met een geheim hulpje is het veel mooier.
+# warmemunt|De warme munt|Hot Money|17|munt|1|6 coin,bag
+> Jij vindt met je ogen dicht de gekozen munt!
+- Doe een paar munten in een zak of bakje. Ze moeten koel zijn. || coin coin coin bag
+- Iemand pakt er één munt uit en onthoudt hem. || person coin!
+- Laat iedereen de munt om de beurt stevig vasthouden. Zeg: denk goed aan de munt! || fist coin fist
+- De munt gaat terug in de zak. Doe je ogen dicht en voel snel. || bag hand
+- Eén munt is warmer dan de rest. Dat is hem! || coin! n:warm
+! Voel meteen, want de munt koelt snel af. Leg de zak vooraf een tijdje op een koele plek.
+# rubberpotlood|Het rubberen potlood|The Rubber Wobbly Pencil|17|gek|1|pencil
+> Een gewoon potlood lijkt van elastiek!
+- Houd een potlood losjes vast tussen duim en wijsvinger, bij het uiteinde. || hand pencil
+- Houd je pols lekker slap. || hand
+- Beweeg je hand vlug kleine stukjes op en neer. Het potlood wiebelt als rubber! || x:wobble
+! Vraag iemand om het daarna na te doen. Zeg dan: jij hebt vast een hard potlood gepakt!
+# heelstokje|De hele tandenstoker|The Magic Toothpick|17|gek|2|2 tooth,cloth
+> Krak, de tandenstoker is gebroken. En toch is hij nog heel!
+- Schuif vooraf stiekem een tandenstoker in de zoom van de doek. Dat is het omgenaaide randje. || cloth tooth?
+- Leg de tweede tandenstoker midden op de doek en laat hem goed zien. || cloth tooth
+- Vouw de doek dicht. Zorg dat de geheime tandenstoker uit de rand bovenop komt. || cloth
+- Laat iemand die tandenstoker door de stof heen breken. Krak! || person n:KRAK
+- Vouw de doek open. De tandenstoker is nog helemaal heel! || tooth!
+! Geef de hele tandenstoker weg om te bekijken, maar houd de doek zelf vast.
+# amazing|De verdwaalde kaart|The Amazing Card Trick|18|kaart|2|deck
+> Er ligt één kaart verkeerd om, en dat is precies de gekozen kaart!
+- Draai vooraf stiekem de onderste kaart van het pak om. || deck k:2d?
+- Waaier de kaarten uit, maar laat de onderste niet zien. Iemand kiest een kaart. || b b b! b
+- Hij kijkt naar zijn kaart. Draai jij dan stiekem het pak om. || person k:10s
+- Laat hem de kaart terugstoppen in het pak. || k:10s > deck
+- Draai het pak stiekem terug, en zet ook de onderste kaart weer goed. Spreid alles uit. || b b k:10s! b b
+! Deze truc lijkt op De omgekeerde kaart. Laat het pak nu eens een dutje doen onder een doek en draai het daar om.
+# muntwaarde|Welke munt is het?|The Value of the Coin|18|munt|1|coin,paper,pencil
+> Een munt ligt onder een papier. Jij weet welke, zonder te kijken!
+- Draai je om. Iemand legt een munt op tafel met een dun blaadje erop. || coin? paper
+- Draai je terug. Zeg: ik kan door papier heen kijken! || eye paper
+- Houd het potlood schuin en kras zachtjes over het papier. || pencil paper
+- Kijk! De munt verschijnt vanzelf op het blaadje. || coin!
+! Houd het papier goed stil. Een zacht potlood werkt het beste.
+# magickaart|De kaart die alles weet|The Magic Card Trick|18|kaart|2|deck
+> Jij hebt niet gekeken, maar je kaart weet hoeveel er verschoven is!
+- Leg deze elf kaarten op een rij: 6, 5, 4, 3, 2, aas, joker, 10, 9, 8, 7. || k:6 k:5 k:4 k:3 k:2 k:A k:* k:10 k:9 k:8 k:7
+- Draai ze op hun plek om, met de rug naar boven. || b b b b b b b b b b b
+- Iemand schuift kaarten van helemaal rechts naar helemaal links, één voor één. Jij kijkt weg! Hoogstens tien keer. || b! < < < b
+- Tik met je toverstok op de zevende kaart van links en draai hem om. || b b b b b b b! b b b b
+- De kaart vertelt hoeveel er verschoven zijn. Bij de joker is dat nul! || k:8! = n:8x
+! Dit is dezelfde truc als De zevende kaart. Draag de kaarten nu eens voor als een echte waarzegger!
+# draadknoop|De knoop die knapt|The Disappearing Knot (2)|18|touw|2|rope,thread
+> Eén ruk, en de knoop in je touw is verdwenen!
+- Knoop vooraf een lusje van heel dun naaigaren losjes om het touw. || rope thread?
+- Steek een eind van het touw door het lusje, en dan nog een keer terug. Het lijkt een knoop! || x:slip
+- Laat de knoop van een afstandje zien. || eye x:slip
+- Trek hard aan allebei de uiteinden. Het draadje knapt en de knoop is weg! || < rope >
+! Neem garen in de kleur van het touw. Gebruik dun naaigaren, want sterk draad knapt niet.
+# lepel2|De mysterieuze lepel|Mystical Bending Spoon|18|gek|2|spoon,table
+> Je buigt een metalen lepel met je blote handen!
+- Zet de punt van een lepel op tafel. Pak de steel met twee handen vast, boven elkaar. || spoon table
+- Doe alsof je heel hard naar beneden duwt. Kreun er een beetje bij! || fist down spoon
+- Laat de steel stiekem achterover zakken, tegen je pink aan. Je handen blijven rechtop staan. || fist spoon?
+- Het lijkt alsof de lepel krom is! Zet hem dan langzaam weer rechtop. || spoon!
+! Hierbij kantelt de lepel echt achter je handen. Zorg dus dat er niemand naast je zit.
+# verdwijning|De grote verdwijning|The Disappearance|19|bol|1|d:4,cloth,helper
+> Iedereen lacht je uit. Maar dan is de dobbelsteen écht weg!
+- Spreek stiekem af met een geheim hulpje. Niemand mag weten wie het is. || helper n:sst!
+- Leg een dobbelsteen op tafel en leg er een doek overheen. || d:4 cloth
+- Zeg: Abracadabra, hij is weg! Laat een paar mensen onder de doek kijken. Ze lachen, want hij ligt er nog. || person eye d:4
+- Laat je hulpje als laatste kijken. Die neemt de dobbelsteen stiekem mee in zijn hand. || helper < d:4?
+- Zeg nog een keer: Abracadabra! Trek de doek weg. Nu is hij echt weg! || cloth n:weg!
+! Doe alsof je je schaamt als ze lachen. Dan is het einde extra leuk.
+# vliegring|De klimmende ring|Flying Ring|19|touw|3|wand,ring,thread
+> Een ring klimt vanzelf omhoog langs je toverstok!
+- Knoop een dun, bijna onzichtbaar draadje aan de bovenkant van je toverstok. || wand thread?
+- Knoop het andere eind aan een knoop van je trui of aan je broekriem. || thread? person
+- Houd de stok rechtop. Laat de ring over de stok én over het draadje zakken. || ring down wand
+- Beweeg de stok langzaam van je af. Het draadje trekt strak en duwt de ring omhoog! || x:climb
+- Beweeg de stok weer naar je toe. De ring zakt naar beneden. || down ring
+- Trek aan het eind stiekem het draadje los. Iedereen mag alles bekijken. || wand ring!
+! Draag een donkere trui, dan zie je het draadje niet. Wijs met je andere hand naar de ring, alsof je hem bestuurt.
+* Verbeterd: in het boekje zit het draadje aan de ring. Dan klimt hij niet goed. Het werkt als het draadje dóór de ring naar je kleren loopt.
+# elastiekring|De ring rijdt omhoog|Levitating Ring|19|gek|3|band,ring,adult
+> Een ring glijdt helemaal vanzelf omhoog over een elastiekje!
+- Knip een elastiekje door, zodat het een lang lint wordt. Vraag een groot mens om hulp met knippen. || band > thread
+- Rijg de ring eraan. Houd één eind vast in je linkerhand. || hand ring thread
+- Pak met je rechterhand het elastiekje dicht bij je linkerhand vast. De rest zit verstopt in je rechterhand. || fist ring fist?
+- Trek je handen uit elkaar, zodat het strak staat. Houd je linkerhand hoger. De ring ligt bij je rechterhand. || x:slope
+- Laat het verstopte stuk heel langzaam door je rechtervingers glippen. De ring rijdt omhoog! || x:slope!
+! De ring blijft eigenlijk op dezelfde plek op het elastiekje zitten. Het elastiekje zelf beweegt! Houd het weg van je gezicht.
+# krant|De krant wordt weer heel|Tearing Newspaper|19|gek|3|2 news,glue
+> Je scheurt een krant kapot, en vouwt hem weer heel open!
+- Neem twee dezelfde krantenpagina's. || news news
+- Vouw één pagina op tot een klein plat pakje. Plak het achter op een hoek van de andere pagina. || news + news?
+- Laat de hele voorkant zien. Houd het pakje verstopt achter je hand. || news hand
+- Scheur de krant in stukken, maar niet het pakje. Leg de stukken steeds vóór op elkaar. || paper paper paper
+- Vouw de stukken klein op en draai alles stiekem om. || paper > news?
+- Vouw de geheime pagina open. De krant is weer heel! || news!
+! Houd de stukjes achter de hele krant. Verfrommel daarna alles samen, dan ziet niemand de snippers.
+# trucsteen|De foute dobbelsteen|The Trick Die|19|bol|2|d:6
+> Achter de 6 hoort een 1. Maar bij jou zit er een 5!
+- Houd de steen tussen duim en wijsvinger, met de 6 naar het publiek. De 5 zit aan de zijkant. || hand d:6 d:5?
+- Vraag: wat zit er aan de achterkant? Slimme mensen zeggen: een 1! || person n:1?
+- Draai je hand om, en rol de steen tegelijk stiekem een kwartslag tussen je vingers. || hand > d:6
+- Hé, dat is een 5! Hoe kan dat nou? || d:5!
+- Draai je hand terug en rol de steen ook terug. Weer een gewone 6! || d:6
+! Doe het vlug en in één beweging. Doe het daarna een keer zonder te rollen: dan zit er gewoon een 1.
+# drieringen|Drie ringen vrij|The Rings and Rope|20|touw|2|rope,3 ring,cloth
+> Drie ringen zitten vast. Eén ruk en ze zijn allemaal vrij!
+- Vouw het touw dubbel en steek de vouw door ring 1. Haal de lus over de ring heen en trek aan. || x:lark
+- Schuif de andere twee ringen over de twee uiteinden. Ze blijven op ring 1 liggen. || x:lark ring ring
+- Laat iemand de twee uiteinden goed vasthouden. Leg er een doek overheen. || person rope cloth
+- Maak onder de doek de lus los en haal hem weer over ring 1 heen. || x:lark?
+- Trek aan de ringen. Ze vallen alle drie in je hand! || ring! ring! ring!
+! Alleen ring 1 houdt de rest vast. Is die vrij, dan vallen de andere vanzelf.
+* Verbeterd: zoals het boekje het uitlegt blijven de ringen gewoon vastzitten. Ring 1 moet met een lus vast, die je onder de doek losmaakt.
+# ring20|De springende ring|Escape Ring|20|touw|3|rope,2 ring,cloth
+> De ring springt van het touw naar een heel andere plek!
+- Verstop een ring in je hand. Gebruik een tweede, precies dezelfde ring voor de truc. || fist ring? ring
+- Maak ring 2 met een lus vast aan het touw. Iemand houdt de uiteinden vast. || x:lark person
+- Leg de doek erover. Haal onder de doek de lus over de ring, zodat hij los is. || cloth x:lark?
+- Verstop de losse ring in je hand, onder de doek. || ring? fist
+- Trek de doek weg: het touw is leeg! Haal met je andere hand de eerste ring achter iemands oor vandaan. || rope ear ring!
+! Stop de losse ring samen met de doek in je zak. Dan zijn je handen weer leeg.
+# handtouw|De gevangen hand|The Magical Escape|20|touw|2|rope
+> Je hand zit helemaal vast in het touw. Eén ruk en je bent vrij!
+- Hang het touw over je linkerduim. Het ene eind hangt aan de kant van je palm, het andere aan de rugkant van je hand. || hand rope
+- Ga met je rechterwijsvinger onder het palmtouw door, tussen duim en wijsvinger. Haal daar een lusje van het rugtouw naar voren. || rope < hand
+- Draai het lusje een halve slag en hang het om je wijsvinger. || x:weave1
+- Doe hetzelfde bij je middelvinger, ringvinger en pink. Draai het lusje steeds dezelfde kant op. || x:weave
+- Zeg: mijn hand zit vast! Haal nu alleen je duim stiekem uit het touw. || thumb? n:los
+- Trek aan het eind dat langs je palm hangt. Zoef, je hele hand is vrij! || < rope hand!
+! Schiet het touw niet los? Dan heb je waarschijnlijk een lusje de andere kant op gedraaid.
+* Verduidelijkt: het boekje slaat stappen over. Dit is de bekende versie die altijd losschiet.
+# ijswater|Water wordt ijs|The Magical Freezing Water|20|gek|3|bottle,ice,cupU,adult
+> Je schenkt water in een beker en het verandert in ijs!
+- Vraag een groot mens om te helpen. Leg een dichte plastic fles water plat in de vriezer. || adult bottle
+- Wacht ongeveer twee uur. Kijk vanaf anderhalf uur af en toe. Het water moet ijskoud zijn, maar nog niet bevroren. || clock n:2-uur
+- Pak de fles heel voorzichtig. Niet schudden en niet stoten! || bottle n:sst!
+- Doe een ijsklontje in een beker. || ice cupU
+- Schenk het water heel langzaam op het ijsklontje. Het wordt meteen ijs! || bottle > ice!
+! Dit lukt niet altijd de eerste keer, want elke vriezer is anders. Leg dus drie flessen klaar. Gebruik nooit een glazen fles, die kan barsten.
+# balstok|De dansende bal|The Balancing Ball|20|bol|3|ball,wand,thread
+> Een bal rolt over je toverstok en valt er niet af!
+- Knoop een dun, doorzichtig draadje aan de punt van je toverstok. || wand thread?
+- Knoop het andere eind losjes om je duim. Het draadje loopt nu naast de stok. || thread? thumb
+- Houd de stok vast en strek je duim een beetje, zodat het draadje strak staat. || hand wand
+- Leg een lichte bal op de stok én op het draadje. Hij blijft liggen! || x:trackball
+- Houd de punt iets omhoog en dan iets omlaag. De bal rolt heen en weer. || up x:trackball down
+! Kijk alsof je heel goed moet balanceren. Knoop het draadje niet strak om je duim.
+# vijfhoek|De ontploffende vijfhoek|Magic Toothpick Trick|20|gek|1|6 tooth,plate,soap
+> Eén druppel en het hele figuur schiet uit elkaar!
+- Doe een laagje water in een kom of diep bord. || plate
+- Leg vijf tandenstokers op het water in de vorm van een huisje: een vijfhoek. || x:penta
+- Laat iemand heel zachtjes nog een tandenstoker in het midden leggen. Er gebeurt niets! || x:penta tooth
+- Nu jij. Laat één druppel afwasmiddel in het midden vallen. || soap down
+- Zoef! De hele vijfhoek schiet uit elkaar. || x:pentaopen
+! Zeep maakt het vliesje boven op het water kapot. Neem voor de volgende keer schoon water.
+# waarbal|Wie heeft de bal?|Where's the Ball?|21|denk|1|pom,person
+> Jij ziet meteen wie de bal in zijn hand heeft gehad!
+- Ga de kamer uit. Het publiek kiest één persoon. Die pakt de bal in zijn vuist. || person pom
+- Zeg vanaf de gang: houd die vuist een halve minuut tegen je voorhoofd en denk aan de bal! || fist nose clock
+- Zeg: leg nu allemaal twee vuisten op tafel. Kom dan snel binnen. || fist fist fist fist
+- Kijk goed naar alle handen. Eén hand is lichter van kleur dan de andere. || fist! eye
+- Dat is de hand die omhoog was! Wijs hem aan. || n:jij!
+! Je bloed zakt naar beneden als je je hand omhoog houdt. Daarom wordt hij bleek. Kijk snel, want het is zo weer weg!
+* Verbeterd: het boekje kijkt naar een plekje op het voorhoofd. De bekende truc werkt met de bleke hand en lukt veel vaker.
+# zweefstok|De zwevende toverstok|Magical Floating Wand|21|gek|1|wand
+> Je doet je hand open, en de toverstok blijft hangen!
+- Houd de toverstok in je linkervuist. De rug van je hand wijst naar het publiek. || fist wand
+- Pak met je rechterhand je linkerpols vast. Zeg: zo houd ik mijn hand goed stil. || hand fist
+- Strek stiekem je rechterwijsvinger. Druk er de stok mee tegen je linkerhandpalm. || hand? wand
+- Doe je linkervingers langzaam open. De stok zweeft! || hand wand!
+! Niemand telt je vingers! Zie je maar drie vingers om je pols? Dat valt echt niet op.
+# foliemunt|De neppe munt|Deceiving False Coin|21|munt|2|coin,foil,paper
+> Je propt een munt in papier, en hij is verpulverd!
+- Leg een munt onder een stukje aluminiumfolie. Wrijf met je vinger tot je de munt ziet. || coin foil
+- Haal de echte munt weg en knip het folie rond. Nu heb je een nepmunt! || coin? n:nep!
+- Leg de nepmunt op een papier en laat hem van een afstandje zien. || coin paper eye
+- Maak een prop van het papier en knijp heel hard. || fist paper
+- Vouw het papier open. Er is geen munt meer, alleen een piepklein propje. || paper n:weg!
+! Haal daarna de echte munt uit je zak of achter een oor vandaan. Dan is de truc helemaal af!
+# buigmunt|De munt van rubber|Bending Coin|21|munt|2|coin
+> Een kleine munt wiebelt zacht heen en weer!
+- Neem een kleine munt. Houd hem met twee handen vast: duimen achter, vingers voor. || hand coin hand
+- Duw je duimen zachtjes naar voren en schuif je vingers naar de rand van de munt. || > coin <
+- Draai de ruggen van je handen iets naar elkaar toe, en weer terug. Je duimen blijven op de munt. || x:bendcoin
+- Doe dit een paar keer in een rustig ritme. De munt buigt! || x:bendcoin!
+! Lijkt op De buigende munt, maar met een kleine munt is het moeilijker. Kun jij het ook?
+# kaartenregen|Kaarten uit het niets|Magic Cards|21|kaart|3|deck
+> Je plukt de ene kaart na de andere uit de lucht!
+- Neem een klein stapeltje kaarten, een stuk of vijf. Houd ze plat in je hand. || hand b? b? b?
+- De rug van je hand wijst naar het publiek. Ze mogen het stapeltje niet zien. || hand
+- Duw met je duim de bovenste kaart omhoog. Beweeg je hand tegelijk naar voren, alsof je grijpt. || thumb? up b
+- Laat de kaart zien en gooi hem naar het publiek. || k:Qd! >
+- Pluk meteen de volgende uit de lucht. En nog een, en nog een! || k:5s k:Jh k:9c
+! Kun je eerst Een kaart uit de lucht? Dan is dit de volgende stap. Kleine kaarten zijn makkelijker.
