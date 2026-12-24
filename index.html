@@ -74,8 +74,19 @@ button{cursor:pointer;border:0;touch-action:manipulation}
 .leeg{grid-column:1/-1;font-size:20px;padding:20px 0}
 .regels{background:var(--drood);padding-block:36px}
 .regels h2{font-size:34px;color:var(--goud);margin-bottom:18px}
-.regels ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;font-size:18px}
-.regels b{display:block;font:400 23px "Lilita One",sans-serif}
+/* welkom */
+#welkom{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+#welkom .toneel{flex:1;display:flex;flex-direction:column;justify-content:flex-end;transition:none}
+#welkom h1{font-size:clamp(40px,10vw,66px);color:var(--goud);text-shadow:0 4px 0 #6d3d00;text-align:center;padding:30px 24px 10px;position:relative;z-index:4;margin-bottom:auto}
+#welkom .beeld{position:relative;z-index:1}
+#welkom .praat{position:relative;z-index:1;width:100%;margin:0 auto}
+.doekL,.doekR{position:absolute;top:0;bottom:0;width:51%;z-index:3;background:repeating-linear-gradient(90deg,#d62a38 0 18px,#a91725 18px 30px,#c4202f 30px 46px);transition:transform 1.3s ease-in-out}
+.doekL{left:0}.doekR{right:0}.open .doekL{transform:translateX(-101%)}.open .doekR{transform:translateX(101%)}
+#welkom:not(.open) .toneel::before,#welkom:not(.open) .toneel::after{display:none}
+#welkom .nav{grid-template-columns:auto 1fr;width:100%}#welkom:not(.open) .nav{grid-template-columns:1fr}
+#overslaan{background:none;text-decoration:underline;padding:0 10px;font-weight:800;min-height:54px}
+.luister{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e3f3e8;color:var(--diep);border-radius:14px;padding:6px 14px 6px 10px;min-height:44px;font-size:16px;font-weight:900}
+.luister svg{width:24px;height:24px}
 /* truc */
 .top{display:flex;align-items:center;gap:14px;padding-block:14px}
 .top h1{flex:1;font-size:clamp(24px,5vw,38px);color:var(--goud)}
@@ -121,10 +132,17 @@ details{background:#0a2d18;border-radius:16px;padding:14px 18px;font-size:16px}s
 @keyframes plop{from{transform:scale(.4);opacity:0}}
 .snip{position:fixed;top:-20px;width:14px;height:20px;z-index:9;border-radius:3px;animation:val linear forwards;pointer-events:none}
 @keyframes val{to{transform:translateY(110vh) rotate(720deg)}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.snip{display:none}.praten .open{display:block}}
+@media(prefers-reduced-motion:reduce){.doekL,.doekR{transition:none}*,*::before,*::after{animation:none!important}.snip{display:none}.praten .open{display:block}}
 </style></head><body>
 
-<main id="thuis">
+<main id="welkom" hidden>
+ <section class="toneel stralen"><h1 id="wTitel">Hopla's goochelschool</h1><div class="beeld" id="wBeeld"></div>
+  <div class="praat"><button class="konijn" id="kWelkom" aria-label="Lees nog een keer voor"></button><div class="bel" id="wTekst" aria-live="polite"></div></div>
+  <div class="doekL"></div><div class="doekR"></div></section>
+ <div class="vloer"><div class="nav"><button id="overslaan">Overslaan</button><button class="knop" id="wVerder">Kom binnen!</button></div></div>
+</main>
+
+<main id="thuis" hidden>
  <section class="toneel stralen">
   <div class="hero in">
    <div class="l"><h1>Hopla's goochelschool</h1>
@@ -139,10 +157,7 @@ details{background:#0a2d18;border-radius:16px;padding:14px 18px;font-size:16px}s
   <div class="chips" id="chips"></div>
   <div class="lijst" id="lijst"></div>
  </div>
- <section class="regels"><div class="in"><h2>De drie geheime regels</h2><ol>
-  <li><b>Verklap nooit het geheim</b>Ook niet als ze heel lief kijken. Zeg gewoon: het is toverkracht!</li>
-  <li><b>Oefen voor de spiegel</b>Doe een truc tien keer goed. Laat hem daarna pas aan anderen zien.</li>
-  <li><b>Doe een truc maar één keer</b>De tweede keer kijkt iedereen naar je handen. Doe liever een andere truc!</li></ol></div></section>
+ <section class="regels"><div class="in"><h2>Ken jij de drie geheime regels nog?</h2><button class="knop" id="nogeens">Bekijk ze nog een keer</button></div></section>
 </main>
 
 <main id="truc" hidden>
@@ -151,7 +166,7 @@ details{background:#0a2d18;border-radius:16px;padding:14px 18px;font-size:16px}s
  <section class="toneel stralen"><div class="stap">
   <div class="telling" id="telling"></div><div class="stipjes" id="stipjes"></div>
   <div class="beeld" id="beeld"></div><p class="legenda" id="legenda">Stippellijn? Dat is geheim!</p>
-  <div class="praat"><button class="konijn" id="kTruc" aria-label="Lees nog een keer voor"></button><div class="bel" id="tekst" aria-live="polite"></div></div>
+  <div class="praat"><button class="konijn" id="kTruc" aria-label="Lees nog een keer voor"></button><div class="bel"><div id="tekst" aria-live="polite"></div><button class="luister" id="luister"></button></div></div>
  </div></section>
  <div class="vloer"><div class="nav"><button class="knop wit" id="vorige">Vorige</button><button class="knop" id="volgende">Volgende</button></div></div>
  <section class="nodig"><div class="in"><div id="oefen"></div><h2>Dit heb je nodig</h2><div class="spul" id="spul"></div>
@@ -1049,6 +1064,7 @@ slip:[140,80,koord('M8 52H56Q92 52 86 30 78 12 60 24 48 36 62 60L66 72')+koord('
 loop:[130,80,koord('M8 58H70Q98 54 94 30 86 8 62 16 42 28 58 52L64 58H122')],
 knot:[130,70,koord('M8 40H48Q70 40 74 26 66 12 56 24 52 40 66 48')+koord('M122 40H84Q66 42 60 28 62 14 74 24 84 40 66 48')],
 arms:[140,104,armen],
+spiegel:[90,116,`<path d="M20 112 28 92M70 112 62 92" ${O} stroke-width="7"/><ellipse cx="45" cy="52" rx="38" ry="48" fill="${G}" ${O}/><ellipse cx="45" cy="52" rx="30" ry="40" fill="#c9f1ff" ${O}/><g transform="translate(17 28) scale(.88)">${mens('#3f8fd6','#6a3b1c')}</g><path d="M24 38 40 20M26 50 34 40" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`],
 double:[100,90,rug(8,24)+rug(4,23)+rug(0,22)+`<g transform="rotate(-9 90 60)">${rug(12,3)}${rug(8,0)}</g>`],
 fan:[150,100,[-48,-32,-16,0,16,32,48].map(a=>`<g transform="rotate(${a} 75 98) translate(52 14)">${rug()}</g>`).join('')],
 square:[140,96,bord(prik(48,30,92,30)+prik(48,66,92,66)+prik(44,34,44,62)+prik(96,34,96,62))],
@@ -1110,17 +1126,44 @@ try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const bewaar=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const rangen=[[0,'Leerling'],[3,'Goochelhulpje'],[10,'Goochelaar'],[25,'Tovenaar'],[50,'Supertovenaar'],[75,'Meestergoochelaar'],[trucs.length,'Koning van de magie']];
 
-/* ---------- praten ---------- */
-let stemTimer,beurt=0;const synth=window.speechSynthesis;
+/* ---------- praten ----------
+   Elke zin is vooraf ingesproken: stem/<code van de zin>.m4a. Is er geen opname, dan praat de telefoon zelf. */
+let stemTimer,beurt=0,laatste='';const synth=window.speechSynthesis,speler=new Audio(),bewaard=new Map;
+const code=s=>{let h=0x811c9dc5;for(const b of new TextEncoder().encode(s)){h^=b;h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,'0')};
+const haal=s=>{const c=code(s);if(!bewaard.has(c)){if(bewaard.size>40){const [k,p]=bewaard.entries().next().value;bewaard.delete(k);p.then(u=>u&&u!==speler.src&&URL.revokeObjectURL(u))}
+ bewaard.set(c,fetch(`stem/${c}.m4a`).then(r=>r.ok?r.blob():Promise.reject()).then(b=>URL.createObjectURL(b)).catch(()=>{bewaard.delete(c);return null}))}return bewaard.get(c)};
+/* iPhones laten geluid pas toe na een tik */
+const STIL='data:audio/wav;base64,UklGRiwAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQgAAACAgICAgICAgA==';
+document.addEventListener('click',()=>{if(speler.src)return;speler.src=STIL;speler.play().catch(()=>{})},{capture:true,once:true});
 const mond=a=>document.querySelectorAll('.konijn').forEach(k=>k.classList.toggle('praten',a));
-const stil=()=>{beurt++;clearTimeout(stemTimer);try{synth&&synth.cancel()}catch(e){}mond(false)};
-function zeg(s){stil();const mijn=beurt,klaar=()=>{if(mijn===beurt)mond(false)};mond(true);stemTimer=setTimeout(klaar,S.geluid&&synth?s.length*110+1500:1600);
- if(!S.geluid||!synth)return;
- try{const u=new SpeechSynthesisUtterance(s);u.lang='nl-NL';const v=synth.getVoices().filter(x=>/^nl/i.test(x.lang));const w=v.find(x=>/NL/.test(x.lang))||v[0];if(w)u.voice=w;u.rate=.92;u.pitch=1.2;u.onend=u.onerror=klaar;synth.speak(u)}catch(e){}}
+const stil=()=>{beurt++;clearTimeout(stemTimer);speler.onended=null;speler.pause();try{synth&&synth.cancel()}catch(e){}mond(false)};
+async function zeg(s){stil();laatste=s;const mijn=beurt,klaar=()=>{if(mijn===beurt)mond(false)};
+ if(!S.geluid){mond(true);stemTimer=setTimeout(klaar,1600);return}
+ const u=await haal(s);if(mijn!==beurt)return;mond(true);
+ if(u){speler.src=u;speler.onended=klaar;speler.play().catch(klaar);return}
+ stemTimer=setTimeout(klaar,s.length*110+1500);
+ try{const u=new SpeechSynthesisUtterance(s);u.lang='nl-NL';const v=synth.getVoices().filter(x=>/^nl/i.test(x.lang));const w=v.find(x=>/NL/.test(x.lang))||v[0];if(w)u.voice=w;u.rate=.92;u.onend=u.onerror=klaar;synth.speak(u)}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stil()});
+
+/* ---------- welkom ---------- */
+const WEL=[
+['Welkom!','Hoi! Ik ben Hopla, en dit is mijn goochelschool. Wat fijn dat jij er bent! Ik ga jou leren goochelen.','hat star! wand','Hoi Hopla!'],
+['Let op!','Elke echte goochelaar kent drie geheime regels. Luister goed, dan vertel ik ze aan jou.','n:1 n:2 n:3','Vertel maar!'],
+['Regel 1','Verklap nooit het geheim. Ook niet als ze heel lief kijken! Zeg gewoon: het is toverkracht.','mouth n:sst! ear','Ik zeg niks!'],
+['Regel 2','Oefen voor de spiegel. Doe een truc tien keer goed, en laat hem dan pas aan anderen zien.','x:spiegel n:10x','Oefenen dus!'],
+['Regel 3','Doe een truc maar één keer. De tweede keer kijkt iedereen naar je handen. Doe dan liever een andere truc!','n:1x! hand eye','Snap ik!'],
+['Zo werkt het','Kies een truc en pak de spullen uit je doos. Ik lees elke stap voor. Zie je ergens een stippellijn omheen? Dat is geheim, dat mag niemand zien!','deck pom? cupD','Oké!'],
+['Beloofd?','Beloof jij dat je de drie geheime regels goed bewaart? Dan ben je vanaf nu mijn leerling!','star! hand star!','Ja, dat beloof ik!']];
+let wel=-1;
+function welkom(){wel=-1;$('thuis').hidden=$('truc').hidden=true;$('welkom').hidden=false;$('welkom').classList.remove('open');$('wTitel').textContent="Hopla's goochelschool";$('wBeeld').innerHTML='';$('wTekst').textContent=WEL[0][1];$('overslaan').hidden=true;$('wVerder').textContent='Kom binnen!';haal(WEL[0][1]);window.scrollTo(0,0)}
+function welStap(){wel++;if(wel>=WEL.length)return welKlaar(true);const [k,s,v,b]=WEL[wel];$('welkom').classList.add('open');$('overslaan').hidden=false;$('wTitel').textContent=k;$('wBeeld').innerHTML=beeldje(v);$('wTekst').textContent=s;$('wVerder').textContent=b;zeg(s);if(WEL[wel+1])haal(WEL[wel+1][1])}
+function welKlaar(f){S.welkom=true;bewaar();$('welkom').hidden=true;route();if(f){feest();$('groet').textContent=BEGIN;zeg(BEGIN)}}
+const BEGIN='Hoera, jij bent nu mijn leerling! Kies maar gauw je eerste truc.';
+$('wVerder').onclick=welStap;$('overslaan').onclick=()=>welKlaar(false);$('kWelkom').onclick=()=>zeg(laatste);
 
 /* ---------- thuis ---------- */
 let filter='alles';
-$('kThuis').innerHTML=$('kTruc').innerHTML=konijn();
+$('kThuis').innerHTML=$('kTruc').innerHTML=$('kWelkom').innerHTML=konijn();
 $('chips').innerHTML=Object.entries(cats).map(([k,c])=>`<button data-f="${k}">${c[0]}</button>`).join('');
 const okS=svg(36,36,`<circle cx="18" cy="18" r="16" fill="${G}" stroke="#fff" stroke-width="3"/><path d="M10 18l6 6 10-12" fill="none" stroke="#3a2300" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>`,'ok');
 const plat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
@@ -1135,6 +1178,7 @@ $('kThuis').onclick=()=>{g=(g+1)%groeten.length;$('groet').textContent=groeten[g
 $('zoek').oninput=lijst;
 $('chips').onclick=e=>{const b=e.target.closest('button');if(b){filter=b.dataset.f;lijst()}};
 $('lijst').onclick=e=>{const b=e.target.closest('[data-t]');if(b)location.hash='truc-'+b.dataset.t};
+$('nogeens').onclick=welkom;
 $('verras').onclick=()=>{let r=trucs.filter(t=>!S.klaar.includes(t.id));const e=r.filter(t=>t.lv===1);if(S.klaar.length<10&&e.length)r=e;if(!r.length)r=trucs;location.hash='truc-'+r[Math.random()*r.length|0].id};
 $('verder').onclick=()=>location.hash='truc-'+S.laatst;
 
@@ -1147,6 +1191,8 @@ $('oefen').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;b.setAt
  const aan=[...$('oefen').querySelectorAll('[aria-pressed=true]')].map(x=>+x.dataset.s),som=aan.reduce((a,b)=>a+b,0);
  const n=SCH.find(([n])=>SETS.every(s=>s[2].includes(n)===aan.includes(s[0])));
  $('uitslag').innerHTML=!aan.length?'':n?`${aan.join(' + ')} = ${som}. ${svg(gewoon[n[0]][1],66,gewoon[n[0]][2])}`:'Kijk nog eens goed. Staat je plaatje op nóg een schijf?'};
+const zin=(t,i)=>i===0?'Dit ziet het publiek. '+t.eff:i<=t.st.length?t.st[i-1][0]:'Tip van Hopla. '+t.tip;
+const bravo=r=>r?`Bravo! Jij bent nu ${r[1]}!`:'Bravo! Je hebt een ster verdiend. Wat een applaus!';
 function toon(praat=true){const n=nu.st.length,b=$('beeld');let kop='',s,v;
  if(stap===0){s=nu.eff;v=plaat[nu.id];kop='Dit ziet het publiek';$('telling').textContent=moeilijk[nu.lv]}
  else if(stap<=n){[s,v]=nu.st[stap-1];$('telling').textContent=`Stap ${stap} van ${n}`}
@@ -1156,8 +1202,8 @@ function toon(praat=true){const n=nu.st.length,b=$('beeld');let kop='',s,v;
  $('tekst').innerHTML=(kop?`<strong>${kop}</strong>`:'')+s;
  $('stipjes').innerHTML=Array.from({length:n+2},(_,i)=>`<i class="${i<=stap?'a':''}"></i>`).join('');
  $('vorige').disabled=stap===0;$('volgende').textContent=stap===0?'Leer mij deze truc':stap<=n?(stap===n?'Klaar!':'Volgende'):S.klaar.includes(nu.id)?'Kies een nieuwe truc':'Ik kan het!';
- if(praat)zeg((kop?kop+'. ':'')+s)}
-function route(){const id=location.hash.replace(/^#truc-/,''),q=trucs.find(t=>t.id===id);stil();
+ if(praat){zeg(zin(nu,stap));if(stap<=n)haal(zin(nu,stap+1))}}
+function route(){if(!$('welkom').hidden)return;const id=location.hash.replace(/^#truc-/,''),q=trucs.find(t=>t.id===id);stil();
  if(q){if(!nu)scroll=window.scrollY;nu=q;stap=0;S.laatst=q.id;bewaar();$('thuis').hidden=true;$('truc').hidden=false;$('naam').textContent=q.naam;
   $('spul').innerHTML=q.nodig.map(n=>{const m=n.match(/^(\d) (.+)$/),k=m?m[2]:n,l=naamVan(k);return `<div>${beeldje(k)}${m?m[1]+' '+(meer[l]||l):l}</div>`}).join('');
   $('groot').textContent=`In het boekje: ${q.en}, bladzijde ${q.p}. ${q.fix||'De uitleg volgt het boekje.'}`;oefen();toon();window.scrollTo(0,0)}
@@ -1168,16 +1214,21 @@ $('vorige').onclick=()=>{if(stap){stap--;toon()}};
 $('volgende').onclick=()=>{const n=nu.st.length;if(stap<=n){stap++;toon()}
  else if(S.klaar.includes(nu.id))naarHuis();
  else{S.klaar.push(nu.id);S.laatst=null;bewaar();const r=rangen.find(r=>r[0]===S.klaar.length);toon(false);
-  const s=r?`Bravo! Jij bent nu ${r[1]}!`:'Bravo! Je hebt een ster verdiend. Wat een applaus!';$('tekst').innerHTML=`<strong>Tadaa!</strong>${s}`;zeg('Tadaa! '+s);feest()}};
-$('kTruc').onclick=()=>zeg($('tekst').innerText);
+  const s=bravo(r);$('tekst').innerHTML=`<strong>Tadaa!</strong>${s}`;zeg('Tadaa! '+s);feest()}};
+$('kTruc').onclick=$('luister').onclick=()=>{if(!S.geluid){S.geluid=true;bewaar();geluid()}zeg(laatste)};
 function feest(){for(let i=0;i<50;i++){const s=document.createElement('i');s.className='snip';s.style.cssText=`left:${Math.random()*100}%;background:${[R,G,B,'#fff'][i%4]};animation-duration:${1.8+Math.random()*2}s;animation-delay:${Math.random()*.6}s`;document.body.append(s);setTimeout(()=>s.remove(),4800)}}
 function geluid(){$('geluid').setAttribute('aria-label',S.geluid?'Voorlezen staat aan':'Voorlezen staat uit');$('geluid').innerHTML=svg(30,30,`<path d="M4 11h5l7-6v20l-7-6H4Z" fill="#0d3a20"/>${S.geluid?'<path d="M20 10q4 5 0 10M23 6q7 9 0 18" fill="none" stroke="#0d3a20" stroke-width="3" stroke-linecap="round"/>':'<path d="M20 11l8 8M28 11l-8 8" stroke="#c9212f" stroke-width="3.500" stroke-linecap="round"/>'}`)}
-$('geluid').onclick=()=>{S.geluid=!S.geluid;bewaar();geluid();S.geluid?zeg($('tekst').innerText):stil()};
+$('geluid').onclick=()=>{S.geluid=!S.geluid;bewaar();geluid();S.geluid?zeg(laatste):stil()};
 addEventListener('keydown',e=>{if(!nu||e.target.closest('input'))return;if(e.key==='ArrowRight'&&stap<=nu.st.length){stap++;toon()}if(e.key==='ArrowLeft'&&stap){stap--;toon()}});
 addEventListener('hashchange',route);
+$('luister').innerHTML=svg(30,30,`<path d="M4 11h5l7-6v20l-7-6H4Z" fill="#0d3a20"/><path d="M20 10q4 5 0 10M23 6q7 9 0 18" fill="none" stroke="#0d3a20" stroke-width="3" stroke-linecap="round"/>`)+'Lees voor';
 geluid();if(synth)try{synth.getVoices()}catch(e){}
-route();
-window.__test={trucs,mist,beeldje,plaat};
+if(S.welkom)route();else welkom();
+const alleZinnen=()=>[...new Set([...WEL.map(w=>w[1]),BEGIN,...groeten,...rangen.slice(1).map(r=>'Tadaa! '+bravo(r)),'Tadaa! '+bravo(),...trucs.flatMap(t=>Array.from({length:t.st.length+2},(_,i)=>zin(t,i)))])];
+/* Geïnstalleerd als app? Haal dan rustig alle stemmen binnen, zodat het ook zonder internet werkt. */
+if(navigator.standalone||matchMedia('(display-mode:standalone)').matches)setTimeout(async()=>{if(!('caches' in window))return;try{const c=await caches.open('hopla-stem'),heb=new Set((await c.keys()).map(r=>r.url.split('/').pop()));
+ for(const z of alleZinnen()){const f=code(z)+'.m4a';if(!heb.has(f))await c.add('stem/'+f).catch(()=>{});if(!navigator.onLine)break}}catch(e){}},8000);
+window.__test={trucs,mist,beeldje,plaat,alleZinnen,code};
 }
 </script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body></html>
