@@ -1,5 +1,5 @@
 // App: verse versie als er internet is, anders de bewaarde. Stemmen veranderen nooit: die komen uit de kast.
-const C='hopla-5',STEM='hopla-stem',F=['./','manifest.webmanifest','lilita.woff2','nunito.woff2','icoon-192.png','icoon-180.png','icoon-512.png','geluid/trom.m4a','geluid/tadaa.m4a','geluid/applaus.m4a'];
+const C='hopla-6',STEM='hopla-stem',F=['./','manifest.webmanifest','lilita.woff2','nunito.woff2','icoon-192.png','icoon-180.png','icoon-512.png','geluid/trom.m4a','geluid/tadaa.m4a','geluid/applaus.m4a'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('hopla-')&&x!==C&&x!==STEM).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const net=(q,n)=>fetch(q).then(r=>{if(r.status===200){const k=r.clone();caches.open(n).then(c=>c.put(q,k))}return r});

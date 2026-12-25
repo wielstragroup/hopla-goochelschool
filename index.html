@@ -90,6 +90,9 @@ button{cursor:pointer;border:0;touch-action:manipulation}
 /* sneeuw valt vóór het decor, maar achter alles wat je leest of aantikt */
 .winter :is(.in,.praat,.affiche){position:relative;z-index:1}
 .winter .stipjes i:not(.a){background:#0c2f55}.kerst .stap{padding-top:clamp(32px,6vw,52px)}
+.spelen .kerstkaart{background:#a81824}
+.programma{width:100%;max-width:560px;display:grid;gap:10px}.programma button{background:#fff;color:var(--ink);border-radius:18px;padding:8px 14px;display:flex;align-items:center;gap:14px;text-align:left;font-weight:900;font-size:18px;line-height:1.2}.programma button>span:first-child{width:58px;height:50px;display:flex;align-items:center;justify-content:center;flex:none}.programma button>span:first-child svg{max-height:50px;max-width:58px;height:auto;width:auto}.programma button>span:nth-child(2){flex:1}.programma small{display:block;font-size:15px;color:#a81824}.programma .ok{width:34px;height:34px;flex:none}
+.programma label{font-weight:900;font-size:18px}.programma input{margin-top:6px;min-height:50px;max-width:none}.kerst #veld:has(.programma){padding-top:50px}
 .cadeaus{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:100%;max-width:560px}.cadeaus button{background:none;padding:0}.cadeaus svg{display:block;width:100%;height:auto;overflow:visible}
 .cadeaus .deksel{transition:transform .5s ease-out,opacity .5s}.cadeaus .uit .deksel{transform:translateY(-70px) rotate(24deg);opacity:0}
 .verras{display:flex;flex-direction:column;align-items:center}.verras svg{height:clamp(170px,34vh,300px);width:auto;animation:raak .6s both}
@@ -225,7 +228,7 @@ details{background:#0a2d18;border-radius:16px;padding:14px 18px;font-size:16px}s
   </div>
  </section>
  <div class="vloer"><div class="in niveau"><b id="rang"></b><div class="balk"><i id="balk"></i></div><b id="tel"></b></div></div>
- <div class="in spelen"><h2>Speel met Hopla</h2><button class="burcht" data-s="kasteel"><span id="iKasteel"></span><i><b>De geheime bibliotheek</b><small id="kStand"></small></i></button><div><button data-s="raadkaart"><span id="iKaart"></span>Hopla raadt jouw kaart</button><button data-s="balletje"><span id="iBal"></span>Waar is het balletje?</button><button data-s="betoverd"><span id="iKlok"></span>De betoverde iPad</button><button data-s="voorspelling"><span id="iBrief"></span>Hopla's voorspelling</button></div></div>
+ <div class="in spelen"><h2>Speel met Hopla</h2><button class="burcht kerstkaart" id="kerstKaart" data-s="kerstshow" hidden><span id="iKerst"></span><i><b>De kerstshow</b><small>Vier trucs voor de hele familie</small></i></button><button class="burcht" data-s="kasteel"><span id="iKasteel"></span><i><b>De geheime bibliotheek</b><small id="kStand"></small></i></button><div><button data-s="raadkaart"><span id="iKaart"></span>Hopla raadt jouw kaart</button><button data-s="balletje"><span id="iBal"></span>Waar is het balletje?</button><button data-s="betoverd"><span id="iKlok"></span>De betoverde iPad</button><button data-s="voorspelling"><span id="iBrief"></span>Hopla's voorspelling</button></div></div>
  <div class="in">
   <div class="zoek"><input id="zoek" type="search" placeholder="Zoek een truc, zoals munt of touw" aria-label="Zoek een truc" autocomplete="off"></div>
   <div class="chips" id="chips"></div>
@@ -1320,7 +1323,7 @@ function toon(praat=true){const n=nu.st.length,b=$('beeld');let kop='',s,v;
  if(praat){zeg(zin(nu,stap));if(stap<=n)haal(zin(nu,stap+1))}}
 function route(){if(!$('welkom').hidden)return;if(act){act=null;clearTimeout(wacht);ruis.pause()}
  keer++;spel=null;
- if(/^#(raadkaart|balletje|betoverd|voorspelling|cadeautjes)$/.test(location.hash)){stil();nu=null;openSpel(location.hash.slice(1));return}
+ if(/^#(raadkaart|balletje|betoverd|voorspelling|cadeautjes|kerstshow)$/.test(location.hash)){stil();nu=null;openSpel(location.hash.slice(1));return}
  const km=location.hash.match(/^#kamer-(\d)$/);if(km&&S.klaar.length>=KAMERS[km[1]][1]){nu=null;kamer(+km[1]);return}
  if(km||location.hash==='#kasteel'){nu=null;toonKasteel();return}
  if(location.hash==='#show'){stil();nu=null;alleen('maak');maakShow();window.scrollTo(0,0);return}
@@ -1328,8 +1331,8 @@ function route(){if(!$('welkom').hidden)return;if(act){act=null;clearTimeout(wac
  if(q){if(!nu)scroll=window.scrollY;nu=q;stap=0;S.laatst=q.id;bewaar();alleen('truc');$('naam').textContent=q.naam;
   $('spul').innerHTML=q.nodig.map(spul).join('');
   $('groot').textContent=`In het boekje: ${q.en}, bladzijde ${q.p}. ${q.fix||'De uitleg volgt het boekje.'}`;oefen();toon();window.scrollTo(0,0)}
- else{nu=null;alleen('thuis');boekStand();stand();lijst();window.scrollTo(0,scroll)}}
-const naarHuis=()=>{location.hash='trucs'};
+ else{nu=null;alleen('thuis');uitKerst=false;boekStand();stand();lijst();window.scrollTo(0,scroll)}}
+const naarHuis=()=>{location.hash=nu&&uitKerst?'kerstshow':'trucs'};
 $('terug').onclick=naarHuis;
 $('vorige').onclick=()=>{if(stap){stap--;toon()}};
 $('volgende').onclick=()=>{const n=nu.st.length;if(stap<=n){stap++;toon()}
@@ -1371,25 +1374,27 @@ function podium(){const {nr,dicht}=act,p=act.p,t=p[nr];clearTimeout(wacht);$('sh
  if(nr<p.length&&dicht){const q=nr<0?p[0]:t;$('aNaam').textContent=nr<0?'De show gaat bijna beginnen!':`Nu komt: ${q.naam}`;
   $('aSpul').innerHTML=(nr<0?alleSpullen(p):q.nodig).map(spul).join('');$('spiek').hidden=nr<0;
   $('aStap').innerHTML=nr<0?'':q.st.map(s=>`<li>${s[0]}</li>`).join('');$('sVerder').textContent=nr<0?'Gordijn open!':'Ik ben klaar!'}
- else if(nr<0){$('sBoven').textContent='De grote goochelshow van';$('sTitel').textContent=wie();$('sBeeld').innerHTML=beeldje('star wand! star');$('sVerder').textContent='Naar de eerste truc'}
+ else if(nr<0){$('sBoven').textContent=act.kerst?'De kerstshow van':'De grote goochelshow van';$('sTitel').textContent=wie();$('sBeeld').innerHTML=beeldje('star wand! star');$('sVerder').textContent='Naar de eerste truc'}
  else if(nr<p.length){$('sBoven').textContent=`Truc ${nr+1} van ${p.length}`;$('sTitel').textContent=showNaam(t);$('sBeeld').innerHTML=beeldje(SHOWPLAAT[t.cat]);$('sVerder').textContent='Gelukt! Applaus!'}
  else{$('sBoven').textContent='Applaus voor';$('sTitel').textContent=wie()+'!';$('sBeeld').innerHTML=beeldje('star! star! star!');$('sVerder').textContent='Klaar'}}
 /* van elk ding het grootste aantal dat een truc nodig heeft */
 const alleSpullen=p=>{const m=new Map;for(const n of p.flatMap(t=>t.nodig)){const x=n.match(/^(\d) (.+)$/),k=x?x[2]:n;m.set(k,Math.max(m.get(k)||0,x?+x[1]:0))}return [...m].map(([k,a])=>a?a+' '+k:k)};
 const roep=async(...z)=>{const a=act;for(const s of z){if(act!==a)return;await zeg(s)}};
-const kondigAan=()=>{const {nr,p}=act,t=p[nr];nr<0?roep(OPEN):nr<p.length?roep(kondig(t,nr,p.length),naamZin(t)):roep(SLOT)};
+const kondigAan=()=>{const {nr,p}=act,t=p[nr];nr<0?roep(openZin()):nr<p.length?roep(kondig(t,nr,p.length),naamZin(t)):roep(slotZin())};
 const melding=(k,p)=>{$('bord').children[0].textContent=k;$('bord').children[1].textContent=p};
 /* eerst het geheim weg, dan tijd om het scherm te draaien, dan pas tromgeroffel */
 function gordijn(){const a=act;$('achter').hidden=true;$('aStap').innerHTML='';$('bord').hidden=false;melding('Draai mij om!','Zet het scherm naar het publiek.');$('sVerder').disabled=true;
  wacht=setTimeout(()=>{if(act!==a)return;melding('Sssst...','Het gaat beginnen!');speelG('trom');wacht=setTimeout(()=>{if(act!==a)return;act.dicht=act.alleen=false;$('sVerder').disabled=false;podium();wacht=setTimeout(()=>act===a&&kondigAan(),1300)},2900)},4000)}
-$('start').onclick=()=>{act={p:S.show.map(i=>trucs.find(t=>t.id===i)),nr:-1,dicht:true};stil();alleen('show');$('sVerder').disabled=false;podium();window.scrollTo(0,0);[OPEN,SLOT,...act.p.flatMap((t,i)=>[kondig(t,i,act.p.length),naamZin(t)])].forEach(haal);try{navigator.wakeLock&&navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}};
+$('start').onclick=()=>beginShow(S.show.map(i=>trucs.find(t=>t.id===i)),false);
+const openZin=()=>act.kerst?KSZ.open:OPEN,slotZin=()=>act.kerst?KSZ.slot:SLOT;
+function beginShow(p,kerst){keer++;act={p,kerst,nr:-1,dicht:true};stil();alleen('show');$('sVerder').disabled=false;podium();window.scrollTo(0,0);[openZin(),slotZin(),...act.p.flatMap((t,i)=>[kondig(t,i,act.p.length),naamZin(t)])].forEach(haal);try{navigator.wakeLock&&navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}}
 $('sVerder').onclick=()=>{stil();clearTimeout(wacht);const n=act.p.length;
  if(act.nr>=n)return eindShow();
  if(act.dicht&&act.nr>=0&&!act.alleen){act.alleen=true;return podium()}
  if(act.dicht)return gordijn();
  if(act.nr>=0){speelG('applaus');feest()}
- act.nr++;act.dicht=act.nr<n;podium();if(act.nr===n){const a=act;wacht=setTimeout(()=>act===a&&kondigAan(),1500)}};
-function eindShow(){clearTimeout(wacht);stil();ruis.pause();act=null;alleen('maak');maakShow();window.scrollTo(0,0)}
+ act.nr++;act.dicht=act.nr<n;podium();if(act.nr===n){if(act.kerst)vlaag(12000);const a=act;wacht=setTimeout(()=>act===a&&kondigAan(),1500)}};
+function eindShow(){const k=act&&act.kerst;clearTimeout(wacht);stil();ruis.pause();act=null;if(k)return openSpel('kerstshow');alleen('maak');maakShow();window.scrollTo(0,0)}
 $('stop').onclick=eindShow;$('kShow').onclick=()=>{if(act&&!act.dicht)kondigAan()};
 $('spiek').onclick=()=>{$('aStap').hidden=!$('aStap').hidden};
 document.querySelector('.snaren').onclick=e=>{const b=e.target.closest('[data-g]');if(b){speelG(b.dataset.g,true);if(b.dataset.g==='applaus')feest()}};
@@ -1401,7 +1406,7 @@ document.querySelector('.spelen').onclick=e=>{const b=e.target.closest('[data-s]
 $('spelTerug').onclick=()=>spel==='kamer'?location.hash='kasteel':naarHuis();$('kSpel').onclick=()=>zeg(laatste);
 const zegSpel=t=>{$('spelTekst').textContent=t;return zeg(t)};
 const knoppen=(a,b)=>{$('spelKnop').textContent=a||'';$('spelKnop').style.visibility=a?'':'hidden';$('spelGeheim').hidden=!b;$('spelKnop').parentNode.classList.toggle('een',!b)};
-function openSpel(w){spel=w;spelKlik=spelKlik2=null;$('spelGeheim').textContent='Vertel het geheim';keer++;alleen('spel');$('spelNaam').textContent={balletje:'Waar is het balletje?',raadkaart:'Hopla raadt jouw kaart',betoverd:'De betoverde iPad',cadeautjes:'Cadeautjes van Hopla',voorspelling:"Hopla's voorspelling"}[w];$('spelStand').textContent='';window.scrollTo(0,0);({balletje:balStart,raadkaart:kaartStart,betoverd,voorspelling,cadeautjes})[w]()}
+function openSpel(w){spel=w;spelKlik=spelKlik2=null;$('spelGeheim').textContent='Vertel het geheim';keer++;alleen('spel');$('spelNaam').textContent={balletje:'Waar is het balletje?',raadkaart:'Hopla raadt jouw kaart',betoverd:'De betoverde iPad',cadeautjes:'Cadeautjes van Hopla',kerstshow:'De kerstshow',voorspelling:"Hopla's voorspelling"}[w];$('spelStand').textContent='';window.scrollTo(0,0);({balletje:balStart,raadkaart:kaartStart,betoverd,voorspelling,cadeautjes,kerstshow})[w]()}
 /* Hopla raadt jouw kaart: 21 kaarten, het aangewezen rijtje gaat steeds in het midden, na drie keer is het nummer elf */
 const KS=['Denk aan één van deze kaarten en onthoud hem goed. Zeg niks! In welk rijtje ligt jouw kaart? Tik op dat rijtje.','Ik leg de kaarten opnieuw neer. Zoek jouw kaart weer op. In welk rijtje ligt hij nu?','Nog één keer! In welk rijtje ligt jouw kaart nu?'],
 KDENK='Stil even, ik lees jouw gedachten. Ja, ik zie iets!',KRAAK='Abracadabra! Dit is jouw kaart!',
@@ -1486,6 +1491,15 @@ function cadeautjes(){keer++;$('veld').innerHTML='<div class="cadeaus">'+[[R,'#f
   if(i===1){S.sneeuwhoed=true;bewaar();$('pop').innerHTML=sneeuwpop(true)}
   const z=[CZ.storm,CZ.hoed,CZ.truc][i];$('veld').innerHTML='<div class="verras">'+[svg(100,100,`<g stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none">${[0,60,120,180,240,300].map(h=>`<path transform="rotate(${h} 50 50)" d="M50 50V8M50 22 39 13M50 22 61 13"/>`).join('')}</g>`),sneeuwpop(true),svg(110,100,`<circle cx="55" cy="26" r="18" fill="#fff" ${O}/><g transform="translate(22 36)">${handS}</g>`)][i]+'</div>';
   wissel(i===2?'Leer de kersttruc':'Nog een pakje!',i===2?()=>vertel(CGEHEIM,cadeautjes):cadeautjes,i===2?'Nog een pakje':'',cadeautjes);$('spelTekst').textContent=z;await wachtMs(1500);if(m===keer)zegSpel(z)})}
+/* kerstshow: vaste show met spullen die op tafel staan */
+const KSHOW=['duim','pijl','lepel','zweefstok'],KSZ={menu:'Jij bent de ster van dit kerstfeest! Oefen deze vier trucs, en geef daarna een show voor de hele familie.',open:'Vrolijk kerstfeest allemaal! Leg je vork maar neer en kijk goed, want hier is de grote kerstshow! Mag ik een applaus voor de goochelaar?',slot:'Dat was de kerstshow! Geef de goochelaar een daverend applaus. En nog een heel vrolijk kerstfeest!'};
+let uitKerst=false;
+if(KERST){$('kerstKaart').hidden=false;$('iKerst').innerHTML=svg(80,90,`<path d="M35 70h10v16H35Z" fill="#5b3416" ${O}/><path d="M40 12 58 36H50L66 56H56L72 76H8L24 56H14L30 36H22Z" fill="#2f9e5b" ${O}/><path d="M40 1l4 8 9 1-6 6 1 9-8-4-8 4 1-9-6-6 9-1Z" fill="${G}" ${O}/>${[[34,42,R],[48,52,'#6fd3ff'],[28,66,G],[52,68,R]].map(([x,y,k])=>`<circle cx="${x}" cy="${y}" r="4" fill="${k}" ${O}/>`).join('')}`)}
+function kerstshow(){keer++;uitKerst=false;const p=KSHOW.map(i=>trucs.find(t=>t.id===i));
+ $('veld').innerHTML='<div class="programma"><label>Hoe heet de goochelaar?<input class="veld" maxlength="24" autocomplete="off" placeholder="Jouw artiestennaam"></label>'+p.map((t,i)=>`<button data-o="${t.id}"><span>${beeldje(plaat[t.id])}</span><span>${i+1}. ${t.naam}<small>${S.klaar.includes(t.id)?'Kan ik al':'Tik om te oefenen'}</small></span>${S.klaar.includes(t.id)?okS:''}</button>`).join('')+'</div>';
+ const n=$('veld').querySelector('input');n.value=S.ster;n.oninput=()=>{S.ster=$('ster').value=n.value.trim();bewaar()};
+ $('veld').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{uitKerst=true;location.hash='truc-'+b.dataset.o});
+ wissel('Start de kerstshow!',()=>beginShow(p,true));zegSpel(KSZ.menu)}
 /* sneeuw: één doek over de hele app, tikken gaan er doorheen */
 let vlaag=()=>{};
 if(WINTER&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const d=document.createElement('canvas');d.id='sneeuw';d.setAttribute('aria-hidden','true');document.body.prepend(d);const c=d.getContext('2d');let b,h,V=[],eind=0,vorig=0,loopt=false;
@@ -1533,7 +1547,7 @@ addEventListener('hashchange',route);
 $('luister').innerHTML=svg(30,30,`<path d="M4 11h5l7-6v20l-7-6H4Z" fill="#0d3a20"/><path d="M20 10q4 5 0 10M23 6q7 9 0 18" fill="none" stroke="#0d3a20" stroke-width="3" stroke-linecap="round"/>`)+'Lees voor';
 geluid();if(synth)try{synth.getVoices()}catch(e){}
 if(S.welkom)route();else welkom();
-const alleZinnen=()=>[...new Set([...WEL.map(w=>w[1]),BEGIN,...groeten,...Object.values(WZ),...Object.values(CZ),...CGEHEIM,...KS,KDENK,KRAAK,...KGEHEIM,...Object.values(BS),...BGEHEIM,...Object.values(BZ),...VGEHEIM,...Object.values(VZ),KASTEEL,...KAMERS.flatMap(k=>[k[4],k[6]]),OPEN,SLOT,LAATSTE,...EERSTE,...trucs.filter(t=>!GEENSHOW.includes(t.id)).map(naamZin),...rangen.slice(1).map(r=>'Tadaa! '+bravo(r)),'Tadaa! '+bravo(),...trucs.flatMap(t=>Array.from({length:t.st.length+2},(_,i)=>zin(t,i)))])];
+const alleZinnen=()=>[...new Set([...WEL.map(w=>w[1]),BEGIN,...groeten,...Object.values(WZ),...Object.values(CZ),...Object.values(KSZ),...CGEHEIM,...KS,KDENK,KRAAK,...KGEHEIM,...Object.values(BS),...BGEHEIM,...Object.values(BZ),...VGEHEIM,...Object.values(VZ),KASTEEL,...KAMERS.flatMap(k=>[k[4],k[6]]),OPEN,SLOT,LAATSTE,...EERSTE,...trucs.filter(t=>!GEENSHOW.includes(t.id)).map(naamZin),...rangen.slice(1).map(r=>'Tadaa! '+bravo(r)),'Tadaa! '+bravo(),...trucs.flatMap(t=>Array.from({length:t.st.length+2},(_,i)=>zin(t,i)))])];
 /* Geïnstalleerd als app? Haal dan rustig alle stemmen binnen, zodat het ook zonder internet werkt. */
 if(navigator.standalone||matchMedia('(display-mode:standalone)').matches)setTimeout(async()=>{if(!('caches' in window))return;try{const c=await caches.open('hopla-stem'),heb=new Set((await c.keys()).map(r=>r.url.split('/').pop()));
  for(const z of alleZinnen()){const f=code(z)+'.m4a';if(!heb.has(f))await c.add('stem/'+f).catch(()=>{});if(!navigator.onLine)break}}catch(e){}},8000);
